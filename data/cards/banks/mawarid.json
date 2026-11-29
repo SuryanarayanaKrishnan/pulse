@@ -16,7 +16,10 @@
     "spend_minor": 5000000,
     "period": "year",
     "first_year_free": false,
-    "text": "waived at AED 50,000 yearly spend"
+    "text": "waived at AED 50,000 yearly spend",
+    "source_url": "https://www.mawarid.ae/en/cards/world-elite-credit-card",
+    "quote": "Annual fee AED 1050 waived subject to minimum spend of AED 50,000 in a year",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 3.0,
@@ -125,7 +128,10 @@
     "spend_minor": 3000000,
     "period": "year",
     "first_year_free": false,
-    "text": "waived at AED 30,000 yearly spend"
+    "text": "waived at AED 30,000 yearly spend",
+    "source_url": "https://www.mawarid.ae/en/cards/world-credit-card",
+    "quote": "Annual fee AED 525 waived subject to minimum spend of AED 30,000 in a year.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 3.0,

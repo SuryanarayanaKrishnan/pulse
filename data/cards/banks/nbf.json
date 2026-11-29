@@ -16,7 +16,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "KFS says lifetime free; the schedule of charges shows AED 250 waived while segment eligibility holds"
+    "text": "KFS says lifetime free; the schedule of charges shows AED 250 waived while segment eligibility holds",
+    "source_url": "https://nbf.ae/wp-content/uploads/2025/07/NBF-Personal-Banking-SOC_July-2025.pdf",
+    "quote": "Annual fee is waived till the relevant segment eligibility is maintained",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 900000,
    "fx_markup_pct": 2.5,
@@ -90,7 +93,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "KFS says lifetime free; the schedule of charges shows AED 750 waived while segment eligibility holds"
+    "text": "KFS says lifetime free; the schedule of charges shows AED 750 waived while segment eligibility holds",
+    "source_url": "https://nbf.ae/wp-content/uploads/2025/07/NBF-Personal-Banking-SOC_July-2025.pdf",
+    "quote": "Annual fee is waived till the relevant segment eligibility is maintained",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 4000000,
    "fx_markup_pct": 2.5,
@@ -144,6 +150,11 @@
      "url": "https://nbf.ae/wp-content/uploads/2025/02/Consumer_Protection_Regulation-Key_Facts_Statement-NBF_Infinite_Credit_Card___Key_Facts_Statement.pdf",
      "kind": "kfs",
      "verified_on": "2026-11-24"
+    },
+    {
+     "url": "https://nbf.ae/wp-content/uploads/2025/07/NBF-Personal-Banking-SOC_July-2025.pdf",
+     "kind": "tc_pdf",
+     "verified_on": "2026-11-29"
     }
    ],
    "confidence": "medium",

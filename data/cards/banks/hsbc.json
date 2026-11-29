@@ -13,7 +13,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year fee-free per bank page; later waiver terms not seen"
+    "text": "First year fee-free per bank page; later waiver terms not seen",
+    "source_url": "https://www.hsbc.ae/credit-cards/cashback-calculator/",
+    "quote": "Get up to 6% cashback on daily spends and no annual fees for the first year.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 1000000,
    "fx_markup_pct": 2.1,

@@ -189,3 +189,45 @@ def test_cancel_notes_need_a_quote_and_an_official_source():
         {**good, "verified_on": "yesterday"},
     ):
         assert [e for e in b.validate(card(bad), "X") if "cancel_notes" in e], bad
+
+
+def _waiver_card(**fw):
+    return {
+        "id": "x-card",
+        "issuer": "X",
+        "name": "C",
+        "network": "visa",
+        "status": "active",
+        "confidence": "medium",
+        "reward_structure": {"unit": "cashback", "rules": [], "base_rate": 0.01},
+        "sources": [{"url": "https://bank.ae/p", "kind": "bank_page", "verified_on": "2026-11-29"}],
+        "fee_waiver": {"spend_minor": 100, "period": "year", "first_year_free": True, "text": "t", **fw},
+    }
+
+
+def test_fee_waiver_source_is_all_or_nothing_and_official():
+    full = {"source_url": "https://bank.ae/p", "quote": "fee waived at 1", "verified_on": "2026-11-29"}
+    assert b.validate(_waiver_card(), "X") == []  # unsourced is allowed: the app says "not confirmed"
+    assert b.validate(_waiver_card(**full), "X") == []
+    for broken in (
+        {**full, "quote": ""},
+        {**full, "verified_on": "yesterday"},
+        {**full, "source_url": "https://kredit.ae/x"},
+        {**full, "source_url": "https://bank.ae/other"},  # not one of the card's sources
+        {"source_url": "https://bank.ae/p"},  # source without quote or date
+    ):
+        assert b.validate(_waiver_card(**broken), "X"), broken
+
+
+def test_every_sourced_waiver_quote_contains_the_threshold():
+    """A waiver with a spend threshold only counts as sourced when the bank's quote holds that figure."""
+    import re
+
+    cat = json.loads((ROOT / "data" / "cards" / "catalog.json").read_text())
+    for c in cat["cards"]:
+        fw = c.get("fee_waiver") or {}
+        if not fw.get("quote") or not fw.get("spend_minor"):
+            continue
+        aed = fw["spend_minor"] // 100
+        nums = {int(n.replace(",", "")) for n in re.findall(r"\d[\d,]*", fw["quote"])}
+        assert aed in nums, (c["id"], aed, fw["quote"])
