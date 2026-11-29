@@ -63,3 +63,66 @@ jobs:
           open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(out)
           sys.exit(1 if bad else 0)
           PY
+  auth-signup:
+    # Release gate for sign-in email. A real new-user code request against the live Supabase project.
+    # Optional secrets: SMOKE_AUTH_EMAIL (an inbox you own; one email per run) and SUPABASE_ACCESS_TOKEN
+    # (read-only use: checks SMTP, port, code length and Site URL). Without them only the public checks run.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check sign-up email path
+        env:
+          SMOKE_AUTH_EMAIL: ${{ secrets.SMOKE_AUTH_EMAIL }}
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, time, urllib.request, urllib.error
+          defs = json.load(urllib.request.urlopen(
+              "https://raw.githubusercontent.com/suryanarayanakrishnan/pulse-app/main/deploy/app.defines.json", timeout=20))
+          url, key = defs["SUPABASE_URL"].rstrip("/"), defs["SUPABASE_ANON_KEY"]
+          ref = url.split("//")[1].split(".")[0]
+          bad, rows = 0, []
+          def check(name, ok, detail=""):
+              global bad
+              bad += (not ok)
+              rows.append(f"| {'PASS' if ok else 'FAIL'} | {name} | {detail} |")
+              print("PASS" if ok else "FAIL", name, detail)
+          def http(method, u, headers, body=None, t=30):
+              req = urllib.request.Request(u, method=method, headers=headers,
+                                           data=json.dumps(body).encode() if body is not None else None)
+              try:
+                  r = urllib.request.urlopen(req, timeout=t); return r.status, r.read().decode()
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read().decode()
+              except Exception as e:
+                  return 0, repr(e)
+          h = {"apikey": key, "content-type": "application/json"}
+          code, txt = http("GET", url + "/auth/v1/settings", h)
+          ok = code == 200 and json.loads(txt).get("external", {}).get("email") is True
+          check("Email sign-in is enabled", ok, str(code))
+          email = os.environ.get("SMOKE_AUTH_EMAIL")
+          if email:
+              t0 = time.time()
+              code, txt = http("POST", url + "/auth/v1/otp", h, {"email": email, "create_user": True}, t=45)
+              check("Code request succeeds (SMTP reachable)", code == 200, f"{code} in {time.time()-t0:.1f}s {txt[:120] if code != 200 else ''}")
+          else:
+              rows.append("| SKIP | Code request | set secret SMOKE_AUTH_EMAIL to enable |")
+          tok = os.environ.get("SUPABASE_ACCESS_TOKEN")
+          if tok:
+              code, txt = http("GET", f"https://api.supabase.com/v1/projects/{ref}/config/auth", {"authorization": "Bearer " + tok})
+              if code == 200:
+                  c = json.loads(txt)
+                  check("Custom SMTP configured", bool(c.get("smtp_host") and c.get("smtp_user") and c.get("smtp_pass")))
+                  check("SMTP port is standard", str(c.get("smtp_port")) in ("465", "587", "25", "2525"), str(c.get("smtp_port")))
+                  check("Code length is 6 (the app accepts 6)", c.get("mailer_otp_length") == 6, str(c.get("mailer_otp_length")))
+                  check("Site URL is not localhost", "localhost" not in (c.get("site_url") or "") and (c.get("site_url") or "") != "", c.get("site_url") or "")
+                  for k in ("mailer_templates_confirmation_content", "mailer_templates_magic_link_content"):
+                      check(f"{k.split('_')[2]} email shows the code", "{{ .Token }}" in (c.get(k) or ""))
+              else:
+                  check("Read auth settings", False, str(code))
+          else:
+              rows.append("| SKIP | SMTP / template / Site URL | set secret SUPABASE_ACCESS_TOKEN to enable |")
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(
+              "## Sign-up email gate\n\n| Result | Check | Detail |\n|---|---|---|\n" + "\n".join(rows) + f"\n\n**{bad} failing**\n")
+          sys.exit(1 if bad else 0)
+          PY
