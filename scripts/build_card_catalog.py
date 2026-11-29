@@ -89,6 +89,22 @@ def validate(card: dict, issuer: str) -> list[str]:
                 card.get("confidence") == "high",
                 "welcome_offer needs its own source_url + verified_on (or a high-confidence card)",
             )
+    for n in (wo or {}).get("cancel_notes") or []:
+        # What the bank itself says about closing the card. Never a guess: each
+        # note carries its own verbatim quote, official page and check date.
+        need(bool(str(n.get("text", "")).strip()), "cancel_notes entry needs text")
+        need(bool(str(n.get("quote", "")).strip()), "cancel_notes entry needs the bank's quote")
+        nu = str(n.get("source_url", ""))
+        need(nu.startswith("https://"), "cancel_notes source_url must be https")
+        need(
+            not any(h in nu.lower() for h in UNOFFICIAL_HOSTS),
+            "cancel_notes source_url is a comparison site or forum, not an official source",
+        )
+        need(
+            any(x.get("url") == nu and x.get("kind") in OFFICIAL_KINDS for x in srcs),
+            "cancel_notes source_url must be an official source listed in the card's sources",
+        )
+        need(bool(DATE_RE.match(str(n.get("verified_on", "")))), "cancel_notes verified_on must be YYYY-MM-DD")
     if card.get("confidence") == "high":
         need(
             any(s.get("kind") in {"bank_page", "kfs", "tc_pdf"} for s in srcs),
