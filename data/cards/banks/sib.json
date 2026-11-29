@@ -226,7 +226,15 @@
     "min_spend_minor": 2000000,
     "window_days": 90,
     "source_url": "https://sib.ae/en/Smiles-TCs",
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "cancel_notes": [
+     {
+      "text": "Smiles earned so far are forfeited if you close the card, or if the bank ends the relationship. Redeem before closing. The terms do not mention the welcome bonus separately.",
+      "quote": "If the Card Member chooses to terminate his own Card, the Card Member stands to forfeit all Smiles accrued so far.",
+      "source_url": "https://sib.ae/en/Smiles-TCs",
+      "verified_on": "2026-11-29"
+     }
+    ]
    },
    "sources": [
     {

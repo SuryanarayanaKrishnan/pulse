@@ -1295,7 +1295,21 @@
         "requires_fee_payment": false,
         "valid_until": "2026-12-31",
         "source_url": "https://www.emiratesislamic.ae/en/offers/emarati-credit-card-campaign",
-        "verified_on": "2026-11-28"
+        "verified_on": "2026-11-28",
+        "cancel_notes": [
+          {
+            "text": "Not open to anyone who closed an Emirates Islamic credit card in the last 6 months, so closing and re-applying at this bank is blocked.",
+            "quote": "This Offer is not applicable for customers who have closed their EI Credit Card in last 6 months.",
+            "source_url": "https://www.emiratesislamic.ae/en/offers/emarati-credit-card-campaign",
+            "verified_on": "2026-11-29"
+          },
+          {
+            "text": "The card must be activated to receive the bonus.",
+            "quote": "Customer needs to activate their Emarati Card to receive the Welcome Bonus Offer.",
+            "source_url": "https://www.emiratesislamic.ae/en/offers/emarati-credit-card-campaign",
+            "verified_on": "2026-11-29"
+          }
+        ]
       },
       "sources": [
         {
@@ -1474,7 +1488,15 @@
         "requires_fee_payment": false,
         "valid_until": "2026-12-31",
         "source_url": "https://www.emiratesislamic.ae/en/Personal-Banking/Cards/credit-cards/amazon-platinum-credit-card",
-        "verified_on": "2026-11-28"
+        "verified_on": "2026-11-28",
+        "cancel_notes": [
+          {
+            "text": "Amazon points you have not redeemed are lost if the card is cancelled, so redeem before closing.",
+            "quote": "Amazon Reward Points that were not redeemed prior to the cancellation of the Card will be forfeited.",
+            "source_url": "https://www.emiratesislamic.ae/en/Personal-Banking/Cards/credit-cards/amazon-platinum-credit-card",
+            "verified_on": "2026-11-29"
+          }
+        ]
       },
       "sources": [
         {
