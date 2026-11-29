@@ -95,3 +95,19 @@ def test_export_carries_steps_breakdown_and_claims():
     assert [b["kind"] for b in out["breakdown"]] == ["earn", "fee", "annual_fee"]
     assert out["confidence"] == "reported"
     assert {c["id"] for c in out["claims"]} >= {"sib.annual_fee", "tabby.card_repayment_fee"}
+
+
+def test_chain_structure_for_the_app_is_derived_from_the_flow():
+    out = next(
+        r.out()
+        for r in ci.starter_items(INTEL, date(2026, 11, 28))
+        if r.item["id"] == "reddit-tabby-sib-chain"
+    )
+    assert len(out["chains"]) == 1
+    c = out["chains"][0]
+    assert (c["spend_card_id"], c["repay_card_id"]) == ("tabby-card", "sib-cashback")
+    assert c["rule"] == "Online and wallet spend"
+    assert c["fee_rate"] == 0.01  # from the tabby.card_repayment_fee claim, not typed here
+    assert c["confidence"] == "reported"  # weakest claim is community, shown as 'reported'
+    # The uncounted third step is never offered as a chain.
+    assert all(x["repay_card_id"] != "liv-cashback" for x in out["chains"])
