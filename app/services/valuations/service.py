@@ -23,6 +23,12 @@ log = structlog.get_logger(__name__)
 GOLD = "XAU_USD_OZ"
 SILVER = "XAG_USD_OZ"
 DEFAULT_CRYPTO = ("bitcoin", "ethereum")
+# Corridors people send money to from the UAE. The remittance tracker compares what a transfer paid with
+# the mid-market rate, so these are always in the snapshot (open.er-api.com quotes them all, no key).
+REMITTANCE_CURRENCIES = (
+    "INR", "PKR", "PHP", "BDT", "LKR", "NPR", "EGP", "JOD", "IDR", "KES", "NGN", "GBP", "EUR",
+    "CAD", "AUD", "LBP", "MAD", "ETB", "GHS", "THB", "VND",
+)  # fmt: skip
 NAV_STALE_AFTER_DAYS = 7  # NAVs publish on business days; a week without one means the feed broke
 
 
@@ -178,7 +184,7 @@ async def refresh_quotes(
                 rep.errors.append(str(exc))
         rep.funds = "ok" if not failed else ("failed" if failed == len(want.funds) else "partial")
     if providers.fx:
-        wanted = {"USD"}
+        wanted = {"USD", *REMITTANCE_CURRENCIES}
         wanted |= set(
             (
                 await session.execute(select(FundHolding.currency).where(FundHolding.deleted_at.is_(None)))

@@ -154,3 +154,38 @@ def test_every_welcome_offer_is_sourced_and_current():
             assert any(s["url"] == wo["source_url"] for s in c["sources"]), c["id"]
         else:
             assert c["confidence"] == "high", c["id"]
+
+
+def test_cancel_notes_need_a_quote_and_an_official_source():
+    def card(note):
+        return {
+            "id": "x-y",
+            "issuer": "X",
+            "name": "Y",
+            "network": None,
+            "status": "active",
+            "confidence": "medium",
+            "reward_structure": {"unit": "cashback", "base_rate": 0.01, "rules": []},
+            "sources": [{"url": "https://bank.example/t", "kind": "tc_pdf", "verified_on": "2026-11-29"}],
+            "welcome_offer": {
+                "text": "x",
+                "source_url": "https://bank.example/t",
+                "verified_on": "2026-11-29",
+                "cancel_notes": [note],
+            },
+        }
+
+    good = {
+        "text": "t",
+        "quote": "q",
+        "source_url": "https://bank.example/t",
+        "verified_on": "2026-11-29",
+    }
+    assert not [e for e in b.validate(card(good), "X") if "cancel_notes" in e]
+    for bad in (
+        {**good, "quote": ""},
+        {**good, "source_url": "https://kredit.ae/x"},
+        {**good, "source_url": "https://other.example/unlisted"},
+        {**good, "verified_on": "yesterday"},
+    ):
+        assert [e for e in b.validate(card(bad), "X") if "cancel_notes" in e], bad
