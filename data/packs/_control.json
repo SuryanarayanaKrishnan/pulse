@@ -1,5 +1,24 @@
-{"packs": {
-  "tips": {"rollout_pct": 100, "max_version": null, "killed": false},
-  "walkthrough": {"rollout_pct": 100, "max_version": null, "killed": false},
-  "parser_rules": {"rollout_pct": 100, "max_version": null, "killed": false}
-}}
+{
+ "packs": {
+  "tips": {
+   "rollout_pct": 100,
+   "max_version": null,
+   "killed": false
+  },
+  "walkthrough": {
+   "rollout_pct": 100,
+   "max_version": null,
+   "killed": false
+  },
+  "parser_rules": {
+   "rollout_pct": 100,
+   "max_version": null,
+   "killed": false
+  },
+  "source_status": {
+   "rollout_pct": 100,
+   "max_version": null,
+   "killed": false
+  }
+ }
+}

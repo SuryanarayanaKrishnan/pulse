@@ -56,3 +56,12 @@ and `python scripts/sync_catalog.py` in the app repo. Never edit the app's `comb
 | Mashreq noon | Rate cut on 23 Jan 2027 and AED 1,000 cap from 7 Mar 2027 confirmed on Mashreq's page. Combo upgraded to verified; the duplicate "govt rate cut" item retired. |
 | Mashreq 24x7, EI Amazon | Rates in the catalog match the official pages read (EI Amazon "up to" 6% / 3% on Amazon.ae). |
 | ADCB Talabat, ENBD noon One | Official pages could not be read on 2026-11-27 (blocked or error page). Left as they were; stay in the watch list. |
+
+## Freshness labels in the app
+
+`scripts/offer_watch.py` (daily, stricter than weekly) also writes the `source_status` content pack
+(`data/packs/source_status.json`): per card, the last day its official page was read (`read_on`) and a
+status of `ok`, `changed` or `unreadable`. A `changed` flag stays on until a person re-verifies the card's
+sources (a `verified_on` on or after the change). Phones pick the pack up through the normal signed packs
+channel, with no app release, and label each fact "Verified from <bank> site, N days ago", adding a
+warning line when the page changed, could not be read, or the check is older than 45 days.
