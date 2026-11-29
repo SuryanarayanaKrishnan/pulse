@@ -32,6 +32,7 @@ jobs:
       OCI_CLI_KEY_CONTENT: ${{ secrets.OCI_KEY }}
       SSH_KEY: ${{ secrets.OCI_SSH_KEY }}
       PULSE_ENV: ${{ secrets.PULSE_ENV }}
+      BUG_REPORT_GITHUB_TOKEN: ${{ secrets.BUG_REPORT_GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,6 +84,11 @@ jobs:
           {
             cat deploy/oci/public.env
             printf '%s\n' "$PULSE_ENV"
+            # Shake-to-report: a separate secret so PULSE_ENV never has to be re-typed. Later lines win.
+            if [ -n "$BUG_REPORT_GITHUB_TOKEN" ]; then
+              echo "BUG_REPORT_REPO=suryanarayanakrishnan/pulse-app"
+              echo "BUG_REPORT_GITHUB_TOKEN=$BUG_REPORT_GITHUB_TOKEN"
+            fi
             echo "API_DOMAIN=$API_DOMAIN"
             echo "GOOGLE_REDIRECT_URI=https://$API_DOMAIN/v1/email-connections/gmail/callback"
             echo "REDIS_URL=redis://redis:6379/0"
