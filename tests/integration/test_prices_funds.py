@@ -354,3 +354,13 @@ async def test_routed_provider_prices_us_and_nse_with_currency(new_user, price_p
     assert q["emaar.dfm"]["status"] == "unavailable"
     r = await api.get("/v1/prices/stocks", params={"tickers": "reliance.ns"})  # now from cache
     assert r.json()["quotes"][0]["status"] == "live"
+
+
+async def test_snapshot_carries_the_remittance_corridor_currencies(new_user, price_providers):
+    api = new_user()
+    price_providers.gold, price_providers.silver = FakeMetal("2000"), FakeMetal("25")
+    price_providers.crypto = FakeCrypto()
+    price_providers.fx = FakeFx({"USD": Decimal("3.6725"), "PKR": Decimal("0.013"), "PHP": Decimal("0.0632")})
+    s = (await api.get("/v1/prices/snapshot")).json()
+    got = {f["currency"] for f in s["fx"]}
+    assert {"PKR", "PHP"} <= got  # no account or holding in these: they are there for the remittance tracker
