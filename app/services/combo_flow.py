@@ -220,6 +220,7 @@ def evaluate(
     ]
     return {
         "steps": readable,
+        "chains": chains(flow, claims),
         "breakdown": lines,
         "annual_saving_aed": net,
         "confidence_level": conf,
@@ -229,6 +230,36 @@ def evaluate(
         "assumptions": assumptions,
         "saving_note": saving_note(lines, net, assumptions),
     }
+
+
+def chains(flow: dict[str, Any], claims: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    """Counted repay steps as plain structure the app can price against the user's own cards: spend on
+    one card, repay its bill with another so the repayment earns a named rule. Rates and caps are not
+    copied here; the app reads them from the repaying card's own catalog entry so they cannot drift."""
+    by_id = {s["id"]: s for s in flow["steps"]}
+    out: list[dict[str, Any]] = []
+    for s in flow["steps"]:
+        if s["kind"] != "repay" or not s.get("counted", True) or not s.get("earn"):
+            continue
+        spend = by_id[s["pays"]]
+        used = [*s["earn"].get("claims", []), *s.get("claims", [])]
+        fee_rate = 0.0
+        if s.get("fee"):
+            fee_rate = float(claims[s["fee"]["claim"]]["value"])
+            used.append(s["fee"]["claim"])
+        level = weakest([claims[c]["confidence"] for c in used])
+        out.append(
+            {
+                "spend_card_id": spend["card_id"],
+                "repay_card_id": s["card_id"],
+                "rule": s["earn"]["catalog_rule"],
+                "fee_rate": fee_rate,
+                "confidence": ITEM_CONFIDENCE[level],
+                "confidence_label": CONFIDENCE_LABEL[level],
+                "how": s["do"],
+            }
+        )
+    return out
 
 
 def saving_note(lines: list[dict[str, Any]], net: float, assumptions: list[str]) -> str:

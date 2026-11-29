@@ -104,7 +104,9 @@ def validate(card: dict, issuer: str) -> list[str]:
             any(x.get("url") == nu and x.get("kind") in OFFICIAL_KINDS for x in srcs),
             "cancel_notes source_url must be an official source listed in the card's sources",
         )
-        need(bool(DATE_RE.match(str(n.get("verified_on", "")))), "cancel_notes verified_on must be YYYY-MM-DD")
+        need(
+            bool(DATE_RE.match(str(n.get("verified_on", "")))), "cancel_notes verified_on must be YYYY-MM-DD"
+        )
     if card.get("confidence") == "high":
         need(
             any(s.get("kind") in {"bank_page", "kfs", "tc_pdf"} for s in srcs),

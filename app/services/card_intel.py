@@ -166,6 +166,7 @@ def flow_output(it: dict[str, Any]) -> dict[str, Any]:
         "confidence": r["confidence"],
         "confidence_label": r["confidence_label"],
         "steps": r["steps"],
+        "chains": r["chains"],
         "breakdown": r["breakdown"],
         "annual_saving_aed": r["annual_saving_aed"],
         "saving_note": r["saving_note"],
