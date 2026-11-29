@@ -86,7 +86,10 @@
     "spend_minor": 900000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later waived with AED 9,000 spend in previous 12 months"
+    "text": "First year free; later waived with AED 9,000 spend in previous 12 months",
+    "source_url": "https://www.sc.com/ae/credit-cards/simply-cash/",
+    "quote": "your annual fee will be waived if you spend at least AED 9,000 in the previous 12 months",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -156,7 +159,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later waiver threshold not stated"
+    "text": "First year free; later waiver threshold not stated",
+    "source_url": "https://www.sc.com/ae/credit-cards/x-card/",
+    "quote": "AED 525 (first year free)",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -233,7 +239,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free for new clients"
+    "text": "First year free for new clients",
+    "source_url": "https://www.sc.com/ae/credit-cards/manhattan-rewards/",
+    "quote": "AED 525 (first year free)",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -306,7 +315,10 @@
     "spend_minor": 200000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; waived later with AED 2,000 spend in the previous 12 months"
+    "text": "First year free; waived later with AED 2,000 spend in the previous 12 months",
+    "source_url": "https://www.sc.com/ae/credit-cards/smart-saadiq/",
+    "quote": "your annual fee will be waived if you spend at least AED 2,000 in the previous 12 months",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,

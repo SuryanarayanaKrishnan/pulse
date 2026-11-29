@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "catalog_version": "2026-11-28",
+ "catalog_version": "2026-11-29",
  "currency": "AED",
  "count": 198,
  "cards": [
@@ -912,7 +912,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "Free in year one for residents; UAE nationals never pay"
+    "text": "Free in year one for residents; UAE nationals never pay",
+    "source_url": "https://www.adcb.com/en/personal/cards/credit-cards/shukran-credit-card",
+    "quote": "No annual fee will be charged for the first year for all UAE Residents.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 2.99,
@@ -3755,7 +3758,10 @@
     "spend_minor": 1200000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; from year two waived with AED 12,000 annual retail spend (bank page)"
+    "text": "First year free; from year two waived with AED 12,000 annual retail spend (bank page)",
+    "source_url": "https://www.cbd.ae/personal/cards/credit-cards/smiles-platinum",
+    "quote": "can be waived subject to achieving an annual minimum retail spend of AED 12,000.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": null,
@@ -4561,7 +4567,10 @@
     "spend_minor": 900000,
     "period": "year",
     "first_year_free": true,
-    "text": "Year 1 free; from year 2 waived at AED 9,000 annual spend"
+    "text": "Year 1 free; from year 2 waived at AED 9,000 annual spend",
+    "source_url": "https://www.citibank.ae/credit-cards/compare",
+    "quote": "No annual fee in year 1. From year 2 onwards the annual fee is waived unless a minimum annual spend of AED 9,000 is not met,",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -4854,7 +4863,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "No fee in year 1; bank page says the AED 300 fee is waived from year 2 without conditions"
+    "text": "No fee in year 1; bank page says the AED 300 fee is waived from year 2 without conditions",
+    "source_url": "https://www.citibank.ae/credit-cards",
+    "quote": "No annual membership fee (AMF) in year 1. AMF of AED 300 is waived for year 2 onwards without conditions.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 2.99,
@@ -5778,7 +5790,10 @@
     "spend_minor": 6000000,
     "period": "year",
     "first_year_free": true,
-    "text": "Annual fee AED 733.95 waived from year two with AED 60,000 annual spend; first year free for cards approved by 31 Dec 2026"
+    "text": "Annual fee AED 733.95 waived from year two with AED 60,000 annual spend; first year free for cards approved by 31 Dec 2026",
+    "source_url": "https://www.dib.ae/personal/cards/shams-dib-infinite-covered-card",
+    "quote": "No annual fee for the first year and fee waived for subsequent years on a minimum annual spend of AED 60,000",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 2000000,
    "fx_markup_pct": null,
@@ -5902,7 +5917,10 @@
     "spend_minor": 1500000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later years waived with AED 15,000 annual spend (bank page)"
+    "text": "First year free; later years waived with AED 15,000 annual spend (bank page)",
+    "source_url": "https://www.dib.ae/personal/cards/shams-dib-platinum-covered-card",
+    "quote": "No annual fee for the first year and fee waived for subsequent years on a minimum annual spend of AED 15,000",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": null,
    "reward_structure": {
@@ -6013,7 +6031,10 @@
     "spend_minor": 3000000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later years waived with AED 30,000 annual spend (bank page)"
+    "text": "First year free; later years waived with AED 30,000 annual spend (bank page)",
+    "source_url": "https://www.dib.ae/personal/cards/shams-dib-signature-covered-card",
+    "quote": "No annual fee for the first year and fee waived for subsequent years on a minimum annual spend of AED 30,000",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": null,
    "reward_structure": {
@@ -11948,10 +11969,10 @@
    "annual_fee_minor": 31500,
    "joining_fee_minor": 0,
    "fee_waiver": {
-    "spend_minor": 4800000,
+    "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "Waived from the second year with AED 48,000 eligible retail spend in the prior 12 months"
+    "text": "No fee waiver is stated on the bank's page (checked 2026-11-29); a spend-based waiver we held earlier is not confirmed"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 2.61,
@@ -13113,7 +13134,10 @@
     "spend_minor": 2400000,
     "period": "year",
     "first_year_free": false,
-    "text": "Waived with AED 24,000 of non-education spend in the previous year"
+    "text": "Waived with AED 24,000 of non-education spend in the previous year",
+    "source_url": "https://www.bankfab.com/en-ae/personal/credit-cards/gems-world",
+    "quote": "Enjoy no annual fee if you spend 24,000 or more on non-educational spending in the previous year.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.61,
@@ -13891,7 +13915,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; AED 105 incl. VAT afterwards per fee schedule"
+    "text": "First year free; AED 105 incl. VAT afterwards per fee schedule",
+    "source_url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-z-card",
+    "quote": "No annual fees for the first year",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 0,
@@ -14129,7 +14156,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year fee-free per bank page; later waiver terms not seen"
+    "text": "First year fee-free per bank page; later waiver terms not seen",
+    "source_url": "https://www.hsbc.ae/credit-cards/cashback-calculator/",
+    "quote": "Get up to 6% cashback on daily spends and no annual fees for the first year.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 1000000,
    "fx_markup_pct": 2.1,
@@ -14730,7 +14760,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "First-year fee reversed for Liv Max subscribers"
+    "text": "Only the joining fee is waived for Liv Max subscribers; the bank's page states no annual-fee waiver",
+    "source_url": "https://www.liv.me/en/liv-credit-card",
+    "quote": "*Joining Fee is waived off if you have a Liv Savings/Current Account with an ongoing Liv Max subscription",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 1500000,
    "fx_markup_pct": 1.99,
@@ -16152,7 +16185,10 @@
     "spend_minor": 3000000,
     "period": "year",
     "first_year_free": false,
-    "text": "waived at AED 30,000 yearly spend"
+    "text": "waived at AED 30,000 yearly spend",
+    "source_url": "https://www.mawarid.ae/en/cards/world-credit-card",
+    "quote": "Annual fee AED 525 waived subject to minimum spend of AED 30,000 in a year.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 3.0,
@@ -16277,7 +16313,10 @@
     "spend_minor": 5000000,
     "period": "year",
     "first_year_free": false,
-    "text": "waived at AED 50,000 yearly spend"
+    "text": "waived at AED 50,000 yearly spend",
+    "source_url": "https://www.mawarid.ae/en/cards/world-elite-credit-card",
+    "quote": "Annual fee AED 1050 waived subject to minimum spend of AED 50,000 in a year",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 3.0,
@@ -16461,7 +16500,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "KFS says lifetime free; the schedule of charges shows AED 750 waived while segment eligibility holds"
+    "text": "KFS says lifetime free; the schedule of charges shows AED 750 waived while segment eligibility holds",
+    "source_url": "https://nbf.ae/wp-content/uploads/2025/07/NBF-Personal-Banking-SOC_July-2025.pdf",
+    "quote": "Annual fee is waived till the relevant segment eligibility is maintained",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 4000000,
    "fx_markup_pct": 2.5,
@@ -16515,6 +16557,11 @@
      "url": "https://nbf.ae/wp-content/uploads/2025/02/Consumer_Protection_Regulation-Key_Facts_Statement-NBF_Infinite_Credit_Card___Key_Facts_Statement.pdf",
      "kind": "kfs",
      "verified_on": "2026-11-24"
+    },
+    {
+     "url": "https://nbf.ae/wp-content/uploads/2025/07/NBF-Personal-Banking-SOC_July-2025.pdf",
+     "kind": "tc_pdf",
+     "verified_on": "2026-11-29"
     }
    ],
    "confidence": "medium",
@@ -16552,7 +16599,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "KFS says lifetime free; the schedule of charges shows AED 250 waived while segment eligibility holds"
+    "text": "KFS says lifetime free; the schedule of charges shows AED 250 waived while segment eligibility holds",
+    "source_url": "https://nbf.ae/wp-content/uploads/2025/07/NBF-Personal-Banking-SOC_July-2025.pdf",
+    "quote": "Annual fee is waived till the relevant segment eligibility is maintained",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 900000,
    "fx_markup_pct": 2.5,
@@ -17701,7 +17751,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free for new clients"
+    "text": "First year free for new clients",
+    "source_url": "https://www.sc.com/ae/credit-cards/manhattan-rewards/",
+    "quote": "AED 525 (first year free)",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -17790,7 +17843,10 @@
     "spend_minor": 900000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later waived with AED 9,000 spend in previous 12 months"
+    "text": "First year free; later waived with AED 9,000 spend in previous 12 months",
+    "source_url": "https://www.sc.com/ae/credit-cards/simply-cash/",
+    "quote": "your annual fee will be waived if you spend at least AED 9,000 in the previous 12 months",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -17876,7 +17932,10 @@
     "spend_minor": 200000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; waived later with AED 2,000 spend in the previous 12 months"
+    "text": "First year free; waived later with AED 2,000 spend in the previous 12 months",
+    "source_url": "https://www.sc.com/ae/credit-cards/smart-saadiq/",
+    "quote": "your annual fee will be waived if you spend at least AED 2,000 in the previous 12 months",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -17953,7 +18012,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later waiver threshold not stated"
+    "text": "First year free; later waiver threshold not stated",
+    "source_url": "https://www.sc.com/ae/credit-cards/x-card/",
+    "quote": "AED 525 (first year free)",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -18049,7 +18111,10 @@
     "spend_minor": 1000000,
     "period": "year",
     "first_year_free": true,
-    "text": "From year two waived with AED 10,000 retail spend; first year free"
+    "text": "From year two waived with AED 10,000 retail spend; first year free",
+    "source_url": "https://sib.ae/en/cashback-card-faqs",
+    "quote": "AED 10,000 in retail spend during the card cycle is required to qualify for the annual fee waiver",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 2.5,

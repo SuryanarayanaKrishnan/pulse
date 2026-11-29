@@ -16,7 +16,10 @@
     "spend_minor": 1000000,
     "period": "year",
     "first_year_free": true,
-    "text": "From year two waived with AED 10,000 retail spend; first year free"
+    "text": "From year two waived with AED 10,000 retail spend; first year free",
+    "source_url": "https://sib.ae/en/cashback-card-faqs",
+    "quote": "AED 10,000 in retail spend during the card cycle is required to qualify for the annual fee waiver",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 2.5,

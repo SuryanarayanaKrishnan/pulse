@@ -95,7 +95,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "First-year fee reversed for Liv Max subscribers"
+    "text": "Only the joining fee is waived for Liv Max subscribers; the bank's page states no annual-fee waiver",
+    "source_url": "https://www.liv.me/en/liv-credit-card",
+    "quote": "*Joining Fee is waived off if you have a Liv Savings/Current Account with an ongoing Liv Max subscription",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 1500000,
    "fx_markup_pct": 1.99,

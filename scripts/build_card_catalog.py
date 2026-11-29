@@ -107,6 +107,23 @@ def validate(card: dict, issuer: str) -> list[str]:
         need(
             bool(DATE_RE.match(str(n.get("verified_on", "")))), "cancel_notes verified_on must be YYYY-MM-DD"
         )
+    fw = card.get("fee_waiver")
+    if fw is not None:
+        # A waiver rule is either unsourced (the app then says "not confirmed") or carries its own
+        # official source, a verbatim quote and the day a person read it. Never half of that.
+        su, q, vo = fw.get("source_url"), fw.get("quote"), fw.get("verified_on")
+        if any(x is not None for x in (su, q, vo)):
+            need(str(su or "").startswith("https://"), "fee_waiver source_url must be https")
+            need(
+                not any(h in str(su or "").lower() for h in UNOFFICIAL_HOSTS),
+                "fee_waiver source_url is a comparison site or forum, not an official source",
+            )
+            need(bool(str(q or "").strip()), "fee_waiver needs the bank's verbatim quote")
+            need(bool(DATE_RE.match(str(vo or ""))), "fee_waiver verified_on must be YYYY-MM-DD")
+            need(
+                any(x.get("url") == su and x.get("kind") in OFFICIAL_KINDS for x in srcs),
+                "fee_waiver source_url must be an official source listed in the card's sources",
+            )
     if card.get("confidence") == "high":
         need(
             any(s.get("kind") in {"bank_page", "kfs", "tc_pdf"} for s in srcs),

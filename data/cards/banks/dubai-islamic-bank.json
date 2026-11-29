@@ -258,7 +258,10 @@
     "spend_minor": 6000000,
     "period": "year",
     "first_year_free": true,
-    "text": "Annual fee AED 733.95 waived from year two with AED 60,000 annual spend; first year free for cards approved by 31 Dec 2026"
+    "text": "Annual fee AED 733.95 waived from year two with AED 60,000 annual spend; first year free for cards approved by 31 Dec 2026",
+    "source_url": "https://www.dib.ae/personal/cards/shams-dib-infinite-covered-card",
+    "quote": "No annual fee for the first year and fee waived for subsequent years on a minimum annual spend of AED 60,000",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 2000000,
    "fx_markup_pct": null,
@@ -544,7 +547,10 @@
     "spend_minor": 3000000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later years waived with AED 30,000 annual spend (bank page)"
+    "text": "First year free; later years waived with AED 30,000 annual spend (bank page)",
+    "source_url": "https://www.dib.ae/personal/cards/shams-dib-signature-covered-card",
+    "quote": "No annual fee for the first year and fee waived for subsequent years on a minimum annual spend of AED 30,000",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": null,
    "reward_structure": {
@@ -645,7 +651,10 @@
     "spend_minor": 1500000,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; later years waived with AED 15,000 annual spend (bank page)"
+    "text": "First year free; later years waived with AED 15,000 annual spend (bank page)",
+    "source_url": "https://www.dib.ae/personal/cards/shams-dib-platinum-covered-card",
+    "quote": "No annual fee for the first year and fee waived for subsequent years on a minimum annual spend of AED 15,000",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": null,
    "reward_structure": {

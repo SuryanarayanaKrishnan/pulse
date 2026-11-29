@@ -453,7 +453,10 @@
     "spend_minor": 2400000,
     "period": "year",
     "first_year_free": false,
-    "text": "Waived with AED 24,000 of non-education spend in the previous year"
+    "text": "Waived with AED 24,000 of non-education spend in the previous year",
+    "source_url": "https://www.bankfab.com/en-ae/personal/credit-cards/gems-world",
+    "quote": "Enjoy no annual fee if you spend 24,000 or more on non-educational spending in the previous year.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.61,
@@ -1363,10 +1366,10 @@
    "annual_fee_minor": 31500,
    "joining_fee_minor": 0,
    "fee_waiver": {
-    "spend_minor": 4800000,
+    "spend_minor": null,
     "period": "year",
     "first_year_free": false,
-    "text": "Waived from the second year with AED 48,000 eligible retail spend in the prior 12 months"
+    "text": "No fee waiver is stated on the bank's page (checked 2026-11-29); a spend-based waiver we held earlier is not confirmed"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 2.61,
@@ -1652,7 +1655,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "First year free; AED 105 incl. VAT afterwards per fee schedule"
+    "text": "First year free; AED 105 incl. VAT afterwards per fee schedule",
+    "source_url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-z-card",
+    "quote": "No annual fees for the first year",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 0,

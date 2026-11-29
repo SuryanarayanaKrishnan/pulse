@@ -366,7 +366,10 @@
     "spend_minor": 900000,
     "period": "year",
     "first_year_free": true,
-    "text": "Year 1 free; from year 2 waived at AED 9,000 annual spend"
+    "text": "Year 1 free; from year 2 waived at AED 9,000 annual spend",
+    "source_url": "https://www.citibank.ae/credit-cards/compare",
+    "quote": "No annual fee in year 1. From year 2 onwards the annual fee is waived unless a minimum annual spend of AED 9,000 is not met,",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 800000,
    "fx_markup_pct": 2.99,
@@ -480,7 +483,10 @@
     "spend_minor": null,
     "period": "year",
     "first_year_free": true,
-    "text": "No fee in year 1; bank page says the AED 300 fee is waived from year 2 without conditions"
+    "text": "No fee in year 1; bank page says the AED 300 fee is waived from year 2 without conditions",
+    "source_url": "https://www.citibank.ae/credit-cards",
+    "quote": "No annual membership fee (AMF) in year 1. AMF of AED 300 is waived for year 2 onwards without conditions.",
+    "verified_on": "2026-11-29"
    },
    "min_salary_minor": 500000,
    "fx_markup_pct": 2.99,
