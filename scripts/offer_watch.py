@@ -194,6 +194,67 @@ def catalog_expiries(catalog: dict, today: date) -> list[dict]:
     return out
 
 
+STATUS = ROOT / "data" / "packs" / "source_status.json"
+
+
+def build_source_status(
+    prev: dict,
+    catalog: dict,
+    targets: list[tuple[str, list[str]]],
+    read_ok: set[str],
+    changes: list[dict],
+    today: date,
+) -> dict:
+    """What the phone needs to label each card fact: when did we last read the bank's own page, and did it change.
+
+    Per card: ``read_on`` = last day a watched official page for the card was read OK (kept from the last
+    run when today's read failed), ``status`` = ``ok`` | ``changed`` (an official page changed and nobody has
+    re-verified the card since) | ``unreadable`` (a watched page could not be read today).
+    """
+    old = prev.get("cards", {})
+    changed_on: dict[str, str] = {}
+    for ch in changes:
+        if "added" in ch or "removed" in ch:
+            for cid in ch["card_ids"]:
+                changed_on[cid] = ch["detected_on"]
+    pages: dict[str, list[str]] = {}
+    for url, ids in targets:
+        for cid in ids:
+            if not cid.startswith("claim:"):
+                pages.setdefault(cid, []).append(url)
+    verified = {
+        c["id"]: max((s["verified_on"] for s in c.get("sources", []) if s.get("verified_on")), default="")
+        for c in catalog["cards"]
+    }
+    cards: dict[str, dict] = {}
+    for cid, urls in sorted(pages.items()):
+        prev_c = old.get(cid, {})
+        read_all = all(u in read_ok for u in urls)
+        read_on = today.isoformat() if any(u in read_ok for u in urls) else prev_c.get("read_on")
+        ch = changed_on.get(cid) or prev_c.get("changed_on")
+        # A change stays flagged until the card's sources were re-verified on or after that day.
+        flagged = bool(ch) and verified.get(cid, "") < ch
+        status = "changed" if flagged else ("ok" if read_all else "unreadable")
+        entry: dict = {"status": status}
+        if read_on:
+            entry["read_on"] = read_on
+        if flagged:
+            entry["changed_on"] = ch
+        cards[cid] = entry
+    return {"cards": cards}
+
+
+def write_source_status(
+    catalog: dict, targets: list, read_ok: set[str], changes: list[dict], today: date
+) -> None:
+    prev = json.loads(STATUS.read_text()) if STATUS.exists() else {"version": 0, "cards": {}}
+    new = build_source_status(prev, catalog, targets, read_ok, changes, today)
+    if new["cards"] == prev.get("cards"):
+        return
+    version = max(int(today.strftime("%Y%m%d")), prev.get("version", 0) + 1)
+    STATUS.write_text(json.dumps({"version": version, **new}, indent=1, ensure_ascii=False) + "\n")
+
+
 def main(argv: list[str]) -> int:
     limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
     offline = Path(argv[argv.index("--offline-dir") + 1]) if "--offline-dir" in argv else None
@@ -205,6 +266,7 @@ def main(argv: list[str]) -> int:
     robots: dict[str, urllib.robotparser.RobotFileParser] = {}
     last_hit: dict[str, float] = {}
     changes, errors, thin = [], [], []
+    read_ok: set[str] = set()
 
     for url, card_ids in targets:
         host = urllib.parse.urlsplit(url).netloc
@@ -233,6 +295,7 @@ def main(argv: list[str]) -> int:
         if not raw.startswith("PDFSHA256:") and (len(raw) < THIN_CHARS or not lines):
             thin.append(url)
             continue
+        read_ok.add(url)
         if old is not None:
             d = diff_lines(old["lines"], lines)
             if d["added"] or d["removed"]:
@@ -254,6 +317,8 @@ def main(argv: list[str]) -> int:
         "thin_pages": thin,
         "errors": errors,
     }
+    if not offline and limit is None:
+        write_source_status(catalog, targets, read_ok, changes, today)
     FEED.write_text(json.dumps(feed, indent=1, ensure_ascii=False) + "\n")
     print(
         f"## Offer watch {today}\n- pages checked: {len(targets)}\n- changes: {len(changes)}\n- thin/JS pages: {len(thin)}\n- errors: {len(errors)}"

@@ -28,3 +28,27 @@ def test_parse_dates_formats():
     assert ow.parse_dates("until 5th Jan 2027") == [date(2027, 1, 5)]
     assert ow.parse_dates("ends December 31, 2026") == [date(2026, 12, 31)]
     assert ow.parse_dates("2026-11-30") == [date(2026, 11, 30)]
+
+
+def _catalog(verified="2026-11-01"):
+    return {"cards": [{"id": "a", "sources": [{"verified_on": verified}]}, {"id": "b", "sources": []}]}
+
+
+def test_source_status_read_changed_unreadable():
+    today = date(2026, 12, 6)
+    targets = [("u1", ["a", "claim:x"]), ("u2", ["b"])]
+    prev = {"cards": {"b": {"status": "ok", "read_on": "2026-11-29"}}}
+    changes = [{"url": "u1", "card_ids": ["a"], "detected_on": "2026-12-06", "added": ["x"], "removed": []}]
+    out = ow.build_source_status(prev, _catalog(), targets, {"u1"}, changes, today)["cards"]
+    assert out["a"] == {"status": "changed", "read_on": "2026-12-06", "changed_on": "2026-12-06"}
+    # u2 failed today: keep the last good read date, flag as unreadable
+    assert out["b"] == {"status": "unreadable", "read_on": "2026-11-29"}
+    assert "claim:x" not in out
+
+
+def test_source_status_change_clears_after_reverify():
+    prev = {"cards": {"a": {"status": "changed", "read_on": "2026-12-06", "changed_on": "2026-12-06"}}}
+    out = ow.build_source_status(
+        prev, _catalog("2026-12-08"), [("u1", ["a"])], {"u1"}, [], date(2026, 12, 9)
+    )["cards"]
+    assert out["a"] == {"status": "ok", "read_on": "2026-12-09"}

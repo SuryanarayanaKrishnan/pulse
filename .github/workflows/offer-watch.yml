@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "pulse-offer-watch"
           git config user.email "offer-watch@users.noreply.github.com"
-          git add data/cards/snapshots data/cards/offers_feed.json data/cards/catalog.json
+          git add data/cards/snapshots data/cards/offers_feed.json data/cards/catalog.json data/packs/source_status.json
           git diff --cached --quiet || (git commit -m "chore(offers): daily snapshot" && git push)
       - name: Find card data that has gone stale
         id: fresh
