@@ -239,7 +239,7 @@ async def test_card_due_dates_and_safe_to_spend(new_user, sessionmaker_):
     goal_part = -(-60_000 * min(s["days_left"], 30) // 30)
     assert kinds["goal"]["amount_minor"] == goal_part
     # on the last day of a month the horizon is next month's end, so the EMI falls due twice
-    emis = 1 + (add_months(TODAY, 1) <= s["until"])
+    emis = 1 + (add_months(TODAY, 1) <= date.fromisoformat(s["until"]))
     assert s["by_kind"]["loan"] == 100_000 * emis
     assert s["committed_minor"] == 170_000 + 100_000 * emis + goal_part
     assert s["safe_to_spend_minor"] == 1_000_000 - s["committed_minor"]
