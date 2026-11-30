@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-11-25",
+ "as_of": "2026-11-30",
  "note": "Curated card intel (tips, caveats, combos, offer changes) mostly from community reports such as r/UAECreditCards. Every item is dated and sourced. 'reported' means one or two unverified user reports; the app words it as such. Candidates from the Reddit scraper land in intel_candidates.json and are promoted here by a human.",
  "items": [
   {
@@ -94,7 +94,7 @@
    "id": "sib-cashback-tabby-wallet-only",
    "kind": "caveat",
    "title": "Paying Tabby with the SIB Cashback card: use Apple/Google/Samsung Pay",
-   "body": "Statement evidence shared on r/UAECreditCards: a Tabby repayment paid with the card details (merchant shows as 'TABBY 800 ...') earned 0.5%, while the same repayment through Apple Pay (merchant 'TABBY FZ LLC' / 'TABBYDUBAI') earned 10% on the September statement. Several members confirmed 10% through Apple Pay or Google Pay in October, and one says a SIB call confirmed it as eligible. SIB care also told another member that MCC 5999 earns only 0.5%, and Tabby's merchant code is not consistent, so it may change again. Tip from the thread: pre-check the MCC by paying Tabby with a prepaid card that shows it. Tabby can also charge up to about 1% to repay by card. Check the cashback line after the first repayment.",
+   "body": "Statement evidence shared on r/UAECreditCards: a Tabby repayment paid with the card details (merchant shows as 'TABBY 800 ...') earned 0.5%, while the same repayment through Apple Pay (merchant 'TABBY FZ LLC' / 'TABBYDUBAI') earned 10% on the September statement. Several members confirmed 10% through Apple Pay or Google Pay in October, and one says a SIB call confirmed it as eligible. SIB care also told another member that MCC 5999 earns only 0.5%, and Tabby's merchant code is not consistent, so it may change again. Tip from the thread: pre-check the MCC by paying Tabby with a prepaid card that shows it. Tabby can also charge up to about 1% to repay by card. Check the cashback line after the first repayment. Update 2026-11-30: a new thread reports the Android path differs. Paying Tabby with the card, or through Google Pay on Samsung, showed 'Tabby 800' (not eligible) for some members while Apple Pay showed 'Tabby Dubai'; one member got AED 15 cashback instead of the usual AED 300 after the card moved to the new version. Others on Samsung still saw 'Tabby Dubai'. Annual fee was charged to a member who met the spend and refunded after a complaint.",
    "card_ids": [
     "sib-cashback",
     "tabby-card"
@@ -131,13 +131,19 @@
      "kind": "blog",
      "url": "https://kredit.ae/blog/sib-tabby-cashback.md",
      "as_of": "2026-11-24"
+    },
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y6kxgu/",
+     "as_of": "2026-11-28"
     }
    ],
    "conflicts": [
-    "The kredit.ae blog says wallets do not override MCC 5999; statement evidence in the Reddit thread says the wallet path earned 10%. Results can change month to month."
+    "The kredit.ae blog says wallets do not override MCC 5999; statement evidence in the Reddit thread says the wallet path earned 10%. Results can change month to month.",
+    "Reports on Android conflict: one Samsung member got 'Tabby Dubai' through Google Pay, others got 'Tabby 800' and no 10%. Apple Pay is the only path with repeated confirmations."
    ],
    "first_seen": "2026-11-25",
-   "last_confirmed": "2026-11-25",
+   "last_confirmed": "2026-11-30",
    "tier": "plus"
   },
   {
@@ -282,7 +288,7 @@
    "id": "liv-wio-card-bill-stack",
    "kind": "combo",
    "title": "Pay card bills through Liv, settle Liv with Wio",
-   "body": "A new r/UAECreditCards post (23 Nov) proposes paying other credit card bills, such as a Tabby or SIB card, through Liv, then settling the Liv bill with a Wio card. The poster counts up to 9% on the first card, 1% on Liv Cashback Plus for new customers (0.5% existing) and 0.5% on Wio. It is unproven ('if this works as expected'), Wio's own terms limit bill-pay cashback and need an eligible spend, and the first payment may be treated as a transfer. Test with a small bill first.",
+   "body": "A new r/UAECreditCards post (23 Nov) proposes paying other credit card bills, such as a Tabby or SIB card, through Liv, then settling the Liv bill with a Wio card. The poster counts up to 9% on the first card, 1% on Liv Cashback Plus for new customers (0.5% existing) and 0.5% on Wio. It is unproven ('if this works as expected'), Wio's own terms limit bill-pay cashback and need an eligible spend, and the first payment may be treated as a transfer. Test with a small bill first. Update 2026-11-30: the thread has 77 comments but no member has shown a statement. Commenters note Liv has not shared its terms, one member sees 'cashback limit reached' on Liv before any payment, and a Dubai First route (1% on other-card payments, reported caps AED 200 a month on AED 20,000 of transfers and AED 500 a year) is suggested as an alternative. All unverified.",
    "card_ids": [
     "liv-cashback-plus",
     "wio-credit",
@@ -299,10 +305,15 @@
      "kind": "reddit",
      "url": "https://www.reddit.com/r/UAECreditCards/comments/1y3plyi/",
      "as_of": "2026-11-23"
+    },
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y8856e/",
+     "as_of": "2026-11-29"
     }
    ],
    "first_seen": "2026-11-25",
-   "last_confirmed": "2026-11-25"
+   "last_confirmed": "2026-11-30"
   },
   {
    "id": "mashreq-noon-govt-rate-cut",
@@ -356,14 +367,14 @@
    "id": "white-friday-2026-noon-stack",
    "kind": "combo",
    "title": "White Friday: ENBD noon One stacks with noon grocery offer",
-   "body": "From a community deals thread: noon groceries had a 40% discount (up to AED 25) on any Visa from 23 to 27 Nov, and the ENBD noon card adds 10% cashback on top, for roughly 50% off. ADIB cards had a 30% noon discount (max AED 150) from 19 to 27 Nov. Offers end 27 Nov.",
+   "body": "From a community deals thread: noon groceries had a 40% discount (up to AED 25) on any Visa from 23 to 27 Nov, and the ENBD noon card adds 10% cashback on top, for roughly 50% off. ADIB cards had a 30% noon discount (max AED 150) from 19 to 27 Nov. Offers end 27 Nov. Retired 2026-11-30: offer window ended 27 Nov.",
    "card_ids": [
     "enbd-noon-one",
     "adib-cashback-covered"
    ],
    "severity": "info",
    "confidence": "reported",
-   "status": "active",
+   "status": "retired",
    "valid_from": "2026-11-25",
    "valid_until": "2026-11-27",
    "review_by": "2026-11-27",
@@ -376,6 +387,65 @@
    ],
    "first_seen": "2026-11-25",
    "last_confirmed": "2026-11-25"
+  },
+  {
+   "id": "mashreq-24x7-wallet-add-fails",
+   "kind": "caveat",
+   "title": "Mashreq 24X7 Cashback: new card may not add to Apple, Google or Samsung Pay",
+   "body": "Several independent members, across two threads in late November, report the new Mashreq 24X7 Cashback card activates but fails to add to Apple Wallet, Google Pay or Samsung Pay, from the app or manually; Mashreq opened cases without a fix, and one says an instalment at a gold shop POS was declined. The tap-to-pay physical card works for some. The card also disappeared from the Mashreq app's apply list for people who already hold a Mashreq cashback card. The 7% dining and 4% international rates in the catalog come from Mashreq's page. Another member doubts the 20% merchant offers apply when paying through a wallet. If you rely on a wallet, check this before applying.",
+   "card_ids": [
+    "mashreq-24x7-cashback"
+   ],
+   "severity": "warn",
+   "confidence": "corroborated",
+   "status": "active",
+   "valid_from": "2026-11-30",
+   "valid_until": null,
+   "review_by": "2026-12-14",
+   "sources": [
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y6n1u0/",
+     "as_of": "2026-11-29"
+    },
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y7ao3m/",
+     "as_of": "2026-11-29"
+    }
+   ],
+   "conflicts": [
+    "One member added it through the bank app; others failed the same way. Mashreq has not published a notice."
+   ],
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30"
+  },
+  {
+   "id": "enbd-noon-no-cashback-on-installments",
+   "kind": "offer_change",
+   "title": "ENBD noon: cashback reportedly stops on instalment purchases from 20 Nov",
+   "body": "One member says Emirates NBD customer service told them the noon card no longer earns cashback on instalment (EMI) payments from 20 November. Another saw no cashback line on a 3-month EMI at noon checkout, and a third says no cashback appeared on their statement. A member saw 5% cashback in the app on 23 Nov for a purchase, but did not say it was an instalment. Treat as likely but unconfirmed; check the cashback line before choosing EMI on this card.",
+   "card_ids": [
+    "enbd-noon-one"
+   ],
+   "severity": "warn",
+   "confidence": "reported",
+   "status": "active",
+   "valid_from": "2026-11-20",
+   "valid_until": null,
+   "review_by": "2026-12-21",
+   "sources": [
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y6ql6q/",
+     "as_of": "2026-11-29"
+    }
+   ],
+   "conflicts": [
+    "No Emirates NBD notice was found; a member's 23 Nov screenshot shows 5% in the app but the purchase type is unclear."
+   ],
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30"
   }
  ]
 }
