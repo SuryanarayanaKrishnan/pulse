@@ -238,7 +238,10 @@ async def test_card_due_dates_and_safe_to_spend(new_user, sessionmaker_):
     assert kinds["card_due"]["amount_minor"] == 170_000 and kinds["loan"]["amount_minor"] == 100_000
     goal_part = -(-60_000 * min(s["days_left"], 30) // 30)
     assert kinds["goal"]["amount_minor"] == goal_part
-    assert s["committed_minor"] == 170_000 + 100_000 + goal_part
+    # on the last day of a month the horizon is next month's end, so the EMI falls due twice
+    emis = 1 + (add_months(TODAY, 1) <= s["until"])
+    assert s["by_kind"]["loan"] == 100_000 * emis
+    assert s["committed_minor"] == 170_000 + 100_000 * emis + goal_part
     assert s["safe_to_spend_minor"] == 1_000_000 - s["committed_minor"]
     assert s["per_day_minor"] == s["safe_to_spend_minor"] // s["days_left"]
     assert s["by_kind"]["card_due"] == 170_000
