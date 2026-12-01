@@ -1,5 +1,5 @@
 {
- "version": 20261131,
+ "version": 20261201,
  "cards": {
   "adcb-365-cashback": {
    "status": "unreadable"
@@ -36,83 +36,83 @@
   },
   "adib-aldar-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-aldar-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-cashback-covered": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-etihad-guest-gold": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-etihad-guest-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-etihad-guest-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-exceed-visa": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-marriott-bonvoy-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-marriott-bonvoy-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-share-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-share-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-skywards-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-skywards-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-smiles-classic": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "adib-smiles-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "ajman-bright-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "ajman-bright-titanium": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "ajman-bright-world": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "ajman-life-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "ajman-life-world": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "ajman-ultracash": {
    "status": "unreadable"
@@ -122,15 +122,15 @@
   },
   "al-masraf-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "al-masraf-world": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "al-masraf-world-elite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "cbd-one": {
    "status": "unreadable"
@@ -158,87 +158,87 @@
   },
   "citi-cashback": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "citi-premier": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "citi-prestige": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "citi-ready-credit": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "citi-rewards": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "citi-simplicity": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "citi-ultima": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "deem-platinum": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "deem-titanium": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "deem-world": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-consumer-cashback-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-consumer-cashback-reward": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-prime-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-prime-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-shams-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-shams-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-shams-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-skywards-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-skywards-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dib-skywards-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "dubai-first-cashback": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "ei-amazon-platinum": {
    "status": "unreadable"
@@ -398,100 +398,102 @@
   },
   "fab-adnoc-rewards": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-blue-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-blue-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-blue-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-cashback": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-du-titanium": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-elite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-etihad-guest-infinite": {
-   "status": "ok",
-   "read_on": "2026-11-30"
+   "status": "changed",
+   "read_on": "2026-12-01",
+   "changed_on": "2026-12-01"
   },
   "fab-etihad-guest-platinum": {
-   "status": "ok",
-   "read_on": "2026-11-30"
+   "status": "changed",
+   "read_on": "2026-12-01",
+   "changed_on": "2026-12-01"
   },
   "fab-etihad-guest-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-gems-world": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-rewards-active": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-rewards-indulge": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-share-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-share-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-share-signature": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-travel": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "fab-z-card": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "hsbc-advance": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "hsbc-cash-plus": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "hsbc-live-plus": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "hsbc-premier": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "hsbc-skywards-infinite": {
    "status": "changed",
-   "read_on": "2026-11-30",
+   "read_on": "2026-12-01",
    "changed_on": "2026-11-30"
   },
   "hsbc-skywards-signature": {
    "status": "changed",
-   "read_on": "2026-11-30",
+   "read_on": "2026-12-01",
    "changed_on": "2026-11-30"
   },
   "liv-cashback": {
@@ -508,79 +510,79 @@
   },
   "mashreq-24x7-cashback": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-aura": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-aura-world": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-aura-world-elite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-cashback": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-io": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-noon": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-platinum-plus": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mashreq-solitaire": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mawarid-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mawarid-titanium": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mawarid-world": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "mawarid-world-elite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "nbf-classic": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "nbf-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "nbf-platinum-exclusive": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "nbq-gold": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "nbq-infinite": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "nbq-platinum": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "rakbank-air-arabia-platinum": {
    "status": "unreadable"
@@ -599,23 +601,23 @@
   },
   "scb-journey": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "scb-manhattan-rewards-plus": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "scb-simply-cash": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "scb-smart-saadiq": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "scb-x-card": {
    "status": "unreadable",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   },
   "sib-cashback": {
    "status": "unreadable"
@@ -640,7 +642,7 @@
   },
   "wio-credit": {
    "status": "ok",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-01"
   }
  }
 }

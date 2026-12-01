@@ -1,67 +1,21 @@
 {
- "generated_on": "2026-11-30",
+ "generated_on": "2026-12-01",
  "changes": [
   {
-   "url": "https://www.hsbc.ae/credit-cards/products/skywards-infinite/",
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/etihad-guest-platinum",
    "card_ids": [
-    "hsbc-skywards-infinite"
+    "fab-etihad-guest-infinite",
+    "fab-etihad-guest-platinum"
    ],
-   "detected_on": "2026-11-30",
-   "added": [
-    "Get an ⃃800 Amazon gift card when you successfully apply for a new HSBC Emirates Skywards Infinite Credit Card. Offer ends on 30 November 2026. Offer T&Cs apply."
-   ],
+   "detected_on": "2026-12-01",
+   "added": [],
    "removed": [
-    "Get a chance to be one of 5 lucky winners to get 100,000 Skywards Miles when you successfully apply for a new HSBC Emirates Skywards Infinite Credit Card. Offer valid from 1 September 2026 to 31 October 2026. T&Cs apply (PDF)"
-   ]
-  },
-  {
-   "url": "https://www.hsbc.ae/credit-cards/products/skywards-infinite/",
-   "card_ids": [
-    "hsbc-skywards-infinite"
-   ],
-   "detected_on": "2026-11-30",
-   "expiring": {
-    "line": "Get an ⃃800 Amazon gift card when you successfully apply for a new HSBC Emirates Skywards Infinite Credit Card. Offer ends on 30 November 2026. Offer T&Cs apply.",
-    "date": "2026-11-30",
-    "days_left": 0
-   }
-  },
-  {
-   "url": "https://www.hsbc.ae/credit-cards/products/skywards-signature/",
-   "card_ids": [
-    "hsbc-skywards-signature"
-   ],
-   "detected_on": "2026-11-30",
-   "added": [
-    "T&Cs apply (PDF). Offer ends 31 December 2026."
-   ],
-   "removed": [
-    "T&Cs apply (PDF). Offer ends 30 November 2026."
+    "Get up to 40,000 miles with a new card",
+    "Apply for a new Etihad Guest Platinum Credit Card and you’ll get double the welcome miles with 20,000 joining miles plus 20,000 bonus miles when you meet the three-month spend target of  25,000. Emirati customers can enjoy their first year with no annual fee."
    ]
   }
  ],
- "catalog_welcome_offers_expiring": [
-  {
-   "card_id": "adib-marriott-bonvoy-infinite",
-   "valid_until": "2026-11-30",
-   "days_left": 0
-  },
-  {
-   "card_id": "enbd-marriott-bonvoy-world-elite",
-   "valid_until": "2026-11-30",
-   "days_left": 0
-  },
-  {
-   "card_id": "fab-cashback",
-   "valid_until": "2026-11-30",
-   "days_left": 0
-  },
-  {
-   "card_id": "fab-etihad-guest-platinum",
-   "valid_until": "2026-11-30",
-   "days_left": 0
-  }
- ],
+ "catalog_welcome_offers_expiring": [],
  "thin_pages": [],
  "errors": [
   {
