@@ -173,7 +173,10 @@ async def test_cashflow_months_and_projection(new_user):
     assert out["months"][-3]["spend_minor"] == 300_000
     p = out["projection"]
     assert p["available"] and p["start_balance_minor"] == 2_000_000 and len(p["days"]) == 15
-    assert p["days"][0]["date"] == TODAY.isoformat() and p["lowest_balance_minor"] <= 2_000_000
+    assert p["days"][0]["date"] == TODAY.isoformat()
+    # On the 1st the recurring payroll lands on day one, lifting the balance
+    # above where it started, so "never above the start" only holds other days.
+    assert TODAY.day == 1 or p["lowest_balance_minor"] <= 2_000_000
     assert p["daily_variable_spend_minor"] > 0 and p["assumptions"]
     trends = (await api.get("/v1/insights/spend-trends?months=6&top=5")).json()
     g = next(c for c in trends["categories"] if c["slug"] == "groceries")
