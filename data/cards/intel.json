@@ -6,7 +6,7 @@
   {
    "id": "reddit-tabby-sib-chain",
    "kind": "combo",
-   "title": "The Reddit stack: Tabby card, repaid by SIB Cashback, SIB paid by another card",
+   "title": "Spend on Tabby, repay it with SIB Cashback via Apple Pay",
    "body": "Spend with the Tabby card, repay Tabby from the SIB Cashback card through Apple Pay or Google Pay so the repayment earns SIB's online rate, then pay the SIB bill with a card that may add its own cashback. Only the first two steps are counted in the figure. The repayment rate and Tabby's repayment fee both come from community reports; check the cashback line after your first repayment.",
    "card_ids": [
     "tabby-card",
@@ -93,7 +93,7 @@
   {
    "id": "sib-cashback-tabby-wallet-only",
    "kind": "caveat",
-   "title": "Paying Tabby with the SIB Cashback card: use Apple/Google/Samsung Pay",
+   "title": "Repay Tabby with SIB via Apple or Google Pay, never card number: 10% vs 0.5%",
    "body": "Statement evidence shared on r/UAECreditCards: a Tabby repayment paid with the card details (merchant shows as 'TABBY 800 ...') earned 0.5%, while the same repayment through Apple Pay (merchant 'TABBY FZ LLC' / 'TABBYDUBAI') earned 10% on the September statement. Several members confirmed 10% through Apple Pay or Google Pay in October, and one says a SIB call confirmed it as eligible. SIB care also told another member that MCC 5999 earns only 0.5%, and Tabby's merchant code is not consistent, so it may change again. Tip from the thread: pre-check the MCC by paying Tabby with a prepaid card that shows it. Tabby can also charge up to about 1% to repay by card. Check the cashback line after the first repayment. Update 2026-11-30: a new thread reports the Android path differs. Paying Tabby with the card, or through Google Pay on Samsung, showed 'Tabby 800' (not eligible) for some members while Apple Pay showed 'Tabby Dubai'; one member got AED 15 cashback instead of the usual AED 300 after the card moved to the new version. Others on Samsung still saw 'Tabby Dubai'. Annual fee was charged to a member who met the spend and refunded after a complaint.",
    "card_ids": [
     "sib-cashback",
@@ -149,7 +149,7 @@
   {
    "id": "noon-platform-plus-cash",
    "kind": "combo",
-   "title": "Shopping at noon: platform card or cash card",
+   "title": "noon: a noon card only pays off above ~60% of online spend, else use cash back",
    "body": "A noon co-brand card wins only if roughly 60 to 70 percent or more of your online spend is at noon; below that a flat cash card returns more. Noon credits cannot be moved to a bank account, while the SIB Cashback card pays cash.",
    "card_ids": [
     "enbd-noon-one",
@@ -175,7 +175,7 @@
   {
    "id": "talabat-first-ten-then-dining",
    "kind": "combo",
-   "title": "Talabat: ADCB for the first ten orders, a dining card for the rest",
+   "title": "Talabat: ADCB card for your first 10 orders a month, a dining card after",
    "body": "The ADCB Talabat card pays back about AED 35 on each of the first ten Talabat orders a month (AED 2,500 monthly card spend needed). Use a dining cashback card such as Mashreq 24X7 for the rest. Check how Talabat is coded on your first statement.",
    "card_ids": [
     "adcb-talabat",
@@ -201,7 +201,7 @@
   {
    "id": "amazon-prime-or-online-cash",
    "kind": "combo",
-   "title": "Amazon.ae: co-brand if you have Prime, otherwise a 10% online card",
+   "title": "Amazon.ae: Prime gets most from the EI Amazon card, else use a 10% online card",
    "body": "Prime members get the most from the Emirates Islamic Amazon World card; others may do better with an online cashback card until its monthly cap.",
    "card_ids": [
     "ei-amazon-world",
@@ -227,7 +227,7 @@
   {
    "id": "wio-card-bill-pairing",
    "kind": "combo",
-   "title": "Pair Wio with your other cards' bills",
+   "title": "Wio: pay other cards' bills with it for up to 0.5% back (check terms)",
    "body": "Wio says its credit card earns up to 0.5% cashback, up to AED 2,500 a month, when you pay your other credit cards with it, terms apply. A comparison site adds that you need AED 5,000 of Wio retail spend that cycle, are not on the Standard plan, and are capped at 0.5% of your Wio credit limit; Wio's own pages do not show those conditions and its key fact statement could not be read. Check Wio's current terms first.",
    "card_ids": [
     "wio-credit"
@@ -257,7 +257,7 @@
   {
    "id": "mashreq-noon-credit-rate-drop",
    "kind": "offer_change",
-   "title": "Mashreq noon: credit rate drops in 2027",
+   "title": "Mashreq noon: spend big before 23 Jan 2027, rates drop then a AED 1,000 cap",
    "body": "Mashreq's noon card page says the 0.33% rate on government, utilities, education, charity, fuel, rental and telecom falls to 0.15% from 23 Jan 2027, and that from 7 Mar 2027 total cashback is capped at AED 1,000 per statement cycle. Cashback is paid as noon credits. Plan big spend before then.",
    "card_ids": [
     "mashreq-noon"
@@ -342,7 +342,7 @@
   {
    "id": "ei-switch-min-spend-4000",
    "kind": "offer_change",
-   "title": "EI Switch Cashback: minimum spend rises to AED 4,000",
+   "title": "EI Switch: needs AED 4,000 a month from 10 Jan 2027, up from 2,500",
    "body": "The minimum monthly spend for Emirates Islamic Switch Cashback rises from AED 2,500 to AED 4,000 per statement cycle from 10 January 2027. Other terms are reported unchanged.",
    "card_ids": [
     "ei-switch-cashback"
