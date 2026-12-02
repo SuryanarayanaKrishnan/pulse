@@ -119,7 +119,12 @@ def _check_rule_pack() -> list[str]:
             if text_re.search(c["text"]):
                 errs.append(f"parser_rules ignore[{i}] would hide a real transaction: {c['text'][:70]}")
     for i, r in enumerate(pack.get("senders", [])):
-        if not (isinstance(r, dict) and isinstance(r.get("institution"), str) and isinstance(r.get("sender"), str) and 0 < len(r["sender"]) <= 40):
+        if not (
+            isinstance(r, dict)
+            and isinstance(r.get("institution"), str)
+            and isinstance(r.get("sender"), str)
+            and 0 < len(r["sender"]) <= 40
+        ):
             errs.append(f"parser_rules senders[{i}]: needs institution and sender (max 40 characters)")
     return errs
 

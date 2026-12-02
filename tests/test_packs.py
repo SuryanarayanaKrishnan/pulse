@@ -62,7 +62,13 @@ def test_rule_pack_ignore_rules_cannot_hide_real_spends(tmp_path, monkeypatch):
     )
     assert content._check_rule_pack() == []
     (packs / "parser_rules.json").write_text(
-        json.dumps({"version": 3, "ignore": [{"pattern": "purchase of"}, {"pattern": "(unclosed"}], "senders": [{"institution": "enbd"}]})
+        json.dumps(
+            {
+                "version": 3,
+                "ignore": [{"pattern": "purchase of"}, {"pattern": "(unclosed"}],
+                "senders": [{"institution": "enbd"}],
+            }
+        )
     )
     errs = content._check_rule_pack()
     assert any("would hide a real transaction" in e for e in errs)
