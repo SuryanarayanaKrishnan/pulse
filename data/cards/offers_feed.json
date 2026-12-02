@@ -6,15 +6,15 @@
  "errors": [
   {
    "url": "https://sib.ae/en/cashback-card-faqs",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.liv.me/en/liv-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://m.sib.ae/en/Cashback-TCs",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.adcb.com/en/personal/cards/credit-cards/365-cashback-card.aspx",
@@ -69,8 +69,12 @@
    "error": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
+   "url": "https://www.alhilalbank.ae/en/personal/cards/credit-cards/cashback-credit-card",
+   "error": "disallowed by robots.txt"
+  },
+  {
    "url": "https://www.alhilalbank.ae/en/Images/ahb-cashback-faq.pdf",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.cbd.ae/personal/cards/credit-cards/cbd-one",
@@ -106,187 +110,187 @@
   },
   {
    "url": "https://www.emiratesislamic.ae/-/media/ei/pdfs/Key-Information/kfs_cards_ea.pdf",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/Personal-Banking/Cards/credit-cards/amazon-platinum-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/Personal-Banking/Cards/credit-cards/amazon-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/personal-banking/cards/credit-cards/cashback-plus-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/offers/emarati-credit-card-campaign",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/offers/bonus-etihad-miles-offer",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/personal-banking/cards/credit-cards/etihad-guest-saqer-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/personal-banking/cards/credit-cards/skywards-black-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/personal-banking/cards/credit-cards/skywards-infinite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/personal-banking/cards/credit-cards/skywards-signature-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesislamic.ae/en/personal-banking/cards/credit-cards/switch-cashback-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/darna-select-visa-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/darna-visa-infinite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/darna-visa-signature-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/diners-club-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/dnata-platinum-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/dnata-world-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/duo-credit-cards",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/etihad-guest-visa-elevate",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/etihad-guest-visa-inspire",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/go4it-gold-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/go4it-platinum-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/lulu-247-platinum-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/lulu-247-titanium-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/marriott-bonvoy-world-mastercard",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/marriott-bonvoy-world-elite-mastercard-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/mastercard-platinum-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/mastercard-titanium-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/noon-one-visa-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/priority-banking-visa-infinite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/share-visa-infinite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/share-visa-platinum-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/share-visa-signature-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/skywards-infinite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/skywards-signature-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/u-by-emaar-family-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/u-by-emaar-infinite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/u-by-emaar-infinite-credit-card-for-emiratis",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/u-by-emaar-signature-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/visa-flexi-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/visa-infinite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/visa-platinum-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/voyager-world-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/voyager-world-elite-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/webshopper-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.hsbc.ae/content/dam/hsbc/ae/docs/en/cards/kfs-credit-cards.pdf",
@@ -294,11 +298,11 @@
   },
   {
    "url": "https://www.liv.me/-/media/liv/website/pdf/2024/kfs/apr/liv-credit-card-key-facts-statement-kfs-english.pdf",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.liv.me/en/liv-tamayaz-credit-card",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://av.sc.com/ae/content/docs/ae-sp-price-guide-conventional-english-v3.pdf",
@@ -310,15 +314,15 @@
   },
   {
    "url": "https://sib.ae/en/Cashback-TCs",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://sib.ae/en/Smiles-TCs",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   },
   {
    "url": "https://www.sib.ae/en/personal-banking/credit-cards",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "disallowed by robots.txt"
   }
  ]
 }

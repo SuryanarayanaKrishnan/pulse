@@ -1,38 +1,49 @@
 {
- "version": 20261202,
+ "version": 20261203,
  "cards": {
   "adcb-365-cashback": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-betaqti": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-essential-cashback": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-lulu-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-lulu-titanium": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-shukran": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-talabat": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-touchpoints-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-touchpoints-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-touchpoints-titanium-gold": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adcb-traveller": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "adib-aldar-infinite": {
    "status": "ok",
@@ -118,7 +129,8 @@
    "status": "unreadable"
   },
   "al-hilal-cashback": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "al-masraf-platinum": {
@@ -134,25 +146,32 @@
    "read_on": "2026-12-02"
   },
   "cbd-one": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "cbd-smiles-visa-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "cbd-smiles-visa-signature": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "cbd-super-saver": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "cbd-visa-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "cbd-visa-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "cbd-yes-rewards": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "cbi-world-elite-exclusive": {
    "status": "ok",
@@ -243,160 +262,212 @@
    "read_on": "2026-12-02"
   },
   "ei-amazon-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-amazon-world": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-barca-cashback": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-cashback": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-cashback-plus": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-emarati": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-etihad-ameera": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-etihad-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-etihad-premium": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-etihad-saqer": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-flex": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-flex-elite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-rta": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-skywards-black": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-skywards-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-skywards-signature": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "ei-switch-cashback": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-darna-infinite-privilege": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-darna-select-visa": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-darna-visa-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-darna-visa-signature": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-diners-club": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-dnata-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-dnata-world": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-duo": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-etihad-guest-visa-elevate": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-etihad-guest-visa-inspire": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-go4it-gold": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-go4it-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-lulu-247-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-lulu-247-titanium": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-marriott-bonvoy-world": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-marriott-bonvoy-world-elite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-mastercard-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-mastercard-titanium": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-noon-one": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-priority-banking-visa-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-share-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-share-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-share-signature": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-skywards-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-skywards-signature": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-u-by-emaar-family": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-u-by-emaar-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-u-by-emaar-infinite-emirati": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-u-by-emaar-signature": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-visa-flexi": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-visa-infinite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-visa-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-voyager-world": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-voyager-world-elite": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "enbd-webshopper": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "fab-adnoc-rewards": {
    "status": "ok",
@@ -476,11 +547,13 @@
    "read_on": "2026-12-02"
   },
   "hsbc-cash-plus": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "hsbc-live-plus": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "hsbc-premier": {
@@ -498,16 +571,20 @@
    "changed_on": "2026-11-30"
   },
   "liv-cashback": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "liv-cashback-plus": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "liv-tamayaz-platinum": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "liv-tamayaz-world": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "mashreq-24x7-cashback": {
    "status": "ok",
@@ -606,33 +683,41 @@
    "read_on": "2026-12-02"
   },
   "scb-journey": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "scb-manhattan-rewards-plus": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "scb-simply-cash": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "scb-smart-saadiq": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "scb-x-card": {
-   "status": "unreadable",
+   "status": "blocked",
+   "blocked_since": "2026-12-02",
    "read_on": "2026-12-02"
   },
   "sib-cashback": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "sib-smiles-titanium": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "sib-smiles-world": {
-   "status": "unreadable"
+   "status": "blocked",
+   "blocked_since": "2026-12-02"
   },
   "tabby-card": {
    "status": "ok",
