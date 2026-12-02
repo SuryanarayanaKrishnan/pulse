@@ -82,6 +82,45 @@ def validate() -> list[str]:
                     re.compile(re.sub(r"\{(AMT|L4|M|DATE)\}", ".*", r["pattern"]))
                 except re.error as e:
                     errs.append(f"parser_rules sms[{i}]: bad pattern ({e})")
+    errs.extend(_check_rule_pack())
+    return errs
+
+
+CORPUS = ROOT / "tests" / "fixtures" / "capture_corpus.json"
+
+
+def _check_rule_pack() -> list[str]:
+    """`ignore` and `senders` rules in parser_rules.json: well formed, and an
+    ignore rule must not swallow a message the labelled corpus says is a real
+    transaction (a bad rule would hide spends on every phone)."""
+    errs: list[str] = []
+    f = PACKS / "parser_rules.json"
+    if not f.exists():
+        return errs
+    pack = _load(f)
+    corpus = json.loads(CORPUS.read_text(encoding="utf-8")) if CORPUS.exists() else []
+    for i, r in enumerate(pack.get("ignore", [])):
+        pat = r.get("pattern") if isinstance(r, dict) else None
+        if not isinstance(pat, str) or not pat or len(pat) > 400:
+            errs.append(f"parser_rules ignore[{i}]: needs a pattern of 1-400 characters")
+            continue
+        try:
+            text_re = re.compile(pat, re.I)
+            snd = r.get("sender")
+            snd_re = re.compile(snd, re.I) if snd else None
+        except re.error as e:
+            errs.append(f"parser_rules ignore[{i}]: bad pattern ({e})")
+            continue
+        for c in corpus:
+            if c["expect"]["outcome"] != "log":
+                continue
+            if snd_re and not snd_re.search(c.get("sender") or ""):
+                continue
+            if text_re.search(c["text"]):
+                errs.append(f"parser_rules ignore[{i}] would hide a real transaction: {c['text'][:70]}")
+    for i, r in enumerate(pack.get("senders", [])):
+        if not (isinstance(r, dict) and isinstance(r.get("institution"), str) and isinstance(r.get("sender"), str) and 0 < len(r["sender"]) <= 40):
+            errs.append(f"parser_rules senders[{i}]: needs institution and sender (max 40 characters)")
     return errs
 
 
