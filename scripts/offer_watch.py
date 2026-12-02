@@ -23,6 +23,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
@@ -154,11 +155,17 @@ class _Robots:
         self.std = urllib.robotparser.RobotFileParser(base + "/robots.txt")
         self.protego = None
         text = None
+        self.deny_all = False
         try:
             req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=15) as r:  # noqa: S310  https only
                 text = r.read(1_000_000).decode("utf-8", "replace")
-        except Exception:  # noqa: BLE001  unreachable robots.txt: only an explicit disallow blocks us
+        except urllib.error.HTTPError as e:
+            # A site that answers its robots.txt with 401/403 is refusing us: stay away (same as the
+            # stdlib reader). Other errors (404, timeouts): only an explicit disallow blocks us.
+            self.deny_all = e.code in (401, 403)
+            text = None
+        except Exception:  # noqa: BLE001
             text = None
         if text is not None:
             self.std.parse(text.splitlines())
@@ -168,12 +175,14 @@ class _Robots:
             self.std.parse([])
 
     def allowed(self, url: str) -> bool:
+        if self.deny_all:
+            return False
         if self.protego is not None:
             return bool(self.protego.can_fetch(url, UA))
         return self.std.can_fetch(UA, url)
 
     def stdlib_allowed(self, url: str) -> bool:
-        return self.std.can_fetch(UA, url)
+        return not self.deny_all and self.std.can_fetch(UA, url)
 
 
 ROBOTS_STATS = {"checked": 0, "blocked": 0, "stdlib_would_block": 0, "unblocked_by_protego": 0}
@@ -242,6 +251,18 @@ def catalog_expiries(catalog: dict, today: date) -> list[dict]:
 STATUS = ROOT / "data" / "packs" / "source_status.json"
 
 
+def blocked_urls(errors: list[dict]) -> set[str]:
+    """Pages the bank's site refused us (robots.txt or HTTP 401/403), as opposed to ones that just failed."""
+    return {
+        e["url"]
+        for e in errors
+        if "disallowed by robots.txt" in e["error"]
+        or "HTTP Error 403" in e["error"]
+        or "HTTP Error 401" in e["error"]
+        or e["error"] in ("http 403", "http 401")
+    }
+
+
 def build_source_status(
     prev: dict,
     catalog: dict,
@@ -249,12 +270,15 @@ def build_source_status(
     read_ok: set[str],
     changes: list[dict],
     today: date,
+    blocked: set[str] | None = None,
 ) -> dict:
     """What the phone needs to label each card fact: when did we last read the bank's own page, and did it change.
 
     Per card: ``read_on`` = last day a watched official page for the card was read OK (kept from the last
     run when today's read failed), ``status`` = ``ok`` | ``changed`` (an official page changed and nobody has
-    re-verified the card since) | ``unreadable`` (a watched page could not be read today).
+    re-verified the card since) | ``unreadable`` (a watched page could not be read today) | ``blocked`` (every
+    unread page was refused by the bank's site: robots.txt or a 403; ``blocked_since`` = first day seen, so the
+    phone can ask for a manual check).
     """
     old = prev.get("cards", {})
     changed_on: dict[str, str] = {}
@@ -279,8 +303,12 @@ def build_source_status(
         ch = changed_on.get(cid) or prev_c.get("changed_on")
         # A change stays flagged until the card's sources were re-verified on or after that day.
         flagged = bool(ch) and verified.get(cid, "") < ch
-        status = "changed" if flagged else ("ok" if read_all else "unreadable")
+        unread = [u for u in urls if u not in read_ok]
+        is_blocked = bool(unread) and all(u in (blocked or set()) for u in unread)
+        status = "changed" if flagged else ("ok" if read_all else ("blocked" if is_blocked else "unreadable"))
         entry: dict = {"status": status}
+        if status == "blocked":
+            entry["blocked_since"] = prev_c.get("blocked_since") or today.isoformat()
         if read_on:
             entry["read_on"] = read_on
         if flagged:
@@ -290,10 +318,15 @@ def build_source_status(
 
 
 def write_source_status(
-    catalog: dict, targets: list, read_ok: set[str], changes: list[dict], today: date
+    catalog: dict,
+    targets: list,
+    read_ok: set[str],
+    changes: list[dict],
+    today: date,
+    blocked: set[str] | None = None,
 ) -> None:
     prev = json.loads(STATUS.read_text()) if STATUS.exists() else {"version": 0, "cards": {}}
-    new = build_source_status(prev, catalog, targets, read_ok, changes, today)
+    new = build_source_status(prev, catalog, targets, read_ok, changes, today, blocked)
     if new["cards"] == prev.get("cards"):
         return
     version = max(int(today.strftime("%Y%m%d")), prev.get("version", 0) + 1)
@@ -363,7 +396,7 @@ def main(argv: list[str]) -> int:
         "errors": errors,
     }
     if not offline and limit is None:
-        write_source_status(catalog, targets, read_ok, changes, today)
+        write_source_status(catalog, targets, read_ok, changes, today, blocked_urls(errors))
     FEED.write_text(json.dumps(feed, indent=1, ensure_ascii=False) + "\n")
     print(
         f"## Offer watch {today}\n- pages checked: {len(targets)}\n- changes: {len(changes)}\n- thin/JS pages: {len(thin)}\n- errors: {len(errors)}"

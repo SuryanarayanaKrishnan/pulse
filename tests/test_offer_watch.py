@@ -80,3 +80,38 @@ def test_robots_protego_reads_wildcards_the_stdlib_reader_gets_wrong(monkeypatch
     assert ow.robots_ok("https://bank.example/other?x=1", cache) is False
     assert ow.ROBOTS_STATS["checked"] == 3
     assert ow.ROBOTS_STATS["blocked"] == 2
+
+
+def test_source_status_blocked_when_the_bank_refuses_us():
+    today = date(2026, 12, 6)
+    targets = [("u1", ["a"]), ("u2", ["b"]), ("u3", ["c"])]
+    errors = [
+        {"url": "u1", "error": "HTTP Error 403: Forbidden"},
+        {"url": "u2", "error": "<urlopen error timed out>"},
+        {"url": "u3", "error": "disallowed by robots.txt"},
+    ]
+    blocked = ow.blocked_urls(errors)
+    assert blocked == {"u1", "u3"}
+    prev = {"cards": {"a": {"status": "blocked", "blocked_since": "2026-12-01"}}}
+    cat = {"cards": [{"id": x, "sources": []} for x in "abc"]}
+    out = ow.build_source_status(prev, cat, targets, set(), [], today, blocked)["cards"]
+    assert out["a"] == {"status": "blocked", "blocked_since": "2026-12-01"}  # first day kept
+    assert out["b"]["status"] == "unreadable"  # a timeout is not a refusal
+    assert out["c"] == {"status": "blocked", "blocked_since": "2026-12-06"}
+
+
+def test_robots_403_means_stay_away(monkeypatch):
+    import urllib.error
+
+    def boom(*a, **k):
+        raise urllib.error.HTTPError("https://bank.example/robots.txt", 403, "Forbidden", {}, None)
+
+    monkeypatch.setattr(ow.urllib.request, "urlopen", boom)
+    assert ow.robots_ok("https://bank.example/en/card", {}) is False
+
+    # 404 means "no robots.txt": allowed.
+    def gone(*a, **k):
+        raise urllib.error.HTTPError("https://bank.example/robots.txt", 404, "Not Found", {}, None)
+
+    monkeypatch.setattr(ow.urllib.request, "urlopen", gone)
+    assert ow.robots_ok("https://bank2.example/en/card", {}) is True
