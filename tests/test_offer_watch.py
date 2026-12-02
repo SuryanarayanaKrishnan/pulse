@@ -52,3 +52,31 @@ def test_source_status_change_clears_after_reverify():
         prev, _catalog("2026-12-08"), [("u1", ["a"])], {"u1"}, [], date(2026, 12, 9)
     )["cards"]
     assert out["a"] == {"status": "ok", "read_on": "2026-12-09"}
+
+
+def test_robots_protego_reads_wildcards_the_stdlib_reader_gets_wrong(monkeypatch):
+    import io
+
+    import pytest
+
+    pytest.importorskip("protego")
+    robots_txt = "User-agent: *\nDisallow: /*?\nDisallow: /private/\nAllow: /en/personal/cards/\n"
+
+    class _Resp(io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    monkeypatch.setattr(ow.urllib.request, "urlopen", lambda *a, **k: _Resp(robots_txt.encode()))
+    cache: dict = {}
+    ow.ROBOTS_STATS.update(checked=0, blocked=0, stdlib_would_block=0, unblocked_by_protego=0)
+    # Allowed card page: the longest matching rule (Allow) wins.
+    assert ow.robots_ok("https://bank.example/en/personal/cards/gold.aspx", cache) is True
+    # A real disallow stays disallowed.
+    assert ow.robots_ok("https://bank.example/private/x", cache) is False
+    # A query string hits the wildcard rule (the stdlib reader would let it through): blocked.
+    assert ow.robots_ok("https://bank.example/other?x=1", cache) is False
+    assert ow.ROBOTS_STATS["checked"] == 3
+    assert ow.ROBOTS_STATS["blocked"] == 2

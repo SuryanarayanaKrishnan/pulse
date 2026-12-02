@@ -17,7 +17,6 @@ Usage: python scripts/offer_watch.py [--limit N] [--offline-dir DIR]
 
 from __future__ import annotations
 
-import contextlib
 import hashlib
 import html
 import json
@@ -30,6 +29,11 @@ import urllib.robotparser
 from datetime import UTC, date, datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
+
+try:
+    from protego import Protego
+except ImportError:  # the daily workflow installs it; without it the stdlib reader is the fallback
+    Protego = None
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "data" / "cards" / "catalog.json"
@@ -137,19 +141,60 @@ def diff_lines(old: list[str], new: list[str]) -> dict[str, list[str]]:
     return {"added": [x for x in new if x not in so], "removed": [x for x in old if x not in sn]}
 
 
-def robots_ok(url: str, cache: dict[str, urllib.robotparser.RobotFileParser]) -> bool:
+class _Robots:
+    """One host's robots.txt, read once and judged two ways.
+
+    Protego follows the standard (RFC 9309: wildcards, `$`, longest match wins). Python's
+    stdlib reader does not, and it blocks pages the bank actually allows. The stdlib verdict
+    is only counted so the daily report shows how many pages the switch unblocked; a page is
+    fetched only when protego allows it. Nothing here works around a disallow.
+    """
+
+    def __init__(self, base: str) -> None:
+        self.std = urllib.robotparser.RobotFileParser(base + "/robots.txt")
+        self.protego = None
+        text = None
+        try:
+            req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=15) as r:  # noqa: S310  https only
+                text = r.read(1_000_000).decode("utf-8", "replace")
+        except Exception:  # noqa: BLE001  unreachable robots.txt: only an explicit disallow blocks us
+            text = None
+        if text is not None:
+            self.std.parse(text.splitlines())
+            if Protego is not None:
+                self.protego = Protego.parse(text)
+        else:
+            self.std.parse([])
+
+    def allowed(self, url: str) -> bool:
+        if self.protego is not None:
+            return bool(self.protego.can_fetch(url, UA))
+        return self.std.can_fetch(UA, url)
+
+    def stdlib_allowed(self, url: str) -> bool:
+        return self.std.can_fetch(UA, url)
+
+
+ROBOTS_STATS = {"checked": 0, "blocked": 0, "stdlib_would_block": 0, "unblocked_by_protego": 0}
+
+
+def robots_ok(url: str, cache: dict[str, _Robots]) -> bool:
     u = urllib.parse.urlsplit(url)
     base = f"{u.scheme}://{u.netloc}"
     rp = cache.get(base)
     if rp is None:
-        rp = urllib.robotparser.RobotFileParser(base + "/robots.txt")
-        with contextlib.suppress(Exception):  # unreachable robots.txt: only an explicit disallow blocks us
-            rp.read()
-        cache[base] = rp
+        rp = cache[base] = _Robots(base)
     try:
-        return rp.can_fetch(UA, url)
+        ok = rp.allowed(url)
+        std_ok = rp.stdlib_allowed(url)
     except Exception:  # noqa: BLE001
         return True
+    ROBOTS_STATS["checked"] += 1
+    ROBOTS_STATS["blocked"] += 0 if ok else 1
+    ROBOTS_STATS["stdlib_would_block"] += 0 if std_ok else 1
+    ROBOTS_STATS["unblocked_by_protego"] += 1 if (ok and not std_ok) else 0
+    return ok
 
 
 def fetch(url: str) -> tuple[int, str]:
@@ -263,7 +308,7 @@ def main(argv: list[str]) -> int:
     SNAP_DIR.mkdir(parents=True, exist_ok=True)
     claims = json.loads(CLAIMS.read_text())["claims"] if CLAIMS.exists() else []
     targets = list(watch_targets(catalog, claims).items())[:limit]
-    robots: dict[str, urllib.robotparser.RobotFileParser] = {}
+    robots: dict[str, _Robots] = {}
     last_hit: dict[str, float] = {}
     changes, errors, thin = [], [], []
     read_ok: set[str] = set()
@@ -323,6 +368,12 @@ def main(argv: list[str]) -> int:
     print(
         f"## Offer watch {today}\n- pages checked: {len(targets)}\n- changes: {len(changes)}\n- thin/JS pages: {len(thin)}\n- errors: {len(errors)}"
     )
+    if ROBOTS_STATS["checked"]:
+        print(
+            f"- robots.txt: {ROBOTS_STATS['blocked']} blocked by the standard reader"
+            f" (the old reader would block {ROBOTS_STATS['stdlib_would_block']};"
+            f" {ROBOTS_STATS['unblocked_by_protego']} pages unblocked by the switch)"
+        )
     for c in changes[:40]:
         print(f"\n### {', '.join(c['card_ids'])}\n{c['url']}")
         for x in c.get("added", [])[:6]:
