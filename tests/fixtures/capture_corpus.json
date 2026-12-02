@@ -1,0 +1,1692 @@
+[
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 120.00 with Credit Card ending 1234 at NOON.COM, DUBAI. Avl Cr. Limit is AED 15,000.00",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 12000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "noon"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 23.50 with Debit Card ending 4455 at CARREFOUR, DUBAI. Available balance is AED 3,200.10",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 2350,
+   "cur": "AED",
+   "l4": "4455",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "EmiratesNBD",
+  "text": "Your Credit Card ending 1234 was used for AED 89.00 at AMAZON.AE on 02-Dec-26. Avl limit AED 9,000",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 8900,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "amazon"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Cash withdrawal of AED 500.00 with Debit Card ending 4455 at ATM, DUBAI MALL. Available balance is AED 2,000.00",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 50000,
+   "cur": "AED",
+   "l4": "4455"
+  },
+  "src": "composed",
+  "tag": "atm"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of USD 14.99 with Credit Card ending 1234 at SPOTIFY, STOCKHOLM",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 1499,
+   "cur": "USD",
+   "l4": "1234",
+   "merchant": "spotify"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "AED 7,500.00 has been credited to your account ending 5678.",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 750000,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": "credit"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Refund of AED 120.00 to card ending 1234 from NOON.COM",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 12000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "noon"
+  },
+  "src": "composed",
+  "tag": "refund"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "AED 300.00 has been transferred from your account ending 5678 to AHMED K via ENBD Online.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 30000,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": "transfer-out"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Your transaction of AED 120.00 on Credit Card ending 1234 at NOON.COM was declined due to insufficient funds.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "declined"
+  },
+  "src": "composed",
+  "tag": "declined"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Get AED 100 off at Noon when you pay with your Emirates NBD card. Use code NBD100. T&Cs apply.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Your Emirates NBD Credit Card statement for Nov 2026 is ready. Total amount due AED 1,250.00, minimum payment AED 100.00 due by 20 Dec.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "statement"
+  },
+  "src": "composed",
+  "tag": "statement"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Your available balance in account ending 5678 is AED 3,200.10 as of 02-Dec-26.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "balance"
+  },
+  "src": "composed",
+  "tag": "balance"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Your OTP for the online purchase of AED 120.00 at NOON.COM is 482910. Do not share.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "otp"
+  },
+  "src": "composed",
+  "tag": "otp"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "AED 2,000.00 has been transferred from your account ending 5678 to your account ending 9012.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "own-transfer"
+  },
+  "src": "composed",
+  "tag": "own-transfer"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Payment of AED 1,250.00 received on your Credit Card ending 1234. Thank you.",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 125000,
+   "cur": "AED",
+   "l4": "1234"
+  },
+  "src": "composed",
+  "tag": "card-bill-payment"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Thank you for using your ADCB Debit Card ending with 1234 for AED 25.00 at SPINNEYS on 01-DEC-2026. Available balance is AED 1,000.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 2500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "spinneys"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Your ADCB Credit Card XXX1234 was used for AED 349.00 at NAMSHI.COM on 01/12/2026. Avl. limit AED 5,000",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 34900,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "namshi"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "AED 3,000.00 credited to your account XXX5678 on 01/12/2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 300000,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Cash withdrawal of AED 1,000.00 from ADCB ATM using card ending 1234.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 100000,
+   "cur": "AED",
+   "l4": "1234"
+  },
+  "src": "composed",
+  "tag": "atm"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Dear Customer, enjoy up to 25% cashback at selected restaurants with ADCB cards. Visit adcb.com/offers. T&C apply.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Your ADCB card ending 1234 transaction of AED 99.00 at UBER was declined.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "declined"
+  },
+  "src": "composed",
+  "tag": "declined"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Your ADCB OTP is 123456 for AED 25.00 at SPINNEYS. Do not share with anyone.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "otp"
+  },
+  "src": "composed",
+  "tag": "otp"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "Purchase of AED 25.00 at SPINNEYS, DUBAI with your Credit Card ending 1234 on 01/12/2026 10:15. Available limit is AED 7,000.00",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 2500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "spinneys"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "fab",
+  "sender": "BankFAB",
+  "text": "Your Debit Card ending 1234 has been used for AED 60.00 at TALABAT on 01-12-2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 6000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "talabat"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "FAB: Your account ending 5678 has been credited with AED 15,000.00",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 1500000,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "ATM withdrawal of AED 200.00 using card ending 1234 at FAB ATM, SHARJAH",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 20000,
+   "cur": "AED",
+   "l4": "1234"
+  },
+  "src": "composed",
+  "tag": "atm"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "FAB Rewards: Earn 3x points on dining this weekend. AED 50 off your next bill. Terms apply.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "Transaction declined: AED 75.00 on card ending 1234 at STEAMGAMES. Please contact FAB.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "declined"
+  },
+  "src": "composed",
+  "tag": "declined"
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Thank you for using your Mashreq Credit Card ending 1234 for AED 25.00 at SPINNEYS on 01-DEC-2026 10:15",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 2500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "spinneys"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "mashreq",
+  "sender": "Mashreq",
+  "text": "AED 45.00 has been spent on your Mashreq Debit Card ending 7788 at KFC on 01-Dec-2026.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "7788",
+   "merchant": "kfc"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Your Mashreq Cashback Card ending with 9333 was used for a purchase of EUR .93 at ORACLE IRELAND 3531 IE on 25-NOV-2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 93,
+   "cur": "EUR",
+   "l4": "9333",
+   "merchant": "oracle"
+  },
+  "src": "reported",
+  "tag": ""
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Salary credited Dhs. 15000 to your account ending 9876",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 1500000,
+   "cur": "AED",
+   "l4": "9876"
+  },
+  "src": "composed",
+  "tag": "salary"
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Mashreq Neo: pay with Apple Pay and get AED 100 cashback. Offer valid till 31 Dec. T&C apply",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Your Mashreq Credit Card minimum payment of AED 150.00 is due on 12 Dec 2026.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "due"
+  },
+  "src": "composed",
+  "tag": "due"
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "Thank you for using your RAKBANK Credit Card ending 1234 for AED 25.00 at CARREFOUR on 01/12/2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 2500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "Your RAKBANK Credit Card XXXX1234 has been charged AED 45.00 at NOON on 01/12/2026.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "noon"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "Your a/c XXXX5678 has been debited with AED 300.00 for ATM",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 30000,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": "atm"
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "RAKBANK: Win AED 100,000 with RAKBANK Cards. Apply now!",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "cbd",
+  "sender": "CBD",
+  "text": "Your CBD Credit Card ending 1234 has been used for AED 80.00 at LULU HYPERMARKET on 01-Dec-2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 8000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "lulu"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "cbd",
+  "sender": "CBD",
+  "text": "Transaction of AED 45.00 done on your Credit Card ending 1234 at CARREFOUR.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "dib",
+  "sender": "DIB",
+  "text": "Dear Customer, your Card No. XXXX1234 was used for AED 45.00 at CARREFOUR on 12/03/2026. Available balance AED 1,000",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "dib",
+  "sender": "DubaiIslamic",
+  "text": "Your Dubai Islamic Bank card ending 1234 has been debited with AED 33.00 at NOON FOOD on 01/12/2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 3300,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "noon"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "dib",
+  "sender": "DIB",
+  "text": "Dear Customer, get 50% off on Careem rides with DIB cards this December",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "adib",
+  "sender": "ADIB",
+  "text": "Your Cr. Card XXX1234 was used for AED 45.00 at NOON.COM on 12-Mar-26.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "noon"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "adib",
+  "sender": "ADIB",
+  "text": "Purchase transaction of AED 45.00 on card ending 1234 at CARREFOUR was successful",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "adib",
+  "sender": "ADIB",
+  "text": "AED 1,000.00 has been withdrawn from your account as ATM transaction.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 100000,
+   "cur": "AED"
+  },
+  "src": "bank-page",
+  "tag": "atm"
+ },
+ {
+  "bank": "eib",
+  "sender": "EmiratesIslamic",
+  "text": "A purchase of AED 45.00 was made on your Emirates Islamic Credit Card ending 1234 at CARREFOUR.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "eib",
+  "sender": "EmiratesIslamic",
+  "text": "AED 1,800.00 has been deducted from your account as POS transaction.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 180000,
+   "cur": "AED"
+  },
+  "src": "bank-page",
+  "tag": ""
+ },
+ {
+  "bank": "eib",
+  "sender": "EmiratesIslamic",
+  "text": "AED 1,000.00 has been debited from your Credit/Charge Card for cash advance at IMB BRANCH ATM 1, DUBAI.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 100000,
+   "cur": "AED"
+  },
+  "src": "bank-page",
+  "tag": "atm"
+ },
+ {
+  "bank": "eib",
+  "sender": "EmiratesIslamic",
+  "text": "***CHEQUE RETURNED*** Your cheque number 987654 with amount AED 1,000.00 has been returned unpaid.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "cheque"
+  },
+  "src": "bank-page",
+  "tag": "cheque"
+ },
+ {
+  "bank": "hsbc",
+  "sender": "HSBC",
+  "text": "HSBC: AED 45.00 was spent on your card ending 1234 at CARREFOUR.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "hsbc",
+  "sender": "HSBC",
+  "text": "Card ending 1234 was used for AED 45.00 at CARREFOUR on 12MAR26.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "citi",
+  "sender": "Citibank",
+  "text": "Citibank: Your Citi Credit Card ending 1234 was charged AED 45.00 at CARREFOUR on 12/03/26.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "liv",
+  "sender": "LIV",
+  "text": "Liv. You spent AED 45.00 at CARREFOUR with card ending 1234.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "liv",
+  "sender": "LIV",
+  "text": "Liv. You received AED 1,000.00 from AHMED.",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 100000,
+   "cur": "AED"
+  },
+  "src": "composed",
+  "tag": "credit"
+ },
+ {
+  "bank": "liv",
+  "sender": "LIV",
+  "text": "Liv. Invite a friend and you both get AED 100. Share your code LIVFRIEND.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "wio",
+  "sender": "Wio",
+  "text": "You paid AED 18.00 to STARBUCKS with your Wio card ending 3344.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 1800,
+   "cur": "AED",
+   "l4": "3344",
+   "merchant": "starbucks"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "wio",
+  "sender": "Wio",
+  "text": "AED 18.00 spent at STARBUCKS with Wio card 3344",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 1800,
+   "cur": "AED",
+   "l4": "3344",
+   "merchant": "starbucks"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "tabby",
+  "sender": "Tabby",
+  "text": "Your transaction of AED 75.00 at Namshi was successful.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 7500,
+   "cur": "AED",
+   "merchant": "namshi"
+  },
+  "src": "reported",
+  "tag": ""
+ },
+ {
+  "bank": "tabby",
+  "sender": "Tabby",
+  "text": "Your transaction of AED 75.00 at Namshi was declined.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "declined"
+  },
+  "src": "composed",
+  "tag": "declined"
+ },
+ {
+  "bank": "tabby",
+  "sender": "Tabby",
+  "text": "Your next Tabby instalment of AED 125.00 is due on 5 Dec. Pay now to avoid late fees.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "due"
+  },
+  "src": "composed",
+  "tag": "due"
+ },
+ {
+  "bank": "junk",
+  "sender": "Etisalat",
+  "text": "Your Etisalat balance is AED 4.50. Recharge AED 50 and get 100% bonus data.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco"
+  },
+  "src": "composed",
+  "tag": "telco"
+ },
+ {
+  "bank": "junk",
+  "sender": "etisalat",
+  "text": "Dear customer, your bill of AED 289.00 for November is ready. Pay via My Etisalat app.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco"
+  },
+  "src": "composed",
+  "tag": "telco"
+ },
+ {
+  "bank": "junk",
+  "sender": "du",
+  "text": "du: You have used 80% of your data. Add AED 55 to get 10GB more.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco"
+  },
+  "src": "composed",
+  "tag": "telco"
+ },
+ {
+  "bank": "junk",
+  "sender": "du",
+  "text": "Recharge AED 100 today and win a trip to Maldives! T&C apply.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco"
+  },
+  "src": "composed",
+  "tag": "telco"
+ },
+ {
+  "bank": "junk",
+  "sender": "AD-NOON",
+  "text": "Noon: Get AED 100 off your next order of AED 300+. Code: SAVE100",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "junk",
+  "sender": "Careem",
+  "text": "Your Careem trip fare was AED 23.00. Rate your driver.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "AMAZON",
+  "text": "Your Amazon.ae order of AED 89.00 has been shipped.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "Talabat",
+  "text": "Order #12345 of AED 60.00 is on its way!",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "DEWA",
+  "text": "Your DEWA bill of AED 450.00 is due on 15 Dec.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "due"
+  },
+  "src": "composed",
+  "tag": "due"
+ },
+ {
+  "bank": "junk",
+  "sender": "SALIK",
+  "text": "Your Salik balance is AED 12.00. Recharge now.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "balance"
+  },
+  "src": "composed",
+  "tag": "balance"
+ },
+ {
+  "bank": "junk",
+  "sender": "+971501234567",
+  "text": "Hi, can you send me AED 50 for lunch? thx",
+  "expect": {
+   "outcome": "ignore",
+   "why": "person"
+  },
+  "src": "composed",
+  "tag": "person"
+ },
+ {
+  "bank": "junk",
+  "sender": "AD-PROMO",
+  "text": "Congratulations! You have won AED 5,000. Click http://bit.ly/x to claim.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "junk",
+  "sender": "Etisalat",
+  "text": "AED 55.00 has been debited from your balance for the Entertainer Plus subscription.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco"
+  },
+  "src": "composed",
+  "tag": "telco"
+ },
+ {
+  "bank": "junk",
+  "sender": "du",
+  "text": "Your payment of AED 289.00 has been received. Thank you for paying your du bill.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco"
+  },
+  "src": "composed",
+  "tag": "telco"
+ },
+ {
+  "bank": "junk",
+  "sender": "Talabat",
+  "text": "Payment of AED 60.00 received for order #99213. Enjoy your meal!",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "Careem",
+  "text": "You paid AED 23.00 for your ride. Receipt sent to your email.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "NOON",
+  "text": "Your order was charged AED 120.00 to your saved card. Track your order.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "Amazon",
+  "text": "AED 89.00 was spent on your Amazon Pay balance. Rate your purchase.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "+971501112222",
+  "text": "Bro I paid AED 200 to the landlord, you owe me AED 100",
+  "expect": {
+   "outcome": "ignore",
+   "why": "person"
+  },
+  "src": "composed",
+  "tag": "person"
+ },
+ {
+  "bank": "junk",
+  "sender": "ADNOC",
+  "text": "Fuel purchase of AED 150.00 at ADNOC earned you 15 Rewards points.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "Salik",
+  "text": "AED 4.00 has been deducted from your Salik account for a toll at Al Barsha.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "AD-EXCH",
+  "text": "Your remittance of AED 1,000.00 to India has been credited. Rate 22.6",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Your credit card limit has been increased to AED 25,000.00. Enjoy!",
+  "expect": {
+   "outcome": "ignore",
+   "why": "limit"
+  },
+  "src": "composed",
+  "tag": "limit"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Reminder: AED 1,250.00 is due on your Emirates NBD Credit Card ending 1234 on 20 Dec.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "due"
+  },
+  "src": "composed",
+  "tag": "due"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "Your FAB Credit Card ending 1234 has an unbilled amount of AED 1,200.00. Pay to avoid interest.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "due"
+  },
+  "src": "composed",
+  "tag": "due"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Your ADCB account ending 5678 is overdrawn by AED 150.00. Please deposit funds.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "balance"
+  },
+  "src": "composed",
+  "tag": "balance"
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Your Mashreq card ending 1234 has been blocked after 3 wrong PIN attempts. Spend limit AED 5,000 reset.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "security"
+  },
+  "src": "composed",
+  "tag": "security"
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "Reversal: AED 45.00 reversed on your card ending 1234 for the declined transaction at UBER.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "reversal-notice"
+  },
+  "src": "composed",
+  "tag": "reversal-notice"
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "AED 45.00 has been refunded to your card ending 1234 from UBER.",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "uber"
+  },
+  "src": "composed",
+  "tag": "refund"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Your Debit Card ending 4455 was used for AED 9.50 at NOON FOOD, DUBAI. Avl bal AED 100.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 950,
+   "cur": "AED",
+   "l4": "4455",
+   "merchant": "noon"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "Online purchase of AED 1,299.00 on card ending 1234 at APPLE.COM/BILL, CORK on 02/12/2026.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 129900,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "apple"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Your ADCB Credit Card XXX1234 was used for AED 15.00 at GOOGLE *YOUTUBE PREMIUM on 02/12/2026.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 1500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "youtube"
+  },
+  "src": "composed",
+  "tag": "subscription"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of 45.00 AED with Credit Card ending 1234 at CARREFOUR, DUBAI",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": "amount-first"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 45.00 with Credit Card ending 1234 at CARREFOUR, DUBAI.\nAvl Cr. Limit is AED 15,000.00\n\u0645\u0634\u062a\u0631\u064a\u0627\u062a \u0628\u0642\u064a\u0645\u0629 45.00 \u062f\u0631\u0647\u0645",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "carrefour"
+  },
+  "src": "composed",
+  "tag": "bilingual"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 1,250.75 with Credit Card ending 1234 at IKEA DUBAI FESTIVAL CITY",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 125075,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "ikea"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 4.00 with Debit Card ending 4455 at RTA PARKING, DUBAI",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 400,
+   "cur": "AED",
+   "l4": "4455",
+   "merchant": "rta"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 10.00 with Credit Card ending 1234 at SALIK RECHARGE",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 1000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "salik"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 200.00 with Credit Card ending 1234 at DEWA, DUBAI",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 20000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "dewa"
+  },
+  "src": "composed",
+  "tag": "bill-payment"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 55.00 with Credit Card ending 1234 at ETISALAT, DUBAI",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 5500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "etisalat"
+  },
+  "src": "composed",
+  "tag": "telco-merchant-is-real-spend"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of AED 3.67 with Credit Card ending 1234 at APPLE.COM/BILL",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 367,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "apple"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of INR 1,500.00 with Credit Card ending 1234 at SWIGGY, BANGALORE",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 150000,
+   "cur": "INR",
+   "l4": "1234",
+   "merchant": "swiggy"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Purchase of GBP 8.50 with Credit Card ending 1234 at TFL TRAVEL CH, LONDON",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 850,
+   "cur": "GBP",
+   "l4": "1234",
+   "merchant": "tfl"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Thank you for using your ADCB Credit Card ending with 1234 for AED 1,000.00 at DUBAI MALL SALE on 02-DEC-2026. Available limit is AED 4,000.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 100000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "dubai mall"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Dear Customer, AED 45.00 has been debited from your account XXX5678 at ATM. ",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": "atm"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "AED 45.00 withdrawn from account ending 5678 at ADCB ATM, ABU DHABI",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 4500,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": "atm"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "Your Credit Card ending 1234 has been used for AED 36.50 at DELIVEROO, DUBAI on 02/12/2026 21:40",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 3650,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "deliveroo"
+  },
+  "src": "composed",
+  "tag": "online-saved-card"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "AED 20.00 debited from your account ending 5678 for ATM cash withdrawal",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 2000,
+   "cur": "AED",
+   "l4": "5678"
+  },
+  "src": "composed",
+  "tag": "atm"
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Thank you for using your Mashreq Debit Card ending 7788 for AED 12.00 at TIM HORTONS on 02-DEC-2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 1200,
+   "cur": "AED",
+   "l4": "7788",
+   "merchant": "tim"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "mashreq",
+  "sender": "Mashreq",
+  "text": "AED 500.00 credited to your Mashreq account ending 9876 from AL FUTTAIM",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 50000,
+   "cur": "AED",
+   "l4": "9876"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "Thank you for using your RAKBANK Debit Card ending 5566 for AED 9.00 at COSTA COFFEE on 02/12/2026",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 900,
+   "cur": "AED",
+   "l4": "5566",
+   "merchant": "costa"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "cbd",
+  "sender": "CBD",
+  "text": "Your CBD account ending 3344 has been credited with AED 8,000.00",
+  "expect": {
+   "outcome": "log",
+   "dir": "credit",
+   "amt": 800000,
+   "cur": "AED",
+   "l4": "3344"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "dib",
+  "sender": "DIB",
+  "text": "Your DIB Card ending 1234 was used for AED 120.00 at AMAZON.AE on 02-Dec-26.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 12000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "amazon"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "liv",
+  "sender": "LIV",
+  "text": "Liv. You spent AED 8.00 at STARBUCKS with Card ending 1234.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 800,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "starbucks"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "adib",
+  "sender": "ADIB",
+  "text": "Your ADIB Debit Card ending 1234 was used for AED 15.00 at LULU EXPRESS on 02-Dec-26",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 1500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "lulu"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "hsbc",
+  "sender": "HSBC",
+  "text": "HSBC: Your card ending 1234 was used for AED 99.00 at NETFLIX.COM",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 9900,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "netflix"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "citi",
+  "sender": "Citibank",
+  "text": "Citibank: Your Citi Credit Card ending 1234 was charged AED 250.00 at ZARA on 02/12/26.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 25000,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "zara"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "eib",
+  "sender": "EmiratesIslamic",
+  "text": "A purchase of AED 75.00 was made on your Emirates Islamic Debit Card ending 1234 at SPINNEYS.",
+  "expect": {
+   "outcome": "log",
+   "dir": "debit",
+   "amt": 7500,
+   "cur": "AED",
+   "l4": "1234",
+   "merchant": "spinneys"
+  },
+  "src": "composed",
+  "tag": ""
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Dear Customer, your Emirates NBD debit card ending 4455 will expire in 30 days. Visit any branch.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "notice"
+  },
+  "src": "composed",
+  "tag": "notice"
+ },
+ {
+  "bank": "enbd",
+  "sender": "ENBD",
+  "text": "Congratulations! You have earned AED 50 cashback on your spend. Cashback will be credited in 7 days.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "adcb",
+  "sender": "ADCB",
+  "text": "Dear Customer, your ADCB Credit Card ending 1234 payment of AED 500.00 is overdue. Pay now to avoid charges.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "due"
+  },
+  "src": "composed",
+  "tag": "due"
+ },
+ {
+  "bank": "fab",
+  "sender": "FAB",
+  "text": "Pay your FAB bill by 10 Dec and win AED 10,000. Terms apply. Reply STOP to opt out.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "mashreq",
+  "sender": "MASHREQ",
+  "text": "Mashreq: your card ending 1234 spend limit AED 2,000 has been set as requested.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "settings"
+  },
+  "src": "composed",
+  "tag": "settings"
+ },
+ {
+  "bank": "rakbank",
+  "sender": "RAKBANK",
+  "text": "Welcome to RAKBANK! Your account ending 5678 is now active. Minimum balance AED 3,000.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "notice"
+  },
+  "src": "composed",
+  "tag": "notice"
+ },
+ {
+  "bank": "dib",
+  "sender": "DIB",
+  "text": "DIB: Dear customer, AED 500 is pre-approved for you on your card ending 1234. Apply: dib.ae/loan",
+  "expect": {
+   "outcome": "ignore",
+   "why": "promo"
+  },
+  "src": "composed",
+  "tag": "promo"
+ },
+ {
+  "bank": "junk",
+  "sender": "Etisalat",
+  "text": "Dear customer, AED 5.00 will be deducted from your balance daily for Entertainer Pass. Reply CANCEL to stop.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco"
+  },
+  "src": "composed",
+  "tag": "telco"
+ },
+ {
+  "bank": "junk",
+  "sender": "du",
+  "text": "du: Your bill for Nov is AED 399.00. Auto-pay will charge card ending 1234 on 5 Dec.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "telco-future"
+  },
+  "src": "composed",
+  "tag": "telco-future"
+ },
+ {
+  "bank": "junk",
+  "sender": "ADCB",
+  "text": "Your ADCB Hayyak balance is AED 120.00",
+  "expect": {
+   "outcome": "ignore",
+   "why": "balance"
+  },
+  "src": "composed",
+  "tag": "balance"
+ },
+ {
+  "bank": "junk",
+  "sender": "Uber",
+  "text": "Your Uber trip receipt: AED 45.00 charged to card ending 1234",
+  "expect": {
+   "outcome": "ignore",
+   "why": "non-bank-receipt"
+  },
+  "src": "composed",
+  "tag": "non-bank-receipt"
+ },
+ {
+  "bank": "junk",
+  "sender": "Netflix",
+  "text": "Your Netflix payment of AED 55.00 to card ending 1234 will be processed tomorrow.",
+  "expect": {
+   "outcome": "ignore",
+   "why": "future-notice"
+  },
+  "src": "composed",
+  "tag": "future-notice"
+ }
+]

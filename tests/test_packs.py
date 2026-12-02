@@ -44,3 +44,33 @@ def test_shipped_controls_are_valid_and_name_real_packs():
     from app.services.packs import load_controls
 
     assert set(load_controls()) <= set(load_packs(PACK_DIR))
+
+
+def test_rule_pack_ignore_rules_cannot_hide_real_spends(tmp_path, monkeypatch):
+    import importlib.util
+    import json
+    import pathlib
+
+    spec = importlib.util.spec_from_file_location("content", pathlib.Path("scripts/content.py"))
+    content = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(content)
+    packs = tmp_path / "packs"
+    packs.mkdir()
+    monkeypatch.setattr(content, "PACKS", packs)
+    (packs / "parser_rules.json").write_text(
+        json.dumps({"version": 2, "sms": [], "ignore": [{"pattern": "double points weekend"}], "senders": []})
+    )
+    assert content._check_rule_pack() == []
+    (packs / "parser_rules.json").write_text(
+        json.dumps(
+            {
+                "version": 3,
+                "ignore": [{"pattern": "purchase of"}, {"pattern": "(unclosed"}],
+                "senders": [{"institution": "enbd"}],
+            }
+        )
+    )
+    errs = content._check_rule_pack()
+    assert any("would hide a real transaction" in e for e in errs)
+    assert any("bad pattern" in e for e in errs)
+    assert any("senders[0]" in e for e in errs)
