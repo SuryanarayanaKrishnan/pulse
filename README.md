@@ -12,10 +12,10 @@ app/
                        crypto (Fernet), errors (envelope), middleware, logging (structlog), queue (arq)
   api/deps.py          SessionDep, CurrentUser (verifies JWT, lazily provisions the users row)
   api/v1/routers/      me, accounts, transactions, budgets (+categories), assets (+liabilities, net-worth),
-                       splits, ingest, health
+                       share (end-to-end encrypted relay), ingest, health
   models/              SQLAlchemy models (one module per domain)
   schemas/             Pydantic request/response models
-  services/            pure logic: splits (shares, balances, debt simplification), networth,
+  services/            pure logic: networth,
                        pagination, audit, ingest, plus the automatic-capture pieces:
     institutions.py      registry of UAE institutions (aliases, SMS senders, email domains, text markers)
     merchants.py         merchant normalisation + curated UAE merchant dictionary
@@ -43,17 +43,14 @@ Key decisions:
   Transaction amounts are always positive; `direction` (`debit`/`credit`) carries the sign.
 - **Errors**: every error is `{"error": {"code", "message", "details", "request_id"}}`.
 - **Request ID**: `X-Request-ID` is accepted/generated, bound to logs and echoed back.
-- **Tenancy**: every query is scoped by `user_id`; foreign ids return 404, not 403. Split groups are
-  visible to members only. Soft deletes (`deleted_at`) on user-owned data.
+- **Tenancy**: every query is scoped by `user_id`; foreign ids return 404, not 403. Soft deletes (`deleted_at`) on user-owned data.
 - **Row Level Security**: the migration enables RLS (no policies) on every table so Supabase's
   PostgREST/anon key cannot read them. The API connects as the table owner and bypasses RLS.
 - **Dedupe**: `transactions` and `raw_ingests` are unique on `(user_id, external_hash)`.
 - **Transaction pagination**: keyset cursor on `(posted_at desc, id desc)`, backed by the
   `(user_id, posted_at)` index.
-- **Splits**: equal (remainder fils to the first participants), exact (must sum), percent
-  (largest-remainder, must total 100). Balances = paid - owed +/- settlements; debt simplification is
-  greedy (at most n-1 transfers; the true minimum is NP-hard). Groups are single-currency. Members may be
-  people without accounts (`user_id` null).
+- **Splits and couple mode are end-to-end encrypted** (2026-12): the old plaintext `/splits` and `/households`
+  routes are removed. Phones exchange ciphertext through the share relay below; see "Share relay".
 - **Ingestion**: `POST /v1/ingest/{sms,notification,apple-shortcut}` stores the raw payload (deduped),
   enqueues `process_ingest`, returns 202 (200 + `duplicate: true` on repeat). The worker runs structured
   fields or the parser registry, resolves the account (explicit `account_id`, else unique `last4`
@@ -131,7 +128,7 @@ files (`docs/STATEMENT_LAYOUTS.md` describes the layouts for the on-device port)
 | transactions | `GET /transactions` (filters: account, category, direction, source, date range, amount range, `q`; `cursor`, `limit`), `POST`, `GET/PATCH/DELETE /{id}` |
 | budgets | `GET/POST/PUT /budgets`, `GET /budgets/overview`, `PATCH/DELETE /budgets/{id}` |
 | assets | `/assets`, `/liabilities` CRUD, `GET /net-worth` (optional `?usd_rate=`) |
-| splits | `/splits/groups` (+ `/members`, `/expenses`, `/settlements`, `GET /balances`), Aani: `POST /splits/groups/{id}/settlements/aani-request`, `POST .../settlements/{sid}/mark-paid`, `POST .../settlements/{sid}/confirm`, `DELETE .../settlements/{sid}`, `GET /splits/settlements/awaiting-confirmation` |
+| share | `/share/{channel}/objects` (end-to-end encrypted relay, see Share relay) |
 | ingest | `POST /ingest/sms`, `/ingest/notification`, `/ingest/apple-shortcut` |
 | statements | `POST /statements/upload`, `GET /statements`, `GET/DELETE /statements/{id}`, `POST /statements/{id}/reprocess`, `GET /statements/{id}/reconciliation` |
 | statement passwords | `POST/PUT/GET /statement-passwords`, `DELETE /statement-passwords/{institution}` (password never returned) |
@@ -149,7 +146,6 @@ files (`docs/STATEMENT_LAYOUTS.md` describes the layouts for the on-device port)
 | funds | `GET /funds/search`, `/funds/schemes/{code}/latest`, `/funds/holdings` CRUD, `PUT /funds/holdings/{id}/nav`, `GET .../history`, `GET/POST .../transactions`, `POST /funds/cas/import` |
 | jewellery | `/jewellery` CRUD, `PUT /jewellery/{asset_id}/backup`, `GET /assets/{id}/valuation-history` |
 | documents | `/documents` CRUD, `PUT /documents/{id}/backup`, `POST /documents/{id}/reminders`, `POST /documents/reminders/{id}/done`, `DELETE /documents/reminders/{id}`, `GET /insights/reminders` |
-| family | `/households` and children (see Family) |
 | ops | `GET /health` (liveness), `GET /ready` (DB + Redis) |
 
 OpenAPI docs are at `/docs` (disabled when `APP_ENV=production`).
@@ -233,17 +229,6 @@ filed under Salary). `GET /salary?months=12` returns `detected, currency, is_rec
   `POST /contacts/match {hashes:[<=1000 hex64>]}` returns `{matches:[{phone_hash, user_id, display_name}]}` for
   discoverable users (never yourself). Hashes are not stored or logged; raw contact books never reach the server.
   Phone numbers have little entropy, so hashing is not strong anonymity.
-- Split members accept `phone` (stored E.164 + hash); a discoverable Pulse user with that number is linked
-  automatically. Members return `phone`.
-- **Settlements** have `method` (`aani|cash|bank_transfer|other`, default `other`) and `status` (`pending|confirmed`).
-  Only confirmed settlements count in `GET .../balances`. `cash`/`bank_transfer`/`other` are recorded as confirmed;
-  `aani` starts pending. Flow (Aani has no public API): `POST /splits/groups/{id}/settlements/aani-request
-  {to_member_id, amount_minor, from_member_id?, note?}` -> `{settlement, amount_minor, amount_display, payee_display_name,
-  payee_phone, share_text, instructions}` (422 `payee_phone_missing` / `aani_requires_aed`); the payer pays in the bank
-  app's "pay by mobile number", then `POST .../settlements/{sid}/mark-paid` (idempotent); the payee
-  `POST .../confirm` -> confirmed. `DELETE .../{sid}` cancels while pending. Settlement objects carry
-  `can_mark_paid`, `can_confirm`, `can_cancel` for the caller; `GET /splits/settlements/awaiting-confirmation` lists what
-  the caller must confirm. A member without an account is acted for by the settlement's creator.
 
 ## Wallet capture and card rewards (migration 0004)
 
@@ -335,37 +320,25 @@ requests only read it.
 * `GET /v1/net-worth` now converts foreign currencies with the cached FX rates (USD at the peg when none is
   cached); an explicit `?usd_rate=` still wins. The response lists `fx_rates` used and `fx_last_updated`.
 
-## Family: households (migration 0004)
+## Share relay (migration 0009): couple mode and split groups
 
-Tables `households` and `household_members` (role `owner|adult|dependent`; status `invited|active|declined|removed`;
-`share_level` `nothing|totals|categories|full`; invite by phone or email). One active owner per household is
-enforced by a partial unique index.
+The server never sees who shares what with whom. A couple's household and a split group shared with friends are
+each a log of AES-256-GCM segments written by the phones (pulse-app `docs/SHARING.md`). The key only travels inside
+the invite (QR, link or code); the phones prove they hold it with an access token derived from it (HKDF), and the
+server keeps a SHA-256 of that token, not the token.
 
-**Privacy model.** Sharing is controlled by the person being shared, never by the viewer:
-
-* New members (and re-invited ones) start at `nothing`; only the member can change their own level
-  (`PATCH /v1/households/{id}/members/me/sharing`) and it takes effect immediately.
-* `totals`: the month's income, spend, net and net worth. `categories`: plus spend by top-level category.
-  `full`: plus transactions (no notes, tags or account details). You always see yourself in full.
-* A `dependent` sees only their own data. The owner and adults see others at the level those members chose.
-* Household totals include only members whose level is at least `totals`; the response says how many members
-  were not included, and never reveals numbers of members who share nothing. Category totals need `categories`.
-* Reading another member's transactions is audited (`household.view_transactions`).
-* Invites: the response never reveals whether the invitee has an account; invitees see pending invites by their
-  account, their phone hash or their email and must accept explicitly. Removing a member resets their level.
-
-| Endpoint | Purpose |
+| Endpoint (signed in, header `X-Share-Token: <64 hex>`) | Purpose |
 |---|---|
-| `POST/GET /v1/households`, `GET/PATCH/DELETE /v1/households/{id}` | Create (you become owner), list, view, rename, delete (owner) |
-| `POST /v1/households/{id}/invitations` | Owner or adult invites an adult or dependent by `phone` or `email` |
-| `GET /v1/households/invitations`, `POST .../{id}/invitations/accept|decline` | The invitee's side |
-| `PATCH /v1/households/{id}/members/{member_id}` | Owner changes a role (adult/dependent) |
-| `DELETE /v1/households/{id}/members/{member_id}` | Owner removes anyone; a member can leave; the owner cannot |
-| `GET /v1/households/{id}/overview?month=YYYY-MM` | Per-member view as permitted plus household totals |
-| `GET /v1/households/{id}/members/{member_id}/transactions` | Only for members sharing `full` (or yourself) |
+| `PUT /v1/share/{channel}/objects/{name}` | Store a segment (raw bytes, at most 2 MiB). The first write creates the channel and fixes its token |
+| `GET /v1/share/{channel}/objects?prefix=` | Segment names (empty list for a channel nobody wrote to yet) |
+| `GET /v1/share/{channel}/objects/{name}` | The segment's bytes |
+| `DELETE /v1/share/{channel}` | Drop the whole log (after a re-key) |
 
-Limits: AED only, every member needs their own account (a child without a login is not modelled), and the
-owner role cannot be transferred yet.
+`channel` is 32 hex (random, made on the phone); names look like `split/<16 hex device>/<10 digit seq>.seg`.
+Wrong tokens are 403 and throttled per user; a channel holds at most 20,000 segments and 200 MiB. The server
+learns that a channel exists, how many segments it has, their sizes and times, and which accounts wrote them.
+
+The old `households`, `split_*` and `settlements` tables are left in place (no longer read or written).
 
 ### Nominee / legacy vault (design only, nothing is built or migrated)
 
