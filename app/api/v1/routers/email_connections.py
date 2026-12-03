@@ -13,16 +13,18 @@ from app.api.deps import CurrentUser, EncryptorDep, QueueDep, SessionDep, Settin
 from app.api.utils import get_owned
 from app.core.errors import AppError
 from app.models.integration import EmailConnection
-from app.schemas.email_connection import EmailConnectionOut, GmailStartOut
+from app.schemas.email_connection import EmailConnectionOut, GmailAccessTokenOut, GmailStartOut
 from app.services.audit import record_audit
 from app.services.gmail.client import GmailClient
 from app.services.gmail.oauth import (
     GMAIL_READONLY,
+    InvalidGrant,
     OAuthError,
     build_authorization_url,
     exchange_code,
     make_state,
     read_state,
+    refresh_access_token,
     revoke_token,
 )
 
@@ -52,6 +54,13 @@ _PAGE = (
     "padding:0 1.25rem;line-height:1.5;color:#1d2b27'><h2>{title}</h2><p>{body}</p>"
 )
 
+# The app's own link (registered for iOS and Android): opens Pulse on the Gmail fill screen.
+APP_LINK = "pulse://gmail"
+_BACK = (
+    "<p><a href='{link}' style='display:inline-block;background:#2f5d50;color:#fff;padding:.8rem 1.4rem;"
+    "border-radius:.8rem;text-decoration:none;font-weight:600'>Back to Pulse</a></p>"
+)
+
 
 def _finish(
     settings_redirect: str,
@@ -68,12 +77,16 @@ def _finish(
         title, body = (
             (
                 "Gmail connected",
-                "You can close this tab and go back to Pulse. Your statements will appear shortly.",
+                "Pulse is now filling in your cards and payments from your bank emails.",
             )
             if ok
             else ("Gmail was not connected", "Nothing was changed. Go back to Pulse and try again.")
         )
-        return HTMLResponse(_PAGE.format(title=title, body=body), status_code=status_code)
+        link = f"{APP_LINK}?status={'connected' if ok else 'failed'}"
+        page = _PAGE.format(title=title, body=body) + _BACK.format(link=link)
+        if ok:  # most browsers follow this straight back into the app; the button is the fallback
+            page += f"<script>setTimeout(function(){{location.href='{link}'}},300)</script>"
+        return HTMLResponse(page, status_code=status_code)
     return JSONResponse(payload, status_code=status_code)
 
 
@@ -163,6 +176,42 @@ async def list_connections(user: CurrentUser, session: SessionDep) -> list[Email
         .order_by(EmailConnection.created_at)
     )
     return list(rows.scalars())
+
+
+class GmailUnavailable(AppError):
+    status_code = 503
+    code = "gmail_unavailable"
+
+
+class GmailNeedsReauth(AppError):
+    status_code = 409
+    code = "gmail_needs_reauth"
+
+
+@router.post("/{connection_id}/access-token", response_model=GmailAccessTokenOut)
+async def access_token(
+    connection_id: UUID,
+    user: CurrentUser,
+    session: SessionDep,
+    settings: SettingsDep,
+    http: HttpDep,
+    enc: EncryptorDep,
+) -> GmailAccessTokenOut:
+    """A short-lived (about one hour) read-only Gmail token for the owner's phone.
+
+    The phone reads its bank alert emails itself and parses them on the device, so email contents
+    never pass through this server. Only the refresh token is kept here, encrypted.
+    """
+    conn = await get_owned(session, EmailConnection, connection_id, user.id)
+    try:
+        token = await refresh_access_token(http, settings, enc.decrypt(conn.encrypted_refresh_token))
+    except InvalidGrant as exc:
+        conn.status, conn.last_error = "needs_reauth", f"Google rejected the stored token: {exc}"
+        await session.commit()
+        raise GmailNeedsReauth("Google ended this Gmail connection; sign in again") from exc
+    except httpx.HTTPError as exc:
+        raise GmailUnavailable("Could not reach Google; try again") from exc
+    return GmailAccessTokenOut(access_token=token, expires_in=3300, email=conn.email)
 
 
 @router.post("/{connection_id}/sync", status_code=202)

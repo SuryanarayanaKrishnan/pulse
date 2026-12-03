@@ -327,3 +327,36 @@ async def test_worker_jobs_fan_out_and_sync(
     out = await tasks.sync_gmail_connection(ctx, str((await get_conn(sessionmaker_, a.user_id)).id))
     assert out == {"status": "ok", "created": 1, "duplicates": 0}
     assert [j[0] for j in queue.jobs] == ["process_statement"]
+
+
+async def test_phone_gets_short_lived_token_and_reauth_is_flagged(new_user, google, sessionmaker_):
+    """The phone reads alert emails itself: the server only swaps the stored refresh token for an
+    access token, and never sees an email body."""
+    api = new_user()
+    resp, _ = await connect(api, google)
+    assert resp.status_code == 200
+    conn_id = resp.json()["connection_id"]
+
+    tok = await api.post(f"/v1/email-connections/{conn_id}/access-token")
+    assert tok.status_code == 200, tok.text
+    body = tok.json()
+    assert body["access_token"] == "at-2" and body["email"] == "me@example.com" and body["expires_in"] > 600
+    assert "rt-1" not in tok.text
+
+    other = new_user()  # another user cannot borrow this mailbox
+    assert (await other.post(f"/v1/email-connections/{conn_id}/access-token")).status_code == 404
+
+    google.invalid_grant = True  # Testing-mode grants lapse after 7 days
+    lapsed = await api.post(f"/v1/email-connections/{conn_id}/access-token")
+    assert lapsed.status_code == 409 and lapsed.json()["error"]["code"] == "gmail_needs_reauth"
+    assert (await get_conn(sessionmaker_, api.user_id)).status == "needs_reauth"
+
+
+async def test_connected_page_sends_the_browser_back_to_the_app(new_user, google):
+    api = new_user()
+    start = await api.post("/v1/email-connections/gmail/start")
+    state = parse_qs(urlparse(start.json()["authorization_url"]).query)["state"][0]
+    ok = await api.raw_get(
+        f"/v1/email-connections/gmail/callback?code=good-code&state={state}", headers={"accept": "text/html"}
+    )
+    assert "pulse://gmail?status=connected" in ok.text and "Back to Pulse" in ok.text
