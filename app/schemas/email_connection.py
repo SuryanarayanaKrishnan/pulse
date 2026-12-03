@@ -24,3 +24,9 @@ class GmailCallbackOut(ORMModel):
     status: str
     email: str
     connection_id: str
+
+
+class GmailAccessTokenOut(BaseModel):
+    access_token: str
+    expires_in: int
+    email: str

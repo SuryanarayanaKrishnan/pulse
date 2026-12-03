@@ -33,6 +33,8 @@ jobs:
       SSH_KEY: ${{ secrets.OCI_SSH_KEY }}
       PULSE_ENV: ${{ secrets.PULSE_ENV }}
       BUG_REPORT_GITHUB_TOKEN: ${{ secrets.BUG_REPORT_GITHUB_TOKEN }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -88,6 +90,11 @@ jobs:
             if [ -n "$BUG_REPORT_GITHUB_TOKEN" ]; then
               echo "BUG_REPORT_REPO=suryanarayanakrishnan/pulse-app"
               echo "BUG_REPORT_GITHUB_TOKEN=$BUG_REPORT_GITHUB_TOKEN"
+            fi
+            # Gmail: two separate secrets, so PULSE_ENV never has to be re-typed to switch Gmail on.
+            if [ -n "$GOOGLE_CLIENT_ID" ] && [ -n "$GOOGLE_CLIENT_SECRET" ]; then
+              echo "GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID"
+              echo "GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET"
             fi
             echo "API_DOMAIN=$API_DOMAIN"
             echo "GOOGLE_REDIRECT_URI=https://$API_DOMAIN/v1/email-connections/gmail/callback"
