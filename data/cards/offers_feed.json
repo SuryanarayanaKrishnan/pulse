@@ -1,7 +1,13 @@
 {
- "generated_on": "2026-12-02",
+ "generated_on": "2026-12-03",
  "changes": [],
- "catalog_welcome_offers_expiring": [],
+ "catalog_welcome_offers_expiring": [
+  {
+   "card_id": "fab-adnoc-rewards",
+   "valid_until": "2026-12-17",
+   "days_left": 14
+  }
+ ],
  "thin_pages": [],
  "errors": [
   {
