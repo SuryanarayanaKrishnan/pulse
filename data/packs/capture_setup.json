@@ -1,0 +1,15 @@
+{
+ "version": 20261203,
+ "min_ios": 27,
+ "shortcuts": {
+  "wallet": {
+   "name": "Pulse Wallet Payment",
+   "link": ""
+  },
+  "bankSms": {
+   "name": "Pulse Bank SMS",
+   "link": ""
+  }
+ },
+ "_note": "Ready-made iOS 27 shortcuts for one-link capture setup. Fill link with an https://www.icloud.com/shortcuts/<id> share link, then bump version."
+}
