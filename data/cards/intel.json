@@ -14,7 +14,7 @@
     "liv-cashback",
     "dubai-first-cashback"
    ],
-   "severity": "warn",
+   "severity": "info",
    "confidence": "reported",
    "status": "active",
    "tier": "free",
