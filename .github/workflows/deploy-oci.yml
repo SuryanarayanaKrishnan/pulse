@@ -4,7 +4,7 @@ name: Deploy (Oracle Cloud)
 # or by hand. Docs-only pushes are skipped.
 # A schedule retries every 2 hours: Oracle's free ARM capacity is often unavailable, and
 # the provision script is idempotent, so a scheduled run simply redeploys once a VM exists.
-# Secrets needed: OCI_USER, OCI_TENANCY, OCI_FINGERPRINT, OCI_REGION, OCI_KEY, OCI_SSH_KEY. Optional: PULSE_ENV.
+# Secrets needed: OCI_USER, OCI_TENANCY, OCI_FINGERPRINT, OCI_REGION, OCI_KEY, OCI_SSH_KEY. Optional: PULSE_ENV, GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET (Gmail).
 on:
   workflow_dispatch:
   schedule:
