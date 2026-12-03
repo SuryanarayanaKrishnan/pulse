@@ -20,6 +20,7 @@ from app.models.portfolio import (
     FundTxnKind,
     JewelleryItem,
 )
+from app.models.share_relay import ShareChannel, ShareObject
 from app.models.split import (
     Settlement,
     SettlementMethod,
@@ -36,6 +37,8 @@ from app.models.user import User
 from app.models.vault_relay import VaultRelay
 
 __all__ = [
+    "ShareChannel",
+    "ShareObject",
     "CategoryContribution",
     "Account",
     "AccountType",
