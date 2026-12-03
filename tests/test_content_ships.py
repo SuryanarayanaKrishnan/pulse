@@ -35,7 +35,9 @@ def test_dockerfile_copies_every_runtime_data_dir():
 
 
 def test_shipped_content_loads():
-    assert {"tips", "walkthrough", "parser_rules", "source_status", "capture_setup"} <= load_packs(PACK_DIR).keys()
+    assert {"tips", "walkthrough", "parser_rules", "source_status", "capture_setup"} <= load_packs(
+        PACK_DIR
+    ).keys()
     assert load_config()["version"] > 0
 
 
