@@ -283,6 +283,17 @@
       "source_url": "https://www.adcb.com/en/multimedia/pdfs/2025/august/365-cashback-tnc.pdf",
       "quote": "",
       "checked_on": "2026-11-28"
+    },
+    {
+      "id": "sib.tabby_repayment_half_pct_report_2026_11",
+      "card_id": "sib-cashback",
+      "statement": "Newer report: a member who repaid over AED 3,000 of Tabby with SIB Cashback got only 0.5%, and says SIB customer service told them the Tabby merchant code now earns 0.5%. The post does not say whether a wallet was used. This contradicts sib.tabby_wallet_repayment_earns_10pct, so treat the 10% chain as at risk until a fresh statement shows 10%.",
+      "value": 0.005,
+      "evidence": "community",
+      "confidence": "community",
+      "source_url": "https://www.reddit.com/r/UAEcreditcards/comments/1y9bdwc/",
+      "quote": "Customer service said the Tabby code is eligible only for 0.5% now as compared to before.",
+      "checked_on": "2026-12-03"
     }
   ]
 }

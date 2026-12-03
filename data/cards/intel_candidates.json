@@ -1,52 +1,18 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-03",
  "candidates": [
   {
-   "post_id": "1y3plyi",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y3plyi/liv_wio_hack/",
-   "title": "New LIV + WIO HACK: Pay Other CCs via Liv + Settle Liv with Wio = Triple dip Cashback",
-   "posted": "2026-11-28",
-   "score": 29,
-   "comments": 77,
+   "post_id": "1y9bdwc",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y9bdwc/sharjah_islamic_10_cashback_card/",
+   "title": "Sharjah Islamic 10% Cashback card",
+   "posted": "2026-11-30",
+   "score": 5,
+   "comments": 23,
    "suggested_kinds": [
     "caveat"
    ],
    "card_ids": [
-    "liv-cashback",
-    "ruya-cashback",
-    "sib-cashback",
-    "tabby-card",
-    "wio-credit"
-   ],
-   "status": "needs_review"
-  },
-  {
-   "post_id": "1y54y65",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y54y65/mashreq_750/",
-   "title": "Got Mashreq 750 AED welcome bonus on spend of 5000 in 60 days",
-   "posted": "2026-11-28",
-   "score": 16,
-   "comments": 15,
-   "suggested_kinds": [
-    "bonus"
-   ],
-   "card_ids": [
-    "mashreq-noon",
-    "ruya-cashback"
-   ],
-   "status": "needs_review"
-  },
-  {
-   "post_id": "1y6kxgu",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y6kxgu/sib_tabby_apple_pay/",
-   "title": "SIB+TABBY apple pay users",
-   "posted": "2026-11-28",
-   "score": 10,
-   "comments": 15,
-   "suggested_kinds": [
-    "caveat"
-   ],
-   "card_ids": [
+    "al-hilal-cashback",
     "ruya-cashback",
     "sib-cashback",
     "tabby-card"
@@ -54,38 +20,34 @@
    "status": "needs_review"
   },
   {
-   "post_id": "1y7ao3m",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y7ao3m/mashreq_24x7/",
-   "title": "What happened to Mashreq 24x7 cashback Card",
-   "posted": "2026-11-28",
-   "score": 8,
-   "comments": 15,
+   "post_id": "1y8qs9k",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y8qs9k/looking_for_credit_card_agents_who_are_providing/",
+   "title": "Looking for credit card agents who are providing referral bonuses.",
+   "posted": "2026-11-29",
+   "score": 3,
+   "comments": 7,
    "suggested_kinds": [
-    "caveat",
-    "offer_change"
+    "bonus"
    ],
    "card_ids": [
-    "al-hilal-cashback",
-    "mashreq-24x7-cashback",
-    "ruya-cashback"
+    "wio-credit"
    ],
    "status": "needs_review"
   },
   {
-   "post_id": "1y6n1u0",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y6n1u0/apple_pay/",
-   "title": "Adding Credit Card to Apple Pay",
-   "posted": "2026-11-28",
-   "score": 4,
-   "comments": 23,
+   "post_id": "1y98lwl",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y98lwl/adib_cashback_on_tabby/",
+   "title": "ADIB Cashback on Tabby",
+   "posted": "2026-11-30",
+   "score": 3,
+   "comments": 9,
    "suggested_kinds": [
     "caveat"
    ],
    "card_ids": [
     "al-hilal-cashback",
-    "mashreq-24x7-cashback",
     "ruya-cashback",
-    "wio-credit"
+    "tabby-card"
    ],
    "status": "needs_review"
   }
