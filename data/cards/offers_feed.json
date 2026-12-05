@@ -1,11 +1,48 @@
 {
- "generated_on": "2026-12-04",
- "changes": [],
+ "generated_on": "2026-12-05",
+ "changes": [
+  {
+   "url": "https://nbf.ae/personal/personal-cards/classic-credit-card/",
+   "card_ids": [
+    "nbf-classic"
+   ],
+   "detected_on": "2026-12-05",
+   "added": [
+    "Everyone gets rewarded with NBF",
+    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards."
+   ],
+   "removed": []
+  },
+  {
+   "url": "https://nbf.ae/personal/personal-cards/infinite-credit-card/",
+   "card_ids": [
+    "nbf-infinite"
+   ],
+   "detected_on": "2026-12-05",
+   "added": [
+    "Everyone gets rewarded with NBF",
+    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards."
+   ],
+   "removed": []
+  },
+  {
+   "url": "https://nbf.ae/personal/personal-cards/platinum-exclusive-credit-card/",
+   "card_ids": [
+    "nbf-platinum-exclusive"
+   ],
+   "detected_on": "2026-12-05",
+   "added": [
+    "Everyone gets rewarded with NBF",
+    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards."
+   ],
+   "removed": []
+  }
+ ],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 13
+   "days_left": 12
   }
  ],
  "thin_pages": [],
