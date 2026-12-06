@@ -48,7 +48,7 @@ Use a computer browser, signed in to the Google account that owns the Gmail you 
 
 - "Error 403: access_denied": the Gmail address is not in Test users (step 5).
 - "Error 400: redirect_uri_mismatch": the URI in step 7 has a typo or a trailing slash.
-- "Gmail is not available yet" in the app: the deploy in step 11 has not finished.
+- The app says Gmail "is not configured": the deploy in step 11 has not finished yet.
 - After 7 days the app shows "Sign in to Gmail again": Google ends Testing-mode links weekly. One tap fixes it, nothing is lost. To stop it, Audience > **Publish app** (stays free, unverified, max 100 users, same warning screen).
 
 ## Things to know
