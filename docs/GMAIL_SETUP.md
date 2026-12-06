@@ -1,38 +1,58 @@
-# Gmail statement import: free setup (about 10 minutes, once)
+# Turn on Gmail (free, about 10 minutes, once)
 
-The code is finished and deployed. It stays switched off until a Google "OAuth client" exists and its two values are saved as a GitHub secret. Nothing here needs a billing account or a card.
+Everything else is built and live. Gmail stays off until Google gives Pulse a "client". No billing account, no card.
 
-What you get: the moment someone connects Gmail, Pulse reads the last 6 months of bank alert emails **on their phone** (cards, payments, due dates) and fills the app in seconds, without double-counting anything already logged from texts, taps, sheets or statements. Statement PDFs are fetched too and opened on the phone. The server only keeps the read-only sign-in (encrypted); email text never reaches it.
+**No new app build is needed.** Google talks to the Pulse server, not to the app, so the app needs no client ID and no iOS bundle ID. You only put two values into GitHub, and the server picks them up.
 
-## 1. Create the Google project (Google Cloud console, signed in as the Gmail owner)
+Use a computer browser, signed in to the Google account that owns the Gmail you will test with.
 
-1. Go to https://console.cloud.google.com and create a project named `Pulse`. If asked to add billing, skip it: nothing here needs it.
-2. APIs & Services > Library > search "Gmail API" > Enable.
-3. APIs & Services > OAuth consent screen (may be called "Google Auth Platform"):
-   - User type: External. App name `Pulse`. Support email and developer email: your own.
-   - Scopes: add `https://www.googleapis.com/auth/gmail.readonly`.
-   - Audience > Test users: add every Gmail address that will connect (up to 100). Only these can connect while the app is in Testing.
-4. APIs & Services > Credentials > Create credentials > OAuth client ID:
-   - Application type: Web application. Name `Pulse backend`.
-   - Authorised redirect URI, exactly (no trailing slash):
+## Part A: Google (about 8 minutes)
+
+1. Open https://console.cloud.google.com/projectcreate
+   - Project name: `Pulse`. Leave Location as is. Click **Create**.
+   - If Google asks for billing at any point, close that page. Nothing here needs it.
+2. Make sure `Pulse` is the project shown at the top of the page.
+3. Open https://console.cloud.google.com/apis/library/gmail.googleapis.com and click **Enable**.
+4. Open https://console.cloud.google.com/auth/overview and click **Get started**.
+   - App name: `Pulse`. User support email: your email. **Next**.
+   - Audience: **External**. **Next**.
+   - Contact information: your email. **Next**.
+   - Tick "I agree...". **Continue**, then **Create**.
+5. Left menu **Audience**. Under **Test users** click **Add users**, type your Gmail address (and any friend who will test, up to 100), **Save**.
+6. Left menu **Data Access** > **Add or remove scopes**.
+   - In "Manually add scopes", paste `https://www.googleapis.com/auth/gmail.readonly`, click **Add to table**, tick it, **Update**, then **Save** at the bottom.
+7. Left menu **Clients** > **Create client**.
+   - Application type: **Web application**. Name: `Pulse server`.
+   - Under **Authorised redirect URIs** click **Add URI** and paste exactly (no space, no slash at the end):
      `https://129-151-139-52.sslip.io/v1/email-connections/gmail/callback`
-   - Create, then copy the Client ID and Client secret.
+   - Leave "Authorised JavaScript origins" empty. Click **Create**.
+8. A box shows **Client ID** and **Client secret**. Keep this tab open (you can also download the JSON).
 
-## 2. Give the two values to the backend
+## Part B: GitHub (about 2 minutes)
 
-GitHub > the `pulse` repository > Settings > Secrets and variables > Actions > **New repository secret**, twice:
+9. Open https://github.com/SuryanarayanaKrishnan/pulse/settings/secrets/actions/new
+   - Name `GOOGLE_CLIENT_ID`, Secret: paste the Client ID. **Add secret**.
+10. Same page again (the link above):
+   - Name `GOOGLE_CLIENT_SECRET`, Secret: paste the Client secret. **Add secret**.
+   - Do not edit `PULSE_ENV`.
+11. Open https://github.com/SuryanarayanaKrishnan/pulse/actions/workflows/deploy-oci.yml, click **Run workflow** > **Run workflow**. Wait for the green tick (about 5 minutes). If you skip this, the server picks the values up on its own within 2 hours.
 
-- Name `GOOGLE_CLIENT_ID`, value: the Client ID.
-- Name `GOOGLE_CLIENT_SECRET`, value: the Client secret.
+## Part C: the app
 
-You do not need to touch `PULSE_ENV`. Then Actions > "Deploy (Oracle Cloud)" > Run workflow (or wait: it redeploys by itself within 2 hours). The redirect address is filled in by the deploy itself.
+12. Install the latest build, sign in, then Settings > Connections > turn on **Gmail**.
+13. Google shows "Google hasn't verified this app": tap **Advanced** > **Go to Pulse (unsafe)**. This is normal for a personal project and only appears for test users.
+14. Tick **Read your email** (read-only) > **Continue**.
+15. The page says "Gmail connected" and opens Pulse on **Filling Pulse from Gmail** (tap **Back to Pulse** if it does not). This month appears first, older months keep filling in.
 
-## 3. Connect
+## If something goes wrong
 
-In the app: Settings > Connections > Gmail switch. Google shows "Google hasn't verified this app": choose Advanced > Go to Pulse (unsafe). That warning is normal for a personal project and only appears for you and your test users. Allow "Read your email". A page says "Gmail connected" and sends you back to Pulse (tap "Back to Pulse" if it does not), where "Filling Pulse from Gmail" shows cards and payments arriving.
+- "Error 403: access_denied": the Gmail address is not in Test users (step 5).
+- "Error 400: redirect_uri_mismatch": the URI in step 7 has a typo or a trailing slash.
+- "Gmail is not available yet" in the app: the deploy in step 11 has not finished.
+- After 7 days the app shows "Sign in to Gmail again": Google ends Testing-mode links weekly. One tap fixes it, nothing is lost. To stop it, Audience > **Publish app** (stays free, unverified, max 100 users, same warning screen).
 
 ## Things to know
 
-- **Testing mode expires the link every 7 days.** Google makes the connection of a Testing app lapse weekly; the app then shows "Sign in again to keep reading", one tap. To stop this, on the consent screen set Publishing status to "In production" (still unverified, still free, still capped at 100 users, same warning screen). Verification by Google is only needed beyond that, and it is a paid security assessment for this permission.
-- The secret never goes in chat or in the repository; only into the `GOOGLE_CLIENT_SECRET` repository secret.
-- If the address of the server changes (it is built from its IP), the redirect URI above must be updated to match.
+- The client secret only goes into GitHub. Never paste it in chat or in the code.
+- If the server's address ever changes, step 7's URI must change with it.
+- Privacy: the server stores only the encrypted read-only sign-in. The phone reads the bank emails itself and parses them on the phone; email text never reaches the server.
