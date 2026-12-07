@@ -21,7 +21,10 @@ from app.api.deps import SettingsDep
 
 router = APIRouter(prefix="/bug-reports", tags=["bug-reports"])
 
-PER_IP_PER_HOUR = 5
+# One tester often files a burst of reports in one sitting (2026-12-07: the 6th report in 11 minutes
+# got a 429 and fell back to the share sheet), so the per-device cap is generous; the daily cap still
+# bounds abuse of the anonymous endpoint.
+PER_IP_PER_HOUR = 30
 GLOBAL_PER_DAY = 200
 MAX_BYTES = 1_000_000
 
@@ -45,11 +48,23 @@ class BugReport(BaseModel):
 
 _EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 _LONG_DIGITS = re.compile(r"\d[\d ,.\-]{5,}\d")
+# Dates and times are not private and the report needs them ("Sent: 2026-12-07T15:02:31Z").
+_TIMESTAMP = re.compile(
+    r"\b\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?)?\b"
+)
 
 
 def _scrub(text: str) -> str:
     """Defence in depth for public repos: the app already redacts, this drops emails and long number runs."""
-    return _LONG_DIGITS.sub("#", _EMAIL.sub("[email]", text))
+    kept: list[str] = []
+
+    def _hold(m: re.Match[str]) -> str:
+        kept.append(m.group(0))
+        return f"\x00{len(kept) - 1}\x00"
+
+    held = _TIMESTAMP.sub(_hold, _EMAIL.sub("[email]", text))
+    scrubbed = _LONG_DIGITS.sub("#", held)
+    return re.sub(r"\x00(\d+)\x00", lambda m: kept[int(m.group(1))], scrubbed)
 
 
 def _labels(report: BugReport) -> list[str]:

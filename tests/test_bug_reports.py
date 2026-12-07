@@ -61,8 +61,25 @@ async def test_rejects_bad_category_and_rate_limits(make_client, monkeypatch):
     c = make_client()
     c._transport.app.dependency_overrides[get_issue_client] = lambda: _github([])  # type: ignore[attr-defined]
     assert (await c.post("/v1/bug-reports", json={**BODY, "category": "spam"})).status_code == 422
-    codes = [(await c.post("/v1/bug-reports", json=BODY)).status_code for _ in range(6)]
-    assert codes == [201] * 5 + [429]
+    n = bug_reports.PER_IP_PER_HOUR
+    codes = [(await c.post("/v1/bug-reports", json=BODY)).status_code for _ in range(n + 1)]
+    assert codes == [201] * n + [429]
+
+
+async def test_a_burst_of_ten_reports_from_one_tester_all_arrive(make_client, monkeypatch):
+    # 2026-12-07: a tester's 6th report in 11 minutes was refused (cap was 5/hour).
+    monkeypatch.setenv("BUG_REPORT_GITHUB_TOKEN", "t0ken")
+    monkeypatch.setenv("BUG_REPORT_REPO", "o/r")
+    c = make_client()
+    c._transport.app.dependency_overrides[get_issue_client] = lambda: _github([])  # type: ignore[attr-defined]
+    codes = [(await c.post("/v1/bug-reports", json=BODY)).status_code for _ in range(10)]
+    assert codes == [201] * 10
+
+
+def test_scrub_keeps_timestamps_but_drops_long_numbers():
+    out = bug_reports._scrub("**Sent:** 2026-12-07T15:02:31.123456Z card 4111 1111 1111 1111 on 2026-12-07")
+    assert "2026-12-07T15:02:31.123456Z" in out and out.endswith("on 2026-12-07")
+    assert "4111" not in out
 
 
 async def test_public_repo_default_withholds_screenshot_and_scrubs(make_client, monkeypatch):
