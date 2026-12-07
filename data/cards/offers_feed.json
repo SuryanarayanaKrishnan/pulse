@@ -1,11 +1,11 @@
 {
- "generated_on": "2026-12-06",
+ "generated_on": "2026-12-07",
  "changes": [],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 11
+   "days_left": 10
   }
  ],
  "thin_pages": [],
@@ -309,10 +309,6 @@
   {
    "url": "https://www.liv.me/en/liv-tamayaz-credit-card",
    "error": "disallowed by robots.txt"
-  },
-  {
-   "url": "https://nbf.ae/personal/personal-cards/classic-credit-card/",
-   "error": "[Errno 104] Connection reset by peer"
   },
   {
    "url": "https://av.sc.com/ae/content/docs/ae-sp-price-guide-conventional-english-v3.pdf",
