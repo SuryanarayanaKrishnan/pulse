@@ -1,13 +1,86 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-07",
  "candidates": [
+  {
+   "post_id": "1ydf0x1",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ydf0x1/finally_made_it_into_tabby_20k_limit_club/",
+   "title": "Finally made it into Tabby 20k limit club\ud83c\udf89",
+   "posted": "2026-12-05",
+   "score": 34,
+   "comments": 42,
+   "suggested_kinds": [
+    "caveat",
+    "bonus",
+    "combo",
+    "offer_change"
+   ],
+   "card_ids": [
+    "ruya-cashback",
+    "scb-journey",
+    "sib-cashback",
+    "tabby-card"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1ydgxe5",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ydgxe5/how_to_get_upto_14_cashback_and_6_months_cashflow/",
+   "title": "How to Get upto 14% CashBack and 6 Months CashFlow Flexibility?",
+   "posted": "2026-12-05",
+   "score": 16,
+   "comments": 19,
+   "suggested_kinds": [
+    "caveat",
+    "bonus",
+    "combo"
+   ],
+   "card_ids": [
+    "ruya-cashback",
+    "sib-cashback",
+    "tabby-card"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yci7sw",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yci7sw/shopcash_cashback_earnings_flex_show_us_yours/",
+   "title": "ShopCash Cashback Earnings Flex! Show Us Yours! \ud83d\udd25",
+   "posted": "2026-12-04",
+   "score": 11,
+   "comments": 9,
+   "suggested_kinds": [
+    "bonus"
+   ],
+   "card_ids": [
+    "ei-flex",
+    "ruya-cashback"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yciss7",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yciss7/ajman_life_credit_card_1000_aed_cashback_credited/",
+   "title": "Ajman Life credit card 1000 AED cashback credited",
+   "posted": "2026-12-04",
+   "score": 8,
+   "comments": 15,
+   "suggested_kinds": [
+    "bonus"
+   ],
+   "card_ids": [
+    "ajman-ultracash",
+    "ruya-cashback",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
   {
    "post_id": "1y9bdwc",
    "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y9bdwc/sharjah_islamic_10_cashback_card/",
    "title": "Sharjah Islamic 10% Cashback card",
    "posted": "2026-11-30",
-   "score": 5,
-   "comments": 23,
+   "score": 6,
+   "comments": 25,
    "suggested_kinds": [
     "caveat"
    ],
@@ -20,12 +93,30 @@
    "status": "needs_review"
   },
   {
+   "post_id": "1y8a5pa",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y8a5pa/best_credit_card_with_a_real_cash_welcome_bonus/",
+   "title": "Best credit card with a real cash welcome bonus for a ~10,000 AED spend?",
+   "posted": "2026-11-29",
+   "score": 3,
+   "comments": 20,
+   "suggested_kinds": [
+    "bonus"
+   ],
+   "card_ids": [
+    "mashreq-cashback",
+    "mashreq-noon",
+    "ruya-cashback",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
    "post_id": "1y8qs9k",
    "url": "https://www.reddit.com/r/UAEcreditcards/comments/1y8qs9k/looking_for_credit_card_agents_who_are_providing/",
    "title": "Looking for credit card agents who are providing referral bonuses.",
    "posted": "2026-11-29",
    "score": 3,
-   "comments": 7,
+   "comments": 9,
    "suggested_kinds": [
     "bonus"
    ],
@@ -40,7 +131,7 @@
    "title": "ADIB Cashback on Tabby",
    "posted": "2026-11-30",
    "score": 3,
-   "comments": 9,
+   "comments": 22,
    "suggested_kinds": [
     "caveat"
    ],

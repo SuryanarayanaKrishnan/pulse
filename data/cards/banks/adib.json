@@ -860,7 +860,15 @@
     ]
    },
    "perks": {},
-   "welcome_offer": null,
+   "welcome_offer": {
+    "text": "Campaign for applications 1 Jul to 31 Dec 2026, card issued by 15 Jan 2027 (ADIB T&Cs): 25,000 additional sign-up Etihad Guest miles after activation and a first retail purchase within 30 days, plus 100,000 bonus miles on AED 60,000 retail spend within 60 days of issue, on top of the card's standard welcome miles. Not for anyone who closed an ADIB Etihad Guest card on or after 1 Jul 2025. Cash, balance transfers and instalment plans do not count.",
+    "value_aed_est": 3750,
+    "min_spend_minor": 6000000,
+    "window_days": 60,
+    "valid_until": "2026-12-31",
+    "source_url": "https://www.adib.ae/-/media/Project/ADIB/ADIBSite/docs/offer/2026/Jul/ADIB-Etihad-Guest-Covered-Cards-Acquisition-Campaign-TC.pdf",
+    "verified_on": "2026-12-07"
+   },
    "sources": [
     {
      "url": "https://www.adib.ae/en/personal/cards/etihad-guest-cards/adib-etihad-guest-visa-infinite-card",
@@ -871,6 +879,11 @@
      "url": "https://www.adib.ae/-/media/project/adib/adibsite/docs/personal/cards/comparison-of-card-offering.pdf",
      "kind": "tc_pdf",
      "verified_on": "2026-11-24"
+    },
+    {
+     "url": "https://www.adib.ae/-/media/Project/ADIB/ADIBSite/docs/offer/2026/Jul/ADIB-Etihad-Guest-Covered-Cards-Acquisition-Campaign-TC.pdf",
+     "kind": "tc_pdf",
+     "verified_on": "2026-12-07"
     }
    ],
    "confidence": "low",
