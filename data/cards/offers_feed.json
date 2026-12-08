@@ -1,11 +1,24 @@
 {
- "generated_on": "2026-12-07",
- "changes": [],
+ "generated_on": "2026-12-08",
+ "changes": [
+  {
+   "url": "https://wio.io/personal-credit",
+   "card_ids": [
+    "claim:wio.card_bill_cashback",
+    "wio-credit"
+   ],
+   "detected_on": "2026-12-08",
+   "added": [
+    "With the Wio Personal credit card, you can pay in monthly installments on Apple Pay, right at checkout. Shop online, in apps or in stores on your iPhone or iPad, and split your purchases into 3 or 6 monthly payments at 0% interest and no fees on plans started by 31 December 2026."
+   ],
+   "removed": []
+  }
+ ],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 10
+   "days_left": 9
   }
  ],
  "thin_pages": [],
