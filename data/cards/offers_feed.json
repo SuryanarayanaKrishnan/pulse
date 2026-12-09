@@ -1,27 +1,29 @@
 {
- "generated_on": "2026-12-08",
+ "generated_on": "2026-12-09",
  "changes": [
   {
-   "url": "https://wio.io/personal-credit",
+   "url": "https://www.hsbc.ae/credit-cards/products/skywards-infinite/",
    "card_ids": [
-    "claim:wio.card_bill_cashback",
-    "wio-credit"
+    "hsbc-skywards-infinite"
    ],
-   "detected_on": "2026-12-08",
-   "added": [
-    "With the Wio Personal credit card, you can pay in monthly installments on Apple Pay, right at checkout. Shop online, in apps or in stores on your iPhone or iPad, and split your purchases into 3 or 6 monthly payments at 0% interest and no fees on plans started by 31 December 2026."
-   ],
-   "removed": []
+   "detected_on": "2026-12-09",
+   "added": [],
+   "removed": [
+    "Win 100,000 Skywards Miles",
+    "Get an ⃃800 Amazon gift card when you successfully apply for a new HSBC Emirates Skywards Infinite Credit Card. Offer ends on 30 November 2026. Offer T&Cs apply."
+   ]
   }
  ],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 9
+   "days_left": 8
   }
  ],
- "thin_pages": [],
+ "thin_pages": [
+  "https://www.mashreq.com/en/uae/neo/cards/credit-cards/noon-credit-card/"
+ ],
  "errors": [
   {
    "url": "https://sib.ae/en/cashback-card-faqs",
