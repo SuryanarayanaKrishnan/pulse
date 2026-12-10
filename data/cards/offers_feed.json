@@ -1,16 +1,15 @@
 {
- "generated_on": "2026-12-09",
+ "generated_on": "2026-12-10",
  "changes": [
   {
-   "url": "https://www.hsbc.ae/credit-cards/products/skywards-infinite/",
+   "url": "https://www.adib.ae/en/personal/cards/smiles-covered-cards/adib-smiles-visa-signature-card",
    "card_ids": [
-    "hsbc-skywards-infinite"
+    "adib-smiles-signature"
    ],
-   "detected_on": "2026-12-09",
+   "detected_on": "2026-12-10",
    "added": [],
    "removed": [
-    "Win 100,000 Skywards Miles",
-    "Get an ⃃800 Amazon gift card when you successfully apply for a new HSBC Emirates Skywards Infinite Credit Card. Offer ends on 30 November 2026. Offer T&Cs apply."
+    "70,000 Smiles points upon sign up! Complimentary 90-day subscription to Smiles Unlimited, 10,000 Smiles points as quarterly bonus subject to meeting the spend criteria of AED 25K each quarter"
    ]
   }
  ],
@@ -18,12 +17,10 @@
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 8
+   "days_left": 7
   }
  ],
- "thin_pages": [
-  "https://www.mashreq.com/en/uae/neo/cards/credit-cards/noon-credit-card/"
- ],
+ "thin_pages": [],
  "errors": [
   {
    "url": "https://sib.ae/en/cashback-card-faqs",
