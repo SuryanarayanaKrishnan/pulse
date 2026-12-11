@@ -1,15 +1,41 @@
 {
- "generated_on": "2026-12-10",
+ "generated_on": "2026-12-11",
  "changes": [
   {
-   "url": "https://www.adib.ae/en/personal/cards/smiles-covered-cards/adib-smiles-visa-signature-card",
+   "url": "https://www.ajmanbank.ae/site/bright-titanium.html",
    "card_ids": [
-    "adib-smiles-signature"
+    "ajman-bright-titanium"
    ],
-   "detected_on": "2026-12-10",
-   "added": [],
+   "detected_on": "2026-12-11",
+   "added": [
+    "MORE Rewards"
+   ],
+   "removed": []
+  },
+  {
+   "url": "https://www.ajmanbank.ae/site/LIFE_creditcard/en",
+   "card_ids": [
+    "ajman-life-platinum",
+    "ajman-life-world"
+   ],
+   "detected_on": "2026-12-11",
+   "added": [
+    "MORE Rewards"
+   ],
+   "removed": []
+  },
+  {
+   "url": "https://www.hsbc.ae/credit-cards/products/premier/",
+   "card_ids": [
+    "hsbc-premier"
+   ],
+   "detected_on": "2026-12-11",
+   "added": [
+    "50,000 Points when you make a non-AED transaction worth at least ⃃Dirham500"
+   ],
    "removed": [
-    "70,000 Smiles points upon sign up! Complimentary 90-day subscription to Smiles Unlimited, 10,000 Smiles points as quarterly bonus subject to meeting the spend criteria of AED 25K each quarter"
+    "50,000 Points when you make a non-AED transaction worth at least ⃃500",
+    "Refer a friend for AED 2,000"
    ]
   }
  ],
@@ -17,7 +43,7 @@
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 7
+   "days_left": 6
   }
  ],
  "thin_pages": [],
@@ -321,6 +347,22 @@
   {
    "url": "https://www.liv.me/en/liv-tamayaz-credit-card",
    "error": "disallowed by robots.txt"
+  },
+  {
+   "url": "https://nbq.ae/docs/default-source/kfs/01-nbq-kfs-cc-15102025-3.pdf",
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+   "url": "https://nbq.ae/personal/cards/nbq-gold-credit-card",
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+   "url": "https://nbq.ae/personal/cards/nbq-infinite-credit-card",
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+   "url": "https://nbq.ae/personal/cards/nbq-platinum-credit-card",
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   {
    "url": "https://av.sc.com/ae/content/docs/ae-sp-price-guide-conventional-english-v3.pdf",
