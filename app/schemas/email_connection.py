@@ -20,6 +20,10 @@ class GmailStartOut(BaseModel):
     authorization_url: str
 
 
+class GmailAvailableOut(BaseModel):
+    available: bool
+
+
 class GmailCallbackOut(ORMModel):
     status: str
     email: str

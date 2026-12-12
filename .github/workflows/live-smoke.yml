@@ -50,6 +50,8 @@ jobs:
           call("GET", "/v1/catalog/cards", note="card catalog")
           c, t = call("GET", "/v1/merchant-map", note="shared merchant map")
           call("GET", "/v1/cards/intel", want=(200, 401), note="card intel")
+          # Informational: false means the Gmail secrets are not set on the server (not a failure).
+          call("GET", "/v1/email-connections/gmail/available", note="Gmail set up? (see body)")
           # Login: protected routes must refuse a request with no token
           # Split groups and couple mode go through the end-to-end encrypted share relay (the old
           # /v1/splits routes were removed). tests/test_live_smoke_routes.py keeps this list in step

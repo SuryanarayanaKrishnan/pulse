@@ -13,7 +13,12 @@ from app.api.deps import CurrentUser, EncryptorDep, QueueDep, SessionDep, Settin
 from app.api.utils import get_owned
 from app.core.errors import AppError
 from app.models.integration import EmailConnection
-from app.schemas.email_connection import EmailConnectionOut, GmailAccessTokenOut, GmailStartOut
+from app.schemas.email_connection import (
+    EmailConnectionOut,
+    GmailAccessTokenOut,
+    GmailAvailableOut,
+    GmailStartOut,
+)
 from app.services.audit import record_audit
 from app.services.gmail.client import GmailClient
 from app.services.gmail.oauth import (
@@ -22,6 +27,7 @@ from app.services.gmail.oauth import (
     OAuthError,
     build_authorization_url,
     exchange_code,
+    is_configured,
     make_state,
     read_state,
     refresh_access_token,
@@ -39,6 +45,13 @@ async def get_http_client() -> AsyncIterator[httpx.AsyncClient]:
 
 
 HttpDep = Annotated[httpx.AsyncClient, Depends(get_http_client)]
+
+
+@router.get("/gmail/available", response_model=GmailAvailableOut)
+async def gmail_available(settings: SettingsDep) -> GmailAvailableOut:
+    """Whether this server has Gmail set up. Public: it says only whether the feature is switched on,
+    so the app and the live smoke test can tell "not set up" apart from a failure."""
+    return GmailAvailableOut(available=is_configured(settings))
 
 
 @router.post("/gmail/start", response_model=GmailStartOut)

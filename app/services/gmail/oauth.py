@@ -47,6 +47,15 @@ class TokenResponse:
     expires_in: int
 
 
+def is_configured(settings: Settings) -> bool:
+    """True when this server can start a Gmail connection (client, secret, redirect and state key)."""
+    try:
+        require_configured(settings)
+    except GmailNotConfigured:
+        return False
+    return True
+
+
 def require_configured(settings: Settings) -> None:
     if not (settings.google_client_id and settings.google_client_secret and settings.google_redirect_uri):
         raise GmailNotConfigured("Gmail integration is not configured (GOOGLE_CLIENT_ID/SECRET/REDIRECT_URI)")
