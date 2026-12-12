@@ -1,49 +1,11 @@
 {
- "generated_on": "2026-12-11",
- "changes": [
-  {
-   "url": "https://www.ajmanbank.ae/site/bright-titanium.html",
-   "card_ids": [
-    "ajman-bright-titanium"
-   ],
-   "detected_on": "2026-12-11",
-   "added": [
-    "MORE Rewards"
-   ],
-   "removed": []
-  },
-  {
-   "url": "https://www.ajmanbank.ae/site/LIFE_creditcard/en",
-   "card_ids": [
-    "ajman-life-platinum",
-    "ajman-life-world"
-   ],
-   "detected_on": "2026-12-11",
-   "added": [
-    "MORE Rewards"
-   ],
-   "removed": []
-  },
-  {
-   "url": "https://www.hsbc.ae/credit-cards/products/premier/",
-   "card_ids": [
-    "hsbc-premier"
-   ],
-   "detected_on": "2026-12-11",
-   "added": [
-    "50,000 Points when you make a non-AED transaction worth at least ⃃Dirham500"
-   ],
-   "removed": [
-    "50,000 Points when you make a non-AED transaction worth at least ⃃500",
-    "Refer a friend for AED 2,000"
-   ]
-  }
- ],
+ "generated_on": "2026-12-12",
+ "changes": [],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 6
+   "days_left": 5
   }
  ],
  "thin_pages": [],
