@@ -113,3 +113,7 @@ jobs:
         run: |
           curl -fsS --retry 10 --retry-delay 10 "https://$API_DOMAIN/ready"
           echo "### Backend live: https://$API_DOMAIN" >> "$GITHUB_STEP_SUMMARY"
+          # Whether Gmail is switched on (the GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET secrets). Never fails the deploy.
+          gmail="$(curl -fsS "https://$API_DOMAIN/v1/email-connections/gmail/available" || echo unknown)"
+          echo "Gmail available: $gmail"
+          echo "Gmail available: \`$gmail\`" >> "$GITHUB_STEP_SUMMARY"

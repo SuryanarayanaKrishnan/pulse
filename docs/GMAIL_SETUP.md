@@ -48,7 +48,7 @@ Use a computer browser, signed in to the Google account that owns the Gmail you 
 
 - "Error 403: access_denied": the Gmail address is not in Test users (step 5).
 - "Error 400: redirect_uri_mismatch": the URI in step 7 has a typo or a trailing slash.
-- The app says Gmail "is not configured": the deploy in step 11 has not finished yet.
+- The app says "Gmail reading is not switched on yet": the server does not have the two Google secrets, or the deploy in step 11 has not finished. Check https://129-151-139-52.sslip.io/v1/email-connections/gmail/available in any browser: it shows `{"available":true}` once Gmail is on. The deploy run's summary shows the same line.
 - After 7 days the app shows "Sign in to Gmail again": Google ends Testing-mode links weekly. One tap fixes it, nothing is lost. To stop it, Audience > **Publish app** (stays free, unverified, max 100 users, same warning screen).
 
 ## Things to know
