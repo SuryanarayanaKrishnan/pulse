@@ -8,7 +8,7 @@ GCP was dropped because it asks for a deposit. The beta runs on **Oracle Cloud A
 |---|---|---|
 | Database | **Postgres in Docker on the same VM**, nightly `pg_dump` | No secret to manage, no free-tier pause. |
 | Sign-in (incl. Google) and app backup | **Supabase free**, Mumbai | Backend only verifies its JWTs. |
-| API, worker, Redis, HTTPS | **One OCI Always Free ARM VM** (`VM.Standard.A1.Flex`, 2 OCPU / 12 GB), Docker Compose | Always Free allows 4 OCPU / 24 GB / 200 GB total. We use half. |
+| API, worker, Redis, HTTPS | **One OCI Always Free ARM VM** (`VM.Standard.A1.Flex`, 2 OCPU / 12 GB), Docker Compose | Always Free allows 2 OCPU / 12 GB of A1 in total (1,500 OCPU-hours and 9,000 GB-hours a month, cut from 4 / 24 in Aug 2026) and 200 GB of disk. This VM uses all of the A1 allowance. |
 | TLS | **Caddy** with Let's Encrypt on `<ip>.sslip.io` | Free hostname, no domain to buy. Swap in a real domain later by changing `API_DOMAIN`. |
 | Deploy | GitHub Actions over SSH (`deploy-oci.yml`) | Rebuilds on the VM, so the image is native arm64. |
 | Fallback | Render free web service (`render.yaml`) | Sleeps when idle; needs an external Postgres (e.g. Supabase) as `DATABASE_URL`. |
@@ -20,8 +20,8 @@ Stay inside Always Free: only the `VM.Standard.A1.Flex` shape (or `VM.Standard.E
 ## Things to know before you start
 
 - **Home region is permanent.** Pick **India South (Mumbai)** or **UAE (Dubai)** at signup; Always Free resources only live in the home region. Mumbai usually has more ARM capacity; Dubai is closer to users but ARM capacity there can be scarce.
-- **"Out of host capacity"** is common for A1 shapes. Retry later, try another availability domain, or start with 1 OCPU / 6 GB and resize.
-- **Idle reclaim.** Oracle may reclaim Always Free instances that sit idle for 7 days (CPU, network and memory all under 20%). A quiet beta can trip it. The fix is to upgrade the account to **Pay As You Go**: nothing is charged while you stay within Always Free, and it removes reclaim.
+- **"Out of host capacity"** is common for A1 shapes. Retry later or try another availability domain. Do not add a second A1 VM: the one VM already uses all the free cores.
+- **Idle reclaim.** Oracle may reclaim Always Free instances that sit idle for 7 days (CPU, network and memory all under 20%). A quiet beta can trip it. A reclaimed VM is stopped, not deleted, and the next deploy run starts it again with its data (see below). Upgrading to **Pay As You Go** also removes reclaim, but it puts a card on file and anything past Always Free is then billed, so it needs the owner's explicit yes.
 - The $300 trial credit lasts 30 days and is not needed. Do not create anything outside the Always Free list.
 
 ## One-time setup (what only you can do)
@@ -46,7 +46,18 @@ Everything else is done by the `Deploy (Oracle Cloud)` workflow: it creates the 
 
 The database is **Postgres on the VM**, so no database secret is needed. Every night at 07:10 Dubai time a dump is encrypted (AES-256, passphrase = SHA-256 of your `pulse_deploy` key) and uploaded to a private Always Free Object Storage bucket `pulse-backups` (newest 14 kept, plus the Fernet key). Losing the VM does not lose data, as long as you keep the `pulse_deploy` file. Supabase is only used for sign-in (Google login) and the app's encrypted backup; put its JWKS URL in `deploy/oci/public.env`.
 
-The workflow only ever creates `VM.Standard.A1.Flex` (2 OCPU, 12 GB, 50 GB boot) plus a VCN with a free internet gateway. Nothing else is created.
+The workflow only ever creates `VM.Standard.A1.Flex` (2 OCPU, 12 GB, 50 GB boot), or the `VM.Standard.E2.1.Micro` fallback, plus a VCN with a free internet gateway. Nothing else is created.
+
+Free-tier guard in `deploy/oci/provision-vm.sh`, checked on every run before it creates or starts anything:
+
+| Situation | What the script does |
+|---|---|
+| `pulse-api` is running | Reuses it |
+| `pulse-api` is stopped (for example after idle reclaim) | Starts the same VM again, keeping its disk and data. If Oracle cannot start it, the run fails and nothing new is created |
+| No `pulse-api` VM | Creates one, on A1 only if the tenancy's free A1 cores are unused, else on a free micro |
+| More than 2 A1 OCPUs, more than 2 micros, or more than one `pulse-api` anywhere in the tenancy | Fails with an error and changes nothing. Fix it in the Oracle console |
+
+The script never deletes or resizes anything.
 
 ## Login with Google
 
