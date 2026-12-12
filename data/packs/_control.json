@@ -19,6 +19,16 @@
    "rollout_pct": 100,
    "max_version": null,
    "killed": false
+  },
+  "card_combos": {
+   "rollout_pct": 100,
+   "max_version": null,
+   "killed": false
+  },
+  "card_news": {
+   "rollout_pct": 100,
+   "max_version": null,
+   "killed": false
   }
  }
 }

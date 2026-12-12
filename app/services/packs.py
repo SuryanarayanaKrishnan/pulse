@@ -1,7 +1,8 @@
 """Versioned content packs the app downloads instead of shipping in a build.
 
-Examples: tips, walkthrough text, parser rules. Each ``data/packs/<name>.json`` is an object with an integer
-``version``. The manifest lists every pack with its version and sha256 so the phone fetches only what changed.
+Examples: tips, walkthrough text, parser rules, card combos and card news (the last two built daily, see
+remote_content.py). Each ``data/packs/<name>.json`` is an object with an integer ``version``.
+The manifest lists every pack with its version and sha256 so the phone fetches only what changed.
 Packs carry reference content only: nothing about users.
 """
 
@@ -10,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+from datetime import date
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -32,6 +34,16 @@ def load_packs(directory: Path = PACK_DIR) -> dict[str, dict[str, Any]]:
             raise ValueError(f"bad pack {f.name}: needs a simple name and an integer version")
         packs[f.stem] = data
     return packs
+
+
+@lru_cache(maxsize=2)
+def all_packs(today: date) -> dict[str, dict[str, Any]]:
+    """Every pack the server offers on ``today`` (Dubai): the static files plus the card packs built from
+    ``data/cards`` (see ``app.services.remote_content``). Cached per day, so a pack built from dated data
+    (an offer ending, an intel item expiring) changes at midnight even without a redeploy."""
+    from app.services import remote_content
+
+    return remote_content.build(load_packs(), today)
 
 
 def load_controls(directory: Path = PACK_DIR) -> dict[str, dict[str, Any]]:

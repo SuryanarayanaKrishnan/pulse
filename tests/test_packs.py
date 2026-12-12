@@ -41,9 +41,11 @@ def test_bad_control_rejected(tmp_path):
 
 
 def test_shipped_controls_are_valid_and_name_real_packs():
-    from app.services.packs import load_controls
+    from datetime import date
 
-    assert set(load_controls()) <= set(load_packs(PACK_DIR))
+    from app.services.packs import all_packs, load_controls
+
+    assert set(load_controls()) <= set(all_packs(date(2026, 12, 12)))
 
 
 def test_rule_pack_ignore_rules_cannot_hide_real_spends(tmp_path, monkeypatch):
