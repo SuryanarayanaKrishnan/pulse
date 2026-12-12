@@ -3,7 +3,8 @@ from typing import Any
 from fastapi import APIRouter, HTTPException, Response
 
 from app.core.config import get_settings
-from app.services.packs import load_controls, load_packs, manifest
+from app.services.insights_service import today_dubai
+from app.services.packs import all_packs, load_controls, manifest
 from app.services.remote_config import derive_seed, signed
 
 router = APIRouter(prefix="/packs", tags=["packs"])
@@ -18,12 +19,12 @@ def _seed() -> str:
 async def pack_manifest(response: Response) -> dict[str, Any]:
     """Signed list of packs with versions and hashes. Public and identity-free."""
     response.headers["Cache-Control"] = "public, max-age=300"
-    return signed(manifest(load_packs(), load_controls()), _seed())
+    return signed(manifest(all_packs(today_dubai()), load_controls()), _seed())
 
 
 @router.get("/{name}")
 async def get_pack(name: str, response: Response) -> dict[str, Any]:
-    pack = load_packs().get(name)
+    pack = all_packs(today_dubai()).get(name)
     if pack is None:
         raise HTTPException(status_code=404, detail="unknown pack")
     response.headers["Cache-Control"] = "public, max-age=300"
