@@ -1,11 +1,11 @@
 {
- "generated_on": "2026-12-13",
+ "generated_on": "2026-12-14",
  "changes": [],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 4
+   "days_left": 3
   }
  ],
  "thin_pages": [],
@@ -345,6 +345,10 @@
   {
    "url": "https://www.sib.ae/en/personal-banking/credit-cards",
    "error": "disallowed by robots.txt"
+  },
+  {
+   "url": "https://www.uab.ae/-/media/project/uab/pdf/2026/key-fact-statements/rb-89--kfs-credit-card--islamic-english.pdf",
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   }
  ]
 }
