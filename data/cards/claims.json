@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-15",
   "note": "Every number or mechanic that a combo, tip or saving figure depends on is a claim here, with where it came from. evidence: official (bank/issuer page, KFS or T&C read directly), aggregator (comparison site only), community (forum/Reddit reports), assumption (ours). confidence: verified (official source read, quote held), reported (one secondary source), community (user reports only), unverified (we could not confirm it). Community and unverified claims are never stated as fact in the app. catalog_ref ties a claim to the number held in the card catalog; tests fail if the two drift apart.",
   "claims": [
     {
@@ -65,13 +65,13 @@
     {
       "id": "sib.tabby_wallet_repayment_earns_10pct",
       "card_id": "sib-cashback",
-      "statement": "Paying the Tabby bill with SIB Cashback through Apple Pay or Google Pay earns the 10% rate; typing in the card number earns 0.5%. Based on statement screenshots posted by members of r/UAECreditCards in Oct and Nov 2026. SIB's own pages do not mention Tabby. Merchant codes can change, so it may stop working.",
+      "statement": "Paying the Tabby bill with SIB Cashback through Apple Pay or Google Pay earns the 10% rate; typing in the card number earns 0.5%. Based on statement screenshots posted by members of r/UAECreditCards in Oct and Nov 2026. SIB's own pages do not mention Tabby. Merchant codes can change, so it may stop working. Confirmed again on the November 2026 cycle (credited 14 Dec): more than ten members report the full AED 300 through Apple Pay or Google Pay, one of them new to SIB.",
       "value": true,
       "evidence": "community",
       "confidence": "community",
-      "source_url": "https://www.reddit.com/r/UAEcreditcards/comments/1xvwqu3/",
+      "source_url": "https://www.reddit.com/r/UAEcreditcards/comments/1ykly65/",
       "quote": null,
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-12-15"
     },
     {
       "id": "tabby.card_repayment_fee",
@@ -287,7 +287,7 @@
     {
       "id": "sib.tabby_repayment_half_pct_report_2026_11",
       "card_id": "sib-cashback",
-      "statement": "Newer report: a member who repaid over AED 3,000 of Tabby with SIB Cashback got only 0.5%, and says SIB customer service told them the Tabby merchant code now earns 0.5%. The post does not say whether a wallet was used. This contradicts sib.tabby_wallet_repayment_earns_10pct, so treat the 10% chain as at risk until a fresh statement shows 10%.",
+      "statement": "Newer report: a member who repaid over AED 3,000 of Tabby with SIB Cashback got only 0.5%, and says SIB customer service told them the Tabby merchant code now earns 0.5%. The post does not say whether a wallet was used. This contradicts sib.tabby_wallet_repayment_earns_10pct, Since then the November 2026 statement showed 10% through wallets for many members (see sib.tabby_wallet_repayment_earns_10pct), so this looks like the card-details path.",
       "value": 0.005,
       "evidence": "community",
       "confidence": "community",

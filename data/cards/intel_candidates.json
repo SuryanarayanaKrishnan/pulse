@@ -1,52 +1,128 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-15",
  "candidates": [
   {
-   "post_id": "1ydf0x1",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ydf0x1/finally_made_it_into_tabby_20k_limit_club/",
-   "title": "Finally made it into Tabby 20k limit club\ud83c\udf89",
-   "posted": "2026-12-05",
-   "score": 48,
-   "comments": 48,
+   "post_id": "1yhvg72",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yhvg72/best_bankscards_for_expat/",
+   "title": "Best banks/cards for expat?",
+   "posted": "2026-12-10",
+   "score": 8,
+   "comments": 11,
    "suggested_kinds": [
-    "caveat",
+    "combo",
+    "offer_change"
+   ],
+   "card_ids": [
+    "cbd-one",
+    "hsbc-advance",
+    "nbf-classic",
+    "uab-world",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yhs2v1",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yhs2v1/best_cc_to_get_cashback_from_buying_gold/",
+   "title": "Best CC to get cashback from buying Gold",
+   "posted": "2026-12-10",
+   "score": 6,
+   "comments": 10,
+   "suggested_kinds": [
     "combo"
    ],
    "card_ids": [
-    "ruya-cashback",
-    "tabby-card"
+    "nbq-gold",
+    "ruya-cashback"
    ],
    "status": "needs_review"
   },
   {
-   "post_id": "1ydgxe5",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ydgxe5/how_to_get_upto_14_cashback_and_6_months_cashflow/",
-   "title": "How to Get upto 14% CashBack and 6 Months CashFlow Flexibility?",
-   "posted": "2026-12-05",
-   "score": 17,
-   "comments": 29,
+   "post_id": "1ylea6d",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ylea6d/which_credit_cards_in_the_uae_offer_the_best/",
+   "title": "Which credit cards in the UAE offer the best cashback and rewards on everyday spending?",
+   "posted": "2026-12-15",
+   "score": 4,
+   "comments": 14,
    "suggested_kinds": [
-    "caveat"
+    "offer_change"
    ],
    "card_ids": [
-    "ruya-cashback",
-    "tabby-card"
+    "citi-rewards",
+    "ruya-cashback"
    ],
    "status": "needs_review"
   },
   {
-   "post_id": "1yciss7",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yciss7/ajman_life_credit_card_1000_aed_cashback_credited/",
-   "title": "Ajman Life credit card 1000 AED cashback credited",
-   "posted": "2026-12-04",
-   "score": 10,
-   "comments": 16,
+   "post_id": "1yfoj0o",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yfoj0o/best_uae_cashback_credit_card_for_everyday/",
+   "title": "Best UAE Cashback Credit Card for Everyday Spending (replacement of EI switch cashback)?",
+   "posted": "2026-12-08",
+   "score": 3,
+   "comments": 17,
    "suggested_kinds": [
-    "bonus"
+    "combo",
+    "offer_change"
    ],
    "card_ids": [
-    "ajman-ultracash",
+    "ei-switch-cashback",
+    "fab-blue-infinite",
+    "nbq-infinite",
     "ruya-cashback",
+    "sib-cashback",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yg66lz",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yg66lz/cashback_credit_card_cards_with_good_joining_bonus/",
+   "title": "cashback credit card + cards with good joining bonus",
+   "posted": "2026-12-08",
+   "score": 3,
+   "comments": 38,
+   "suggested_kinds": [
+    "bonus",
+    "offer_change"
+   ],
+   "card_ids": [
+    "cbd-one",
+    "mashreq-noon",
+    "ruya-cashback",
+    "sib-cashback",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yh9sw0",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yh9sw0/credit_card_welcome_bonous_target/",
+   "title": "Credit card welcome bonous target",
+   "posted": "2026-12-10",
+   "score": 3,
+   "comments": 8,
+   "suggested_kinds": [
+    "offer_change"
+   ],
+   "card_ids": [
+    "ruya-cashback",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yju6am",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yju6am/enbd_skywards_infinite_credit_card_bonus_miles/",
+   "title": "ENBD skywards infinite credit card bonus miles question",
+   "posted": "2026-12-13",
+   "score": 3,
+   "comments": 5,
+   "suggested_kinds": [
+    "offer_change"
+   ],
+   "card_ids": [
+    "enbd-skywards-infinite",
+    "nbq-infinite",
     "wio-credit"
    ],
    "status": "needs_review"
