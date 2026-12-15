@@ -1218,6 +1218,11 @@
       "welcome_offer": null,
       "sources": [
         {
+          "url": "https://www.emiratesislamic.ae/en/cards/credit-cards/rta-credit-card",
+          "kind": "bank_page",
+          "verified_on": "2026-12-15"
+        },
+        {
           "url": "https://kredit.ae/credit-cards/emirates-islamic-rta-credit-card/details",
           "kind": "aggregator",
           "verified_on": "2026-11-24"
@@ -1230,7 +1235,7 @@
       ],
       "confidence": "medium",
       "community_notes": [],
-      "notes": "10% on RTA transport and on fuel (separate AED 75 monthly caps, not both modelled); domestic 1.25% and international 2.25% are paid as cashback value. Needs AED 1,000 spend per statement cycle. Free card. KFS (v7.6) read: FX markup 2.34% outside UAE on top of network fee (~1.15%); 1.99% when paying in AED abroad (official EI statement; older fee page shows 2.54%, KFS used)."
+      "notes": "10% on RTA transport and on fuel (separate AED 75 monthly caps, not both modelled); domestic 1.25% and international 2.25% are paid as cashback value. Needs AED 1,000 spend per statement cycle; from 10 Jan 2027 the requirement becomes AED 2,000 per statement cycle (official page, read 2026-12-15; caps stay AED 75 each). Free card. KFS (v7.6) read: FX markup 2.34% outside UAE on top of network fee (~1.15%); 1.99% when paying in AED abroad (official EI statement; older fee page shows 2.54%, KFS used)."
     },
     {
       "id": "ei-emarati",
