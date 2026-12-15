@@ -1,11 +1,11 @@
 {
- "generated_on": "2026-12-14",
+ "generated_on": "2026-12-15",
  "changes": [],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 3
+   "days_left": 2
   }
  ],
  "thin_pages": [],
@@ -140,6 +140,10 @@
   },
   {
    "url": "https://www.emiratesislamic.ae/en/personal-banking/cards/credit-cards/etihad-guest-saqer-credit-card",
+   "error": "disallowed by robots.txt"
+  },
+  {
+   "url": "https://www.emiratesislamic.ae/en/cards/credit-cards/rta-credit-card",
    "error": "disallowed by robots.txt"
   },
   {
@@ -312,19 +316,19 @@
   },
   {
    "url": "https://nbq.ae/docs/default-source/kfs/01-nbq-kfs-cc-15102025-3.pdf",
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "error": "[Errno 104] Connection reset by peer"
   },
   {
    "url": "https://nbq.ae/personal/cards/nbq-gold-credit-card",
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "error": "[Errno 104] Connection reset by peer"
   },
   {
    "url": "https://nbq.ae/personal/cards/nbq-infinite-credit-card",
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "error": "[Errno 104] Connection reset by peer"
   },
   {
    "url": "https://nbq.ae/personal/cards/nbq-platinum-credit-card",
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "error": "[Errno 104] Connection reset by peer"
   },
   {
    "url": "https://av.sc.com/ae/content/docs/ae-sp-price-guide-conventional-english-v3.pdf",
@@ -345,10 +349,6 @@
   {
    "url": "https://www.sib.ae/en/personal-banking/credit-cards",
    "error": "disallowed by robots.txt"
-  },
-  {
-   "url": "https://www.uab.ae/-/media/project/uab/pdf/2026/key-fact-statements/rb-89--kfs-credit-card--islamic-english.pdf",
-   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   }
  ]
 }
