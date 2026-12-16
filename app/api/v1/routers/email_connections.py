@@ -20,7 +20,7 @@ from app.schemas.email_connection import (
     GmailStartOut,
 )
 from app.services.audit import record_audit
-from app.services.gmail.client import GmailClient
+from app.services.gmail.client import GmailApiError, GmailClient
 from app.services.gmail.oauth import (
     GMAIL_READONLY,
     InvalidGrant,
@@ -95,7 +95,10 @@ def _finish(
             if ok
             else ("Gmail was not connected", "Nothing was changed. Go back to Pulse and try again.")
         )
-        link = f"{APP_LINK}?status={'connected' if ok else 'failed'}"
+        # The reason (Google's `error`, or our own code) rides along so the app can say what went wrong.
+        reason = "" if ok else (payload.get("reason") or payload.get("code") or "")
+        query = {"status": "connected" if ok else "failed"} | ({"error": reason} if reason else {})
+        link = f"{APP_LINK}?{urlencode(query)}"
         page = _PAGE.format(title=title, body=body) + _BACK.format(link=link)
         if ok:  # most browsers follow this straight back into the app; the button is the fallback
             page += f"<script>setTimeout(function(){{location.href='{link}'}},300)</script>"
@@ -120,10 +123,10 @@ async def gmail_callback(
     browser = "text/html" in request.headers.get("accept", "")
     if error:  # e.g. access_denied when the user cancels the consent screen
         return _finish(redirect, {"status": "denied", "reason": error[:100]}, 400, browser=browser)
-    if not code or not state:
-        raise AppError("Missing code or state", code="oauth_error")
-    user_id = read_state(settings, state)
     try:
+        if not code or not state:
+            raise AppError("Missing code or state", code="oauth_error")
+        user_id = read_state(settings, state)
         tokens = await exchange_code(http, settings, code)
         if not tokens.refresh_token:
             raise OAuthError(
@@ -131,8 +134,15 @@ async def gmail_callback(
             )
         if GMAIL_READONLY not in tokens.scope.split():
             raise OAuthError("The gmail.readonly permission was not granted")
-        email = (await GmailClient(http, tokens.access_token).profile_email()).lower()
+        try:
+            email = (await GmailClient(http, tokens.access_token).profile_email()).lower()
+        except GmailApiError as exc:  # e.g. a Google account with no Gmail mailbox
+            raise OAuthError(
+                "Could not read this account's Gmail address", code="gmail_profile_failed"
+            ) from exc
     except AppError as exc:
+        # In a browser (or with an app redirect) every failure ends on the plain page with its way back to
+        # the app, never on raw JSON: an expired state or a second account without Gmail included.
         if redirect or browser:
             return _finish(redirect, {"status": "error", "code": exc.code}, 400, browser=browser)
         raise

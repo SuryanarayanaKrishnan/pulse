@@ -20,6 +20,7 @@ class FakeGoogle:
         self.scope = "https://www.googleapis.com/auth/gmail.readonly"
         self.email = "Me@Example.com"
         self.invalid_grant = False
+        self.no_gmail = False  # a Google account without a Gmail mailbox
         self.messages: dict[str, dict[str, Any]] = {}
         self.attachments: dict[tuple[str, str], bytes] = {}
         self.queries: list[str] = []
@@ -103,6 +104,8 @@ class FakeGoogle:
             return httpx.Response(401, json={"error": "unauthenticated"})
         rel = path.split("/users/me", 1)[1]
         if rel == "/profile":
+            if self.no_gmail:
+                return httpx.Response(400, json={"error": {"message": "Mail service not enabled"}})
             return httpx.Response(200, json={"emailAddress": self.email})
         if rel == "/messages":
             if self.flaky_search > 0:

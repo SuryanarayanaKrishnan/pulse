@@ -360,3 +360,50 @@ async def test_connected_page_sends_the_browser_back_to_the_app(new_user, google
         f"/v1/email-connections/gmail/callback?code=good-code&state={state}", headers={"accept": "text/html"}
     )
     assert "pulse://gmail?status=connected" in ok.text and "Back to Pulse" in ok.text
+
+
+async def test_a_second_address_adds_a_second_connection(new_user, google, sessionmaker_):
+    """Two Gmail addresses on one Pulse account are two connections, each with its own token (#494)."""
+    api = new_user()
+    first, _ = await connect(api, google, code="code-first")
+    assert first.status_code == 200
+    google.email, google.refresh_token = "Second@Example.com", "rt-second"
+    second, _ = await connect(api, google, code="code-second")
+    assert second.status_code == 200 and second.json()["email"] == "second@example.com"
+
+    listing = (await api.get("/v1/email-connections")).json()
+    assert [c["email"] for c in listing] == ["me@example.com", "second@example.com"]
+    assert first.json()["connection_id"] != second.json()["connection_id"]
+    for conn, rt in ((first.json(), "rt-1"), (second.json(), "rt-second")):
+        google.refresh_token = rt  # the fake only refreshes the token it handed out last
+        tok = await api.post(f"/v1/email-connections/{conn['connection_id']}/access-token")
+        assert tok.status_code == 200 and tok.json()["email"] == conn["email"]
+
+
+async def test_every_browser_failure_ends_on_the_page_back_to_pulse(new_user, google):
+    """A failed connection in a browser never shows raw JSON: the plain page and its link back to the app,
+    with the reason, so the app can say what went wrong."""
+    api = new_user()
+    start = await api.post("/v1/email-connections/gmail/start")
+    state = parse_qs(urlparse(start.json()["authorization_url"]).query)["state"][0]
+    html = {"accept": "text/html,application/xhtml+xml"}
+
+    async def page(query: str) -> str:
+        resp = await api.raw_get(f"/v1/email-connections/gmail/callback?{query}", headers=html)
+        assert resp.status_code == 400 and "text/html" in resp.headers["content-type"], resp.text
+        assert "not connected" in resp.text and "Back to Pulse" in resp.text
+        return resp.text
+
+    assert "pulse://gmail?status=failed&error=access_denied" in await page(
+        f"error=access_denied&state={state}"
+    )
+    # Google's reason is text from the address bar: it is encoded, never written into the page as markup.
+    assert "<b>" not in await page("error=%27%3E%3Cb%3E")
+    assert "error=invalid_oauth_state" in await page("code=x&state=expired-or-garbage")
+    assert "error=oauth_error" in await page("")
+    google.no_gmail = True
+    assert "error=gmail_profile_failed" in await page(f"code=no-gmail&state={state}")
+
+    # Without a browser the API still answers with JSON errors.
+    plain = await api.raw_get(f"/v1/email-connections/gmail/callback?code=no-gmail-2&state={state}")
+    assert plain.status_code == 400 and plain.json()["error"]["code"] == "gmail_profile_failed"
