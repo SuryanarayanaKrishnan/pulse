@@ -1,11 +1,134 @@
 {
- "generated_on": "2026-12-15",
- "changes": [],
+ "generated_on": "2026-12-16",
+ "changes": [
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/cashback-credit-card",
+   "card_ids": [
+    "claim:fab.supplementary_spend_shares_cap",
+    "fab-cashback"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-adnoc-rewards-credit-card",
+   "card_ids": [
+    "fab-adnoc-rewards"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/du-credit-card",
+   "card_ids": [
+    "fab-du-titanium"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-elite-credit-card",
+   "card_ids": [
+    "fab-elite"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/etihad-guest-platinum",
+   "card_ids": [
+    "fab-etihad-guest-infinite",
+    "fab-etihad-guest-platinum"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/gems-world",
+   "card_ids": [
+    "fab-gems-world"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-active-credit-card",
+   "card_ids": [
+    "fab-rewards-active"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-indulge-card",
+   "card_ids": [
+    "fab-rewards-indulge"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-travel-credit-card",
+   "card_ids": [
+    "fab-travel"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-z-card",
+   "card_ids": [
+    "fab-z-card"
+   ],
+   "detected_on": "2026-12-16",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 14
+   }
+  }
+ ],
  "catalog_welcome_offers_expiring": [
   {
    "card_id": "fab-adnoc-rewards",
    "valid_until": "2026-12-17",
-   "days_left": 2
+   "days_left": 1
   }
  ],
  "thin_pages": [],
@@ -313,22 +436,6 @@
   {
    "url": "https://www.liv.me/en/liv-tamayaz-credit-card",
    "error": "disallowed by robots.txt"
-  },
-  {
-   "url": "https://nbq.ae/docs/default-source/kfs/01-nbq-kfs-cc-15102025-3.pdf",
-   "error": "[Errno 104] Connection reset by peer"
-  },
-  {
-   "url": "https://nbq.ae/personal/cards/nbq-gold-credit-card",
-   "error": "[Errno 104] Connection reset by peer"
-  },
-  {
-   "url": "https://nbq.ae/personal/cards/nbq-infinite-credit-card",
-   "error": "[Errno 104] Connection reset by peer"
-  },
-  {
-   "url": "https://nbq.ae/personal/cards/nbq-platinum-credit-card",
-   "error": "[Errno 104] Connection reset by peer"
   },
   {
    "url": "https://av.sc.com/ae/content/docs/ae-sp-price-guide-conventional-english-v3.pdf",
