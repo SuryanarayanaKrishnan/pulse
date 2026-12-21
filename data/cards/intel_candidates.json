@@ -1,49 +1,13 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "candidates": [
-  {
-   "post_id": "1yhvg72",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yhvg72/best_bankscards_for_expat/",
-   "title": "Best banks/cards for expat?",
-   "posted": "2026-12-10",
-   "score": 8,
-   "comments": 11,
-   "suggested_kinds": [
-    "combo",
-    "offer_change"
-   ],
-   "card_ids": [
-    "cbd-one",
-    "hsbc-advance",
-    "nbf-classic",
-    "uab-world",
-    "wio-credit"
-   ],
-   "status": "needs_review"
-  },
-  {
-   "post_id": "1yhs2v1",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yhs2v1/best_cc_to_get_cashback_from_buying_gold/",
-   "title": "Best CC to get cashback from buying Gold",
-   "posted": "2026-12-10",
-   "score": 6,
-   "comments": 10,
-   "suggested_kinds": [
-    "combo"
-   ],
-   "card_ids": [
-    "nbq-gold",
-    "ruya-cashback"
-   ],
-   "status": "needs_review"
-  },
   {
    "post_id": "1ylea6d",
    "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ylea6d/which_credit_cards_in_the_uae_offer_the_best/",
    "title": "Which credit cards in the UAE offer the best cashback and rewards on everyday spending?",
    "posted": "2026-12-15",
-   "score": 4,
-   "comments": 14,
+   "score": 12,
+   "comments": 45,
    "suggested_kinds": [
     "offer_change"
    ],
@@ -54,59 +18,19 @@
    "status": "needs_review"
   },
   {
-   "post_id": "1yfoj0o",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yfoj0o/best_uae_cashback_credit_card_for_everyday/",
-   "title": "Best UAE Cashback Credit Card for Everyday Spending (replacement of EI switch cashback)?",
-   "posted": "2026-12-08",
-   "score": 3,
-   "comments": 17,
+   "post_id": "1ylnnb3",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ylnnb3/24x7_cashback_card/",
+   "title": "24x7 cashback card",
+   "posted": "2026-12-15",
+   "score": 5,
+   "comments": 11,
    "suggested_kinds": [
-    "combo",
-    "offer_change"
+    "caveat"
    ],
    "card_ids": [
-    "ei-switch-cashback",
-    "fab-blue-infinite",
-    "nbq-infinite",
-    "ruya-cashback",
-    "sib-cashback",
-    "wio-credit"
-   ],
-   "status": "needs_review"
-  },
-  {
-   "post_id": "1yg66lz",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yg66lz/cashback_credit_card_cards_with_good_joining_bonus/",
-   "title": "cashback credit card + cards with good joining bonus",
-   "posted": "2026-12-08",
-   "score": 3,
-   "comments": 38,
-   "suggested_kinds": [
-    "bonus",
-    "offer_change"
-   ],
-   "card_ids": [
-    "cbd-one",
-    "mashreq-noon",
-    "ruya-cashback",
-    "sib-cashback",
-    "wio-credit"
-   ],
-   "status": "needs_review"
-  },
-  {
-   "post_id": "1yh9sw0",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yh9sw0/credit_card_welcome_bonous_target/",
-   "title": "Credit card welcome bonous target",
-   "posted": "2026-12-10",
-   "score": 3,
-   "comments": 8,
-   "suggested_kinds": [
-    "offer_change"
-   ],
-   "card_ids": [
-    "ruya-cashback",
-    "wio-credit"
+    "al-hilal-cashback",
+    "mashreq-24x7-cashback",
+    "ruya-cashback"
    ],
    "status": "needs_review"
   },
