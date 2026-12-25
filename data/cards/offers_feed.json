@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "changes": [
   {
    "url": "https://www.mashreq.com/en/uae/neo/cards/credit-cards/noon-credit-card/",
@@ -7,23 +7,10 @@
     "claim:mashreq-noon.rate_changes_2027",
     "mashreq-noon"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "50% off on Deluxe-Plus seats, up to 8 tickets per month. Valid until 31 Dec 2026. T&Cs",
     "date": "2026-12-31",
-    "days_left": 7
-   }
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/cashback-credit-card",
-   "card_ids": [
-    "claim:fab.supplementary_spend_shares_cap",
-    "fab-cashback"
-   ],
-   "detected_on": "2026-12-24",
-   "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
     "days_left": 6
    }
   },
@@ -33,11 +20,11 @@
     "claim:fab.supplementary_spend_shares_cap",
     "fab-cashback"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -46,11 +33,24 @@
     "claim:fab.supplementary_spend_shares_cap",
     "fab-cashback"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
+   "expiring": {
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
+    "date": "2026-12-31",
+    "days_left": 6
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/cashback-credit-card",
+   "card_ids": [
+    "claim:fab.supplementary_spend_shares_cap",
+    "fab-cashback"
+   ],
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -58,11 +58,35 @@
    "card_ids": [
     "adib-smiles-signature"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "Offer valid from 1 November to 31 December 2026. Customers applying between 25 and 31 December can qualify for an additional spend bonus during January 2027.",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
+   }
+  },
+  {
+   "url": "https://www.ajmanbank.ae/site/LIFE_creditcard/en",
+   "card_ids": [
+    "ajman-life-platinum",
+    "ajman-life-world"
+   ],
+   "detected_on": "2026-12-25",
+   "added": [],
+   "removed": [
+    "I have read the Covered Card terms and conditions & LIFE Reward Program"
+   ]
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-adnoc-rewards-credit-card",
+   "card_ids": [
+    "fab-adnoc-rewards"
+   ],
+   "detected_on": "2026-12-25",
+   "expiring": {
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -70,10 +94,10 @@
    "card_ids": [
     "fab-adnoc-rewards"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
+    "date": "2026-12-31",
     "days_left": 6
    }
   },
@@ -82,34 +106,10 @@
    "card_ids": [
     "fab-adnoc-rewards"
    ],
-   "detected_on": "2026-12-24",
-   "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
-   }
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-adnoc-rewards-credit-card",
-   "card_ids": [
-    "fab-adnoc-rewards"
-   ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
-   }
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/du-credit-card",
-   "card_ids": [
-    "fab-du-titanium"
-   ],
-   "detected_on": "2026-12-24",
-   "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
     "days_left": 6
    }
   },
@@ -118,11 +118,11 @@
    "card_ids": [
     "fab-du-titanium"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -130,22 +130,22 @@
    "card_ids": [
     "fab-du-titanium"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-elite-credit-card",
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/du-credit-card",
    "card_ids": [
-    "fab-elite"
+    "fab-du-titanium"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
+    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "date": "2026-12-31",
     "days_left": 6
    }
   },
@@ -154,11 +154,11 @@
    "card_ids": [
     "fab-elite"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -166,11 +166,23 @@
    "card_ids": [
     "fab-elite"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
+   "expiring": {
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
+    "date": "2026-12-31",
+    "days_left": 6
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-elite-credit-card",
+   "card_ids": [
+    "fab-elite"
+   ],
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -179,10 +191,23 @@
     "fab-etihad-guest-infinite",
     "fab-etihad-guest-platinum"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
     "date": "2026-12-30",
+    "days_left": 5
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/etihad-guest-platinum",
+   "card_ids": [
+    "fab-etihad-guest-infinite",
+    "fab-etihad-guest-platinum"
+   ],
+   "detected_on": "2026-12-25",
+   "expiring": {
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
+    "date": "2026-12-31",
     "days_left": 6
    }
   },
@@ -192,35 +217,10 @@
     "fab-etihad-guest-infinite",
     "fab-etihad-guest-platinum"
    ],
-   "detected_on": "2026-12-24",
-   "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
-   }
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/etihad-guest-platinum",
-   "card_ids": [
-    "fab-etihad-guest-infinite",
-    "fab-etihad-guest-platinum"
-   ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
-   }
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/gems-world",
-   "card_ids": [
-    "fab-gems-world"
-   ],
-   "detected_on": "2026-12-24",
-   "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
     "days_left": 6
    }
   },
@@ -229,11 +229,11 @@
    "card_ids": [
     "fab-gems-world"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -241,22 +241,22 @@
    "card_ids": [
     "fab-gems-world"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-active-credit-card",
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/gems-world",
    "card_ids": [
-    "fab-rewards-active"
+    "fab-gems-world"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
+    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "date": "2026-12-31",
     "days_left": 6
    }
   },
@@ -265,11 +265,11 @@
    "card_ids": [
     "fab-rewards-active"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -277,22 +277,22 @@
    "card_ids": [
     "fab-rewards-active"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-indulge-card",
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-active-credit-card",
    "card_ids": [
-    "fab-rewards-indulge"
+    "fab-rewards-active"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
+    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "date": "2026-12-31",
     "days_left": 6
    }
   },
@@ -301,11 +301,11 @@
    "card_ids": [
     "fab-rewards-indulge"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -313,22 +313,22 @@
    "card_ids": [
     "fab-rewards-indulge"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-travel-credit-card",
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-indulge-card",
    "card_ids": [
-    "fab-travel"
+    "fab-rewards-indulge"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
+    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "date": "2026-12-31",
     "days_left": 6
    }
   },
@@ -337,11 +337,11 @@
    "card_ids": [
     "fab-travel"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -349,22 +349,22 @@
    "card_ids": [
     "fab-travel"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-z-card",
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-travel-credit-card",
    "card_ids": [
-    "fab-z-card"
+    "fab-travel"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
-    "date": "2026-12-30",
+    "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
+    "date": "2026-12-31",
     "days_left": 6
    }
   },
@@ -373,11 +373,11 @@
    "card_ids": [
     "fab-z-card"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
-    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "date": "2026-12-31",
-    "days_left": 7
+    "line": "Up to 5% cashback on eyewearValid until 30 December 20264 Locations",
+    "date": "2026-12-30",
+    "days_left": 5
    }
   },
   {
@@ -385,11 +385,23 @@
    "card_ids": [
     "fab-z-card"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
+   "expiring": {
+    "line": "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
+    "date": "2026-12-31",
+    "days_left": 6
+   }
+  },
+  {
+   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-z-card",
+   "card_ids": [
+    "fab-z-card"
+   ],
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "5% cashback on bikes and accessories onlineValid until 31 December 2026",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -397,11 +409,11 @@
    "card_ids": [
     "hsbc-premier"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "Available on primary card only. You can't have a primary card when you apply or in the 6 months before applying. T&Cs apply. Offer ends 31 December 2026.",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -409,11 +421,11 @@
    "card_ids": [
     "hsbc-premier"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "Get a cash reward when you recommend a friend and they open and fund a new Advance, Premier or Private Bank account, or they open a Premier account and transfer their salary, by 31 December 2026. T&Cs apply.",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -421,11 +433,11 @@
    "card_ids": [
     "hsbc-skywards-signature"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "T&Cs apply (PDF). Offer ends 31 December 2026.",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -433,11 +445,11 @@
    "card_ids": [
     "mashreq-24x7-cashback"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "50% off on Deluxe-Plus seats, up to 8 tickets per month. Valid until 31 Dec 2026. T&Cs",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -445,11 +457,11 @@
    "card_ids": [
     "mashreq-cashback"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "50% off on Deluxe-Plus seats, up to 8 tickets per month. Valid until 31 Dec 2026. T&Cs",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -457,11 +469,11 @@
    "card_ids": [
     "mashreq-platinum-plus"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "• Cinepolis Cinemas: Get 8 movie tickets each billing month at 50% off until 31 December 2026. Click here for T&Cs.",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   },
   {
@@ -469,11 +481,11 @@
    "card_ids": [
     "mashreq-solitaire"
    ],
-   "detected_on": "2026-12-24",
+   "detected_on": "2026-12-25",
    "expiring": {
     "line": "- Cinepolis Cinemas: Get 8 movie tickets each month at 50% off until 31 December 2026. Click here for T&Cs.",
     "date": "2026-12-31",
-    "days_left": 7
+    "days_left": 6
    }
   }
  ],
@@ -481,102 +493,102 @@
   {
    "card_id": "adib-etihad-guest-infinite",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "cbd-one",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "cbd-super-saver",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "cbd-visa-infinite",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "dib-shams-infinite",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "dib-shams-platinum",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "dib-shams-signature",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-amazon-platinum",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-amazon-world",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-emarati",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-etihad-ameera",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-etihad-platinum",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-etihad-premium",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-etihad-saqer",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "ei-switch-cashback",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "hsbc-live-plus",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "hsbc-premier",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "rakbank-titanium",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "rakbank-world",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "card_id": "scb-journey",
    "valid_until": "2026-12-31",
-   "days_left": 7
+   "days_left": 6
   }
  ],
  "thin_pages": [
@@ -640,28 +652,8 @@
    "error": "HTTP Error 403: Forbidden"
   },
   {
-   "url": "https://www.ajmanbank.ae/site/files/Tariff_of_Charges_Bright.pdf",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://www.ajmanbank.ae/site/files/KFS_CREDIT_CARD_MAY_2025.pdf",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://www.ajmanbank.ae/site/bright-titanium.html",
-   "error": "<urlopen error timed out>"
-  },
-  {
    "url": "https://resources.ajmanbank.ae/site/bright-world.html",
    "error": "<urlopen error [Errno -2] Name or service not known>"
-  },
-  {
-   "url": "https://www.ajmanbank.ae/site/LIFE_creditcard/en",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://www.ajmanbank.ae/site/LIFE_creditcard/LIFE_Cash_Back_Reward_TandC_April_Y2026.pdf",
-   "error": "<urlopen error timed out>"
   },
   {
    "url": "https://media.ajmanbank.ae/site/files/KFS%20-%20ENAR%20ULTRACASH%20Card%20(ULTRA%20C)%20R3.pdf",
@@ -706,18 +698,6 @@
   {
    "url": "https://deem.io/cards/platinum-mastercard",
    "error": "<urlopen error [Errno 111] Connection refused>"
-  },
-  {
-   "url": "https://dib.ae/personal/cards/consumer-platinum-card",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://dib.ae/personal/cards/consumer-reward-card",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://www.dib.ae/personal/cards/emirates-skywards-dib-platinum-covered-card",
-   "error": "<urlopen error timed out>"
   },
   {
    "url": "https://www.emiratesislamic.ae/-/media/ei/pdfs/Key-Information/kfs_cards_ea.pdf",
