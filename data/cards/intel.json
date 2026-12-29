@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-21",
+ "as_of": "2026-12-29",
  "note": "Curated card intel (tips, caveats, combos, offer changes) mostly from community reports such as r/UAECreditCards. Every item is dated and sourced. 'reported' means one or two unverified user reports; the app words it as such. Candidates from the Reddit scraper land in intel_candidates.json and are promoted here by a human.",
  "items": [
   {
@@ -114,7 +114,7 @@
    "id": "sib-cashback-tabby-wallet-only",
    "kind": "caveat",
    "title": "Repay Tabby with SIB via Apple or Google Pay, never card number: 10% vs 0.5%",
-   "body": "Statement evidence shared on r/UAECreditCards: a Tabby repayment paid with the card details (merchant shows as 'TABBY 800 ...') earned 0.5%, while the same repayment through Apple Pay (merchant 'TABBY FZ LLC' / 'TABBYDUBAI') earned 10% on the September statement. Several members confirmed 10% through Apple Pay or Google Pay in October, and one says a SIB call confirmed it as eligible. SIB care also told another member that MCC 5999 earns only 0.5%, and Tabby's merchant code is not consistent, so it may change again. Tip from the thread: pre-check the MCC by paying Tabby with a prepaid card that shows it. Tabby can also charge up to about 1% to repay by card. Check the cashback line after the first repayment. Update 2026-11-30: a new thread reports the Android path differs. Paying Tabby with the card, or through Google Pay on Samsung, showed 'Tabby 800' (not eligible) for some members while Apple Pay showed 'Tabby Dubai'; one member got AED 15 cashback instead of the usual AED 300 after the card moved to the new version. Others on Samsung still saw 'Tabby Dubai'. Annual fee was charged to a member who met the spend and refunded after a complaint. Update 2026-12-03: a member who repaid over AED 3,000 got only 0.5% and says SIB customer service told them the Tabby merchant code now earns 0.5%; the post does not say whether Apple Pay was used. Treat the 10% as at risk until a newer statement shows it. Update 2026-12-07: still mixed. In the same thread two members say Apple Pay or the card saved in Tabby still earned 10% in November, and another says two SIB cards still work; one new cardholder got no cashback on two statements despite Apple Pay and a 'TABBY DUBAI' merchant name, and SIB has not answered them yet. Tabby charges about 1% to repay by card. Update 2026-12-15: the November cycle paid out widely. In a 42-comment thread on 14 Dec more than ten members confirm the full AED 300 for Tabby repayments through Apple Pay (merchant 'TABBY Dubai' or 'TABBY FZ LLC'), several through Google Pay, and one member says a friend new to SIB also got AED 300 via Apple Pay. One member on Samsung saw 'Tabby 800' when paying with the card saved in the Tabby app and switched to Google Pay, which showed 'TABBYDubai'. Members also note SIB's AED 300 cap is for online spend, so other retail spend can push the total higher (AED 358 and AED 301 reported). Update 2026-12-21: a 16 Dec thread is less rosy for the same cycle. One member who always repays Tabby with SIB got AED 20 instead of AED 300 (others say the card details path, 'Tabby 800', is why); others report partial cashback after paying through Apple Pay (AED 29 on AED 3,000; AED 73 for two months running) and one paid via Google Pay with 'Tabby Dubai' on the statement and got nothing. Members say Samsung Pay no longer works for paying Tabby with SIB, and one Android user says Google Pay payments to Tabby above about AED 100 stall at the OTP screen. Apple Pay still has the most full-cap reports.",
+   "body": "Statement evidence shared on r/UAECreditCards: a Tabby repayment paid with the card details (merchant shows as 'TABBY 800 ...') earned 0.5%, while the same repayment through Apple Pay (merchant 'TABBY FZ LLC' / 'TABBYDUBAI') earned 10% on the September statement. Several members confirmed 10% through Apple Pay or Google Pay in October, and one says a SIB call confirmed it as eligible. SIB care also told another member that MCC 5999 earns only 0.5%, and Tabby's merchant code is not consistent, so it may change again. Tip from the thread: pre-check the MCC by paying Tabby with a prepaid card that shows it. Tabby can also charge up to about 1% to repay by card. Check the cashback line after the first repayment. Update 2026-11-30: a new thread reports the Android path differs. Paying Tabby with the card, or through Google Pay on Samsung, showed 'Tabby 800' (not eligible) for some members while Apple Pay showed 'Tabby Dubai'; one member got AED 15 cashback instead of the usual AED 300 after the card moved to the new version. Others on Samsung still saw 'Tabby Dubai'. Annual fee was charged to a member who met the spend and refunded after a complaint. Update 2026-12-03: a member who repaid over AED 3,000 got only 0.5% and says SIB customer service told them the Tabby merchant code now earns 0.5%; the post does not say whether Apple Pay was used. Treat the 10% as at risk until a newer statement shows it. Update 2026-12-07: still mixed. In the same thread two members say Apple Pay or the card saved in Tabby still earned 10% in November, and another says two SIB cards still work; one new cardholder got no cashback on two statements despite Apple Pay and a 'TABBY DUBAI' merchant name, and SIB has not answered them yet. Tabby charges about 1% to repay by card. Update 2026-12-15: the November cycle paid out widely. In a 42-comment thread on 14 Dec more than ten members confirm the full AED 300 for Tabby repayments through Apple Pay (merchant 'TABBY Dubai' or 'TABBY FZ LLC'), several through Google Pay, and one member says a friend new to SIB also got AED 300 via Apple Pay. One member on Samsung saw 'Tabby 800' when paying with the card saved in the Tabby app and switched to Google Pay, which showed 'TABBYDubai'. Members also note SIB's AED 300 cap is for online spend, so other retail spend can push the total higher (AED 358 and AED 301 reported). Update 2026-12-21: a 16 Dec thread is less rosy for the same cycle. One member who always repays Tabby with SIB got AED 20 instead of AED 300 (others say the card details path, 'Tabby 800', is why); others report partial cashback after paying through Apple Pay (AED 29 on AED 3,000; AED 73 for two months running) and one paid via Google Pay with 'Tabby Dubai' on the statement and got nothing. Members say Samsung Pay no longer works for paying Tabby with SIB, and one Android user says Google Pay payments to Tabby above about AED 100 stall at the OTP screen. Apple Pay still has the most full-cap reports. Update 2026-12-29: in a 28 Dec thread for Android users, several members say paying Tabby with SIB through Google Pay works and shows 'TabbyDubai' on the statement, and one says paying with the SIB card directly works as before; one member says only Apple Pay ever worked for them. Separately, members report the SIB app was down or showed no card in late December, so pay the SIB bill from another bank's app (SIB card as a beneficiary) if the app fails before the due date.",
    "card_ids": [
     "sib-cashback",
     "tabby-card"
@@ -186,6 +186,16 @@
      "kind": "reddit",
      "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yof73v/",
      "as_of": "2026-12-19"
+    },
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yw64z1/",
+     "as_of": "2026-12-28"
+    },
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yutzdd/",
+     "as_of": "2026-12-27"
     }
    ],
    "conflicts": [
@@ -194,7 +204,7 @@
     "Mid-December: some members got partial cashback (AED 20 to 73) or none on the same cycle, including one Google Pay payment that showed 'Tabby Dubai'; the cause is not clear."
    ],
    "first_seen": "2026-11-25",
-   "last_confirmed": "2026-12-21",
+   "last_confirmed": "2026-12-29",
    "tier": "plus"
   },
   {
@@ -596,6 +606,64 @@
    ],
    "first_seen": "2026-12-07",
    "last_confirmed": "2026-12-07"
+  },
+  {
+   "id": "wio-club-points-vs-cashback",
+   "kind": "caveat",
+   "title": "Wio Club: keep the 2% as cash; Skywards or Etihad conversion is worth less",
+   "body": "Wio has launched Wio Club, free for Wio credit cardholders. Members report the card's 2% is then paid as Wio Points, and one Wio Point converts to AED 1, 10 Emirates Skywards Miles or 15 Etihad Guest Miles (AED 10,000 spend = AED 200, or 2,000 Skywards, or 3,000 Etihad Guest). At typical economy redemption values (about AED 0.037 a Skywards mile and AED 0.04 an Etihad mile) that is roughly 0.75% or 1.2% back, so cash stays the best choice unless you redeem for upgrades or premium cabins. No status (tier) points are mentioned. One member warns that choosing to join Wio Club when prompted may drop cashback on utilities and tolls, while 'Keep cashback' leaves the current setup. These figures come from members, not a Wio page we could read.",
+   "card_ids": [
+    "wio-credit"
+   ],
+   "severity": "info",
+   "confidence": "corroborated",
+   "status": "active",
+   "tier": "free",
+   "valid_from": "2026-12-28",
+   "valid_until": null,
+   "review_by": "2027-01-25",
+   "sources": [
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yvxega/",
+     "as_of": "2026-12-28"
+    },
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yvlaeu/",
+     "as_of": "2026-12-28"
+    }
+   ],
+   "conflicts": [
+    "The utilities and tolls warning is one member's report; Wio has not published full Wio Club terms we could read."
+   ],
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29"
+  },
+  {
+   "id": "liv-cashback-min-redemption-500",
+   "kind": "caveat",
+   "title": "Liv Cashback: you can only redeem once the balance reaches AED 500",
+   "body": "A member who uses the Liv Cashback card to pay other card bills found that cashback can only be redeemed once it reaches AED 500, so at about 1% on AED 3,000 to 4,000 a month it takes over a year. Other members in the thread say it has always been this way and one closed the card because of it. Check the minimum in the Liv app before relying on small monthly cashback.",
+   "card_ids": [
+    "liv-cashback"
+   ],
+   "severity": "info",
+   "confidence": "reported",
+   "status": "active",
+   "tier": "free",
+   "valid_from": "2026-12-28",
+   "valid_until": null,
+   "review_by": "2027-02-28",
+   "sources": [
+    {
+     "kind": "reddit",
+     "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yvumyz/",
+     "as_of": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29"
   }
  ]
 }
