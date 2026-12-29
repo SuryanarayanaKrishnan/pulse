@@ -1,53 +1,105 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-29",
  "candidates": [
   {
-   "post_id": "1ylea6d",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ylea6d/which_credit_cards_in_the_uae_offer_the_best/",
-   "title": "Which credit cards in the UAE offer the best cashback and rewards on everyday spending?",
-   "posted": "2026-12-15",
-   "score": 12,
-   "comments": 45,
-   "suggested_kinds": [
-    "offer_change"
-   ],
-   "card_ids": [
-    "citi-rewards",
-    "ruya-cashback"
-   ],
-   "status": "needs_review"
-  },
-  {
-   "post_id": "1ylnnb3",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ylnnb3/24x7_cashback_card/",
-   "title": "24x7 cashback card",
-   "posted": "2026-12-15",
-   "score": 5,
-   "comments": 11,
+   "post_id": "1yvxega",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yvxega/i_did_the_math_on_wio_club_wio_points/",
+   "title": "I did the math on Wio Club & Wio Points",
+   "posted": "2026-12-28",
+   "score": 37,
+   "comments": 16,
    "suggested_kinds": [
     "caveat"
    ],
    "card_ids": [
-    "al-hilal-cashback",
-    "mashreq-24x7-cashback",
-    "ruya-cashback"
+    "cbd-one",
+    "citi-rewards",
+    "fab-travel",
+    "hsbc-advance",
+    "ruya-cashback",
+    "wio-credit"
    ],
    "status": "needs_review"
   },
   {
-   "post_id": "1yju6am",
-   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yju6am/enbd_skywards_infinite_credit_card_bonus_miles/",
-   "title": "ENBD skywards infinite credit card bonus miles question",
-   "posted": "2026-12-13",
-   "score": 3,
-   "comments": 5,
+   "post_id": "1yrp4vq",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yrp4vq/which_credit_card_actually_gives_you_the_most/",
+   "title": "Which credit card actually gives you the most cashback every month?",
+   "posted": "2026-12-23",
+   "score": 7,
+   "comments": 40,
    "suggested_kinds": [
     "offer_change"
    ],
    "card_ids": [
-    "enbd-skywards-infinite",
-    "nbq-infinite",
+    "ruya-cashback",
     "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yuws6k",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yuws6k/looking_for_cc_recommendations/",
+   "title": "Looking for CC Recommendations",
+   "posted": "2026-12-27",
+   "score": 7,
+   "comments": 18,
+   "suggested_kinds": [
+    "bonus"
+   ],
+   "card_ids": [
+    "enbd-skywards-signature",
+    "hsbc-skywards-signature"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1ywcnxf",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1ywcnxf/wafrlive_uaes_ultimate_credit_card_finder_is_back/",
+   "title": "[Wafr.live] uae's ultimate credit card finder is back, better than ever!",
+   "posted": "2026-12-29",
+   "score": 5,
+   "comments": 1,
+   "suggested_kinds": [
+    "combo",
+    "offer_change"
+   ],
+   "card_ids": [
+    "cbd-one",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yvwihp",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yvwihp/good_cc_with_welcome_bonus/",
+   "title": "Good cc with welcome bonus",
+   "posted": "2026-12-28",
+   "score": 3,
+   "comments": 7,
+   "suggested_kinds": [
+    "bonus"
+   ],
+   "card_ids": [
+    "citi-rewards",
+    "ruya-cashback",
+    "wio-credit"
+   ],
+   "status": "needs_review"
+  },
+  {
+   "post_id": "1yw64z1",
+   "url": "https://www.reddit.com/r/UAEcreditcards/comments/1yw64z1/how_is_the_tabby_sib_combo_going_on_with_you_guys/",
+   "title": "How is the Tabby + SIB combo going on with you guys? Android users only.",
+   "posted": "2026-12-29",
+   "score": 3,
+   "comments": 10,
+   "suggested_kinds": [
+    "combo"
+   ],
+   "card_ids": [
+    "sib-cashback",
+    "tabby-card"
    ],
    "status": "needs_review"
   }
