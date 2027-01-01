@@ -1,368 +1,69 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "changes": [
   {
-   "url": "https://www.mashreq.com/en/uae/neo/cards/credit-cards/noon-credit-card/",
+   "url": "https://nbf.ae/personal/personal-cards/classic-credit-card/",
    "card_ids": [
-    "claim:mashreq-noon.rate_changes_2027",
-    "mashreq-noon"
+    "nbf-classic"
    ],
-   "detected_on": "2026-12-31",
-   "expiring": {
-    "line": "50% off on Deluxe-Plus seats, up to 8 tickets per month. Valid until 31 Dec 2026. T&Cs",
-    "date": "2026-12-31",
-    "days_left": 0
-   }
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/cashback-credit-card",
-   "card_ids": [
-    "claim:fab.supplementary_spend_shares_cap",
-    "fab-cashback"
-   ],
-   "detected_on": "2026-12-31",
+   "detected_on": "2027-01-01",
    "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
+    "Earn up to 6.25% p.a. Bonus Interest",
+    "Open an eligible NBF Current or Savings Account and earn up to 6.25% p.a. bonus interest when you maintain qualifying balances for six consecutive months."
    ],
    "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
+    "Everyone gets rewarded with NBF",
+    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards.",
+    "Make School Fees More Manageable with 0% Easy Payment Plans"
    ]
   },
   {
-   "url": "https://www.adib.ae/en/personal/cards/smiles-covered-cards/adib-smiles-visa-signature-card",
+   "url": "https://nbf.ae/personal/personal-cards/infinite-credit-card/",
    "card_ids": [
-    "adib-smiles-signature"
+    "nbf-infinite"
    ],
-   "detected_on": "2026-12-31",
-   "expiring": {
-    "line": "Offer valid from 1 November to 31 December 2026. Customers applying between 25 and 31 December can qualify for an additional spend bonus during January 2027.",
-    "date": "2026-12-31",
-    "days_left": 0
-   }
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-adnoc-rewards-credit-card",
-   "card_ids": [
-    "fab-adnoc-rewards"
-   ],
-   "detected_on": "2026-12-31",
+   "detected_on": "2027-01-01",
    "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
+    "Earn up to 6.25% p.a. Bonus Interest",
+    "Open an eligible NBF Current or Savings Account and earn up to 6.25% p.a. bonus interest when you maintain qualifying balances for six consecutive months."
    ],
    "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
+    "Everyone gets rewarded with NBF",
+    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards.",
+    "Make School Fees More Manageable with 0% Easy Payment Plans"
    ]
   },
   {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/du-credit-card",
+   "url": "https://nbf.ae/personal/personal-cards/platinum-exclusive-credit-card/",
    "card_ids": [
-    "fab-du-titanium"
+    "nbf-platinum-exclusive"
    ],
-   "detected_on": "2026-12-31",
+   "detected_on": "2027-01-01",
    "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
+    "Earn up to 6.25% p.a. Bonus Interest",
+    "Open an eligible NBF Current or Savings Account and earn up to 6.25% p.a. bonus interest when you maintain qualifying balances for six consecutive months."
    ],
    "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
+    "Everyone gets rewarded with NBF",
+    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards.",
+    "Make School Fees More Manageable with 0% Easy Payment Plans"
    ]
   },
   {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-elite-credit-card",
+   "url": "https://www.rakbank.ae/en/cards/credit-cards/red-credit-card",
    "card_ids": [
-    "fab-elite"
+    "rakbank-red"
    ],
-   "detected_on": "2026-12-31",
+   "detected_on": "2027-01-01",
    "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
+    "Apply digitally for a Rakbank Red Cashback Credit Card from 31 August 2026 to 15 January 2027 and receive"
    ],
    "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
-   ]
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/etihad-guest-platinum",
-   "card_ids": [
-    "fab-etihad-guest-infinite",
-    "fab-etihad-guest-platinum"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
-   ],
-   "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
-   ]
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/gems-world",
-   "card_ids": [
-    "fab-gems-world"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
-   ],
-   "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
-   ]
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-active-credit-card",
-   "card_ids": [
-    "fab-rewards-active"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
-   ],
-   "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
-   ]
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-rewards-indulge-card",
-   "card_ids": [
-    "fab-rewards-indulge"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
-   ],
-   "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
-   ]
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-travel-credit-card",
-   "card_ids": [
-    "fab-travel"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
-   ],
-   "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
-   ]
-  },
-  {
-   "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-z-card",
-   "card_ids": [
-    "fab-z-card"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "0% Easy Payment Plan at The ClosetValid until 31 December 2027",
-    "0% Easy Payment PlanValid until 31 December 2027",
-    "0% Easy Payment Plan on gold and diamond jewllery shoppingValid until 31 December 202715 Locations",
-    "See Barcelona differently and enjoy 10% offValid until 30 September 2027"
-   ],
-   "removed": [
-    "Up to 10% cashback on ride bookings at set times onlineValid until 31 December 2026",
-    "5% cashback on bikes and accessories onlineValid until 31 December 2026"
-   ]
-  },
-  {
-   "url": "https://www.hsbc.ae/credit-cards/products/premier/",
-   "card_ids": [
-    "hsbc-premier"
-   ],
-   "detected_on": "2026-12-31",
-   "expiring": {
-    "line": "Available on primary card only. You can't have a primary card when you apply or in the 6 months before applying. T&Cs apply. Offer ends 31 December 2026.",
-    "date": "2026-12-31",
-    "days_left": 0
-   }
-  },
-  {
-   "url": "https://www.hsbc.ae/credit-cards/products/premier/",
-   "card_ids": [
-    "hsbc-premier"
-   ],
-   "detected_on": "2026-12-31",
-   "expiring": {
-    "line": "Get a cash reward when you recommend a friend and they open and fund a new Advance, Premier or Private Bank account, or they open a Premier account and transfer their salary, by 31 December 2026. T&Cs apply.",
-    "date": "2026-12-31",
-    "days_left": 0
-   }
-  },
-  {
-   "url": "https://www.hsbc.ae/credit-cards/products/skywards-signature/",
-   "card_ids": [
-    "hsbc-skywards-signature"
-   ],
-   "detected_on": "2026-12-31",
-   "expiring": {
-    "line": "T&Cs apply (PDF). Offer ends 31 December 2026.",
-    "date": "2026-12-31",
-    "days_left": 0
-   }
-  },
-  {
-   "url": "https://www.rakbank.ae/en/cards/credit-cards/titanium-credit-card",
-   "card_ids": [
-    "rakbank-titanium"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "Apply digitally for a Rakbank Titanium Cashback Credit Card from 31 August 2026 to 15 January 2027 and receive"
-   ],
-   "removed": [
-    "Apply digitally for a Rakbank Titanium Cashback Credit Card from 31 August to 31 December 2026 and receive"
-   ]
-  },
-  {
-   "url": "https://www.rakbank.ae/en/cards/credit-cards/world-credit-card",
-   "card_ids": [
-    "rakbank-world"
-   ],
-   "detected_on": "2026-12-31",
-   "added": [
-    "Apply digitally for a Rakbank World Cashback Credit Card from 31 August 2026 to 15 January 2027 and receive"
-   ],
-   "removed": [
-    "Apply digitally for a Rakbank World Cashback Credit Card from 31 August to 31 December 2026 and receive"
+    "Apply digitally for a Rakbank Red Cashback Credit Card from 31 August to 31 December 2026 and receive"
    ]
   }
  ],
- "catalog_welcome_offers_expiring": [
-  {
-   "card_id": "adib-etihad-guest-infinite",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "cbd-one",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "cbd-super-saver",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "cbd-visa-infinite",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "dib-shams-infinite",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "dib-shams-platinum",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "dib-shams-signature",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-amazon-platinum",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-amazon-world",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-emarati",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-etihad-ameera",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-etihad-platinum",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-etihad-premium",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-etihad-saqer",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "ei-switch-cashback",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "hsbc-live-plus",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "hsbc-premier",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "rakbank-titanium",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "rakbank-world",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  },
-  {
-   "card_id": "scb-journey",
-   "valid_until": "2026-12-31",
-   "days_left": 0
-  }
- ],
+ "catalog_welcome_offers_expiring": [],
  "thin_pages": [
   "https://www.mashreq.com/en/uae/neo/cards/credit-cards/aura-credit-card/",
   "https://www.mashreq.com/en/uae/neo/cards/credit-cards/aura-world-credit-card/",
@@ -479,18 +180,6 @@
   {
    "url": "https://deem.io/cards/platinum-mastercard",
    "error": "<urlopen error [Errno 111] Connection refused>"
-  },
-  {
-   "url": "https://dib.ae/personal/cards/consumer-reward-card",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://www.dib.ae/personal/cards/shams-dib-infinite-covered-card",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://www.dib.ae/personal/cards/shams-dib-platinum-covered-card",
-   "error": "<urlopen error timed out>"
   },
   {
    "url": "https://www.emiratesislamic.ae/-/media/ei/pdfs/Key-Information/kfs_cards_ea.pdf",
@@ -707,10 +396,6 @@
   {
    "url": "https://nbq.ae/personal/cards/nbq-platinum-credit-card",
    "error": "disallowed by robots.txt"
-  },
-  {
-   "url": "https://www.rakbank.ae/en/cards/credit-cards/air-arabia-platinum",
-   "error": "HTTP Error 502: Bad Gateway"
   },
   {
    "url": "https://av.sc.com/ae/content/docs/ae-sp-price-guide-conventional-english-v3.pdf",
