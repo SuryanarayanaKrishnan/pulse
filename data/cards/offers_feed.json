@@ -1,68 +1,6 @@
 {
- "generated_on": "2027-01-01",
- "changes": [
-  {
-   "url": "https://nbf.ae/personal/personal-cards/classic-credit-card/",
-   "card_ids": [
-    "nbf-classic"
-   ],
-   "detected_on": "2027-01-01",
-   "added": [
-    "Earn up to 6.25% p.a. Bonus Interest",
-    "Open an eligible NBF Current or Savings Account and earn up to 6.25% p.a. bonus interest when you maintain qualifying balances for six consecutive months."
-   ],
-   "removed": [
-    "Everyone gets rewarded with NBF",
-    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards.",
-    "Make School Fees More Manageable with 0% Easy Payment Plans"
-   ]
-  },
-  {
-   "url": "https://nbf.ae/personal/personal-cards/infinite-credit-card/",
-   "card_ids": [
-    "nbf-infinite"
-   ],
-   "detected_on": "2027-01-01",
-   "added": [
-    "Earn up to 6.25% p.a. Bonus Interest",
-    "Open an eligible NBF Current or Savings Account and earn up to 6.25% p.a. bonus interest when you maintain qualifying balances for six consecutive months."
-   ],
-   "removed": [
-    "Everyone gets rewarded with NBF",
-    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards.",
-    "Make School Fees More Manageable with 0% Easy Payment Plans"
-   ]
-  },
-  {
-   "url": "https://nbf.ae/personal/personal-cards/platinum-exclusive-credit-card/",
-   "card_ids": [
-    "nbf-platinum-exclusive"
-   ],
-   "detected_on": "2027-01-01",
-   "added": [
-    "Earn up to 6.25% p.a. Bonus Interest",
-    "Open an eligible NBF Current or Savings Account and earn up to 6.25% p.a. bonus interest when you maintain qualifying balances for six consecutive months."
-   ],
-   "removed": [
-    "Everyone gets rewarded with NBF",
-    "Earn up to 1,500 for every successful referral. Your friends enjoy exclusive welcome rewards.",
-    "Make School Fees More Manageable with 0% Easy Payment Plans"
-   ]
-  },
-  {
-   "url": "https://www.rakbank.ae/en/cards/credit-cards/red-credit-card",
-   "card_ids": [
-    "rakbank-red"
-   ],
-   "detected_on": "2027-01-01",
-   "added": [
-    "Apply digitally for a Rakbank Red Cashback Credit Card from 31 August 2026 to 15 January 2027 and receive"
-   ],
-   "removed": [
-    "Apply digitally for a Rakbank Red Cashback Credit Card from 31 August to 31 December 2026 and receive"
-   ]
-  }
- ],
+ "generated_on": "2027-01-02",
+ "changes": [],
  "catalog_welcome_offers_expiring": [],
  "thin_pages": [
   "https://www.mashreq.com/en/uae/neo/cards/credit-cards/aura-credit-card/",
@@ -368,6 +306,10 @@
   {
    "url": "https://www.emiratesnbd.com/en/cards/credit-cards/webshopper-credit-card",
    "error": "disallowed by robots.txt"
+  },
+  {
+   "url": "https://apply.bankfab.com/-/media/fab-uds/personal/terms-and-conditions-consolidated/fab-reward-programmes/fab-rewards-terms-and-conditions-en.pdf",
+   "error": "The read operation timed out"
   },
   {
    "url": "https://www.hsbc.ae/content/dam/hsbc/ae/docs/en/cards/kfs-credit-cards.pdf",
